@@ -1,6 +1,595 @@
 {
-  "last_updated": "2026-12-18T16:31:55.467024+00:00",
+  "last_updated": "2026-12-18T20:52:52.250451+00:00",
   "articles": [
+    {
+      "id": "efb1feab7f81f3cc4975cdb0a4dadae5a2523ba25e0c2cd2dabde35f8bb63059",
+      "title": "French government passes 2027 budget after surviving all no-confidence votes",
+      "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+      "description": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
+      "published_at": "2026-12-18T20:50:07+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "849dc1ace967874987457012d00f8fda46b697832d80bb318913544d193f7434",
+      "title": "The moment Derek Brockway says his final farewell to viewers",
+      "url": "https://www.bbc.co.uk/news/videos/cmvg2g9y41q2o?at_medium=RSS&at_campaign=rss",
+      "description": "Derek Brockway's weather forecasts have become a fixture on BBC Wales since September 1997.",
+      "published_at": "2026-12-18T20:47:44+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "c6ac6d1b8700da6af19473cd545043d15f6d49d1b698e43e0b567a532beac288",
+      "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
+      "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
+      "description": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
+      "published_at": "2026-12-18T20:40:53+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "dd54d6dcc02fc79ec1ceaa9d12295fb39509486063bfd8baa75dcb3fac38d8a0",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "description": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "published_at": "2026-12-18T20:23:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "d4f5930f79724dd71f2bbb2e446f8bd01e21a296515bac188ed5332d752d5963",
+      "title": "'Dim digon o alw am addysg Gymraeg yng Nghaerdydd i gyfiawnhau ysgol arall'",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6kgrg9przzpo?at_medium=RSS&at_campaign=rss",
+      "description": "Nid oes digon o alw am addysg cyfrwng Cymraeg yng Nghaerdydd i gyfiawnhau pedwaredd ysgol uwchradd Gymraeg, yn ôl adroddiad y cyngor.",
+      "published_at": "2026-12-18T20:18:36+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "0921bfd325122e37532d5f75782b2fb47bba1d8466232d3a7ce91b72d8835684",
+      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+      "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+      "description": "",
+      "published_at": "2026-12-18T20:17:06+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "14d716900672896d346d5878476bdace940f4966fe460660edde7ca11582bd48",
+      "title": "Lazio thrash Frosinone 6-2 ahead of Serie A winter break",
+      "url": "https://www.channelnewsasia.com/sport/lazio-thrash-frosinone-6-2-ahead-serie-winter-break-6726306",
+      "description": "",
+      "published_at": "2026-12-18T20:16:46+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "1156c85400637be48070fa1e7348dd4cfde42d873d4fea291667908deeeb525b",
+      "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+      "description": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
+      "published_at": "2026-12-18T20:00:37+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "6cf7eb3c30c5947d74590578eadd25c209514fd1fb3b43074f883a9c14f00384",
+      "title": "Rhybudd y gallai cau ffordd brysur am 11 mis 'beryglu bywydau'",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cwkgrr5dgny9o?at_medium=RSS&at_campaign=rss",
+      "description": "Mae cynghorydd yn galw'r cynllun yn \"benderfyniad peryglus\", tra bod cwmni'n dweud y gallai ychwanegu £100,000 at eu costau.",
+      "published_at": "2026-12-18T19:59:41+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "6dd073cc6c4d10a941a2546bc998445d900eed8a44ee9ce6d2006c603e18dd1f",
+      "title": "5 key moments from Chinese subway attack victim Jacky Liang’s New York funeral",
+      "url": "https://www.scmp.com/news/us/article/3378680/5-key-moments-chinese-subway-attack-victim-jacky-liangs-new-york-funeral",
+      "description": "Mourners, community members and political leaders gathered in New York on Friday for the funeral service of Jacky Liang Jiecai, paying their final respects to the 42-year-old chef who died following a brutal subway attack. Liang, a Chinese immigrant from Guangdong province, was attacked by teenagers on November 25 while riding home from work on the eve of Thanksgiving. He succumbed to his injuries on December 4 after nine days in a coma. Three minors have been charged in connection with his...",
+      "published_at": "2026-12-18T19:58:16+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "1ab815fa157369482f130c80b0ae769eddf46e6dc49ae51edbd3968df0e2ba6b",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "description": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "published_at": "2026-12-18T19:57:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "2da9c9be3b8afbbbb90903773388652087c896e7b0d35509fcef292d475f9e3a",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "published_at": "2026-12-18T19:55:02+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "98cef0d8d6cbc35c86eaedf34afb0a2a206a96f1aea34d58a726adc1eec2ba77",
+      "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
+      "url": "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271",
+      "description": "",
+      "published_at": "2026-12-18T19:54:05+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "4908ab1eeab3bd53adbb3b861ff43277d931dc253dc3e59688cf1e0260ebd5b4",
+      "title": "Swansea's Ronald attracting interest from Mexico",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9dr1r0el7rgo?at_medium=RSS&at_campaign=rss",
+      "description": "Swansea City winger Ronald is attracting interest from clubs in Mexico heading into the January transfer window.",
+      "published_at": "2026-12-18T19:51:28+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "b330dc05cfffa9c05f9a1ef5bd363cd5c4a86ff1b690974971762ed0a859fd26",
+      "title": "Fresh talks on future of Chagos Islands set for new year",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+      "description": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
+      "published_at": "2026-12-18T19:50:41+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
+      "id": "6389b191f5f008e04695f2d809ca2546e8cc4ef220b8fe1fb32574687a7f2b37",
+      "title": "Woman sentenced for 'nightmare' stalking and harassment",
+      "url": "https://www.bbc.co.uk/news/articles/cwe9k9gry4jjo?at_medium=RSS&at_campaign=rss",
+      "description": "Anne-Marie Hughes posted thousands of abusive messages about someone she never met, a court hears.",
+      "published_at": "2026-12-18T19:46:47+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "2710b5955a5f0f0bcb3a2d2dfa7d63aa49993384eaab3cb85855c6af1f52dfea",
+      "title": "'Why was her killer released?' Chloe Mitchell's sister talks about impact of murder",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqd0d6d4jo?at_medium=RSS&at_campaign=rss",
+      "description": "Nadine Mitchell says Brandon Rainey tried to use his schizophrenia as an \"excuse\" for the murder.",
+      "published_at": "2026-12-18T19:42:16+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "b5fea5f5f18c205021edbb2dbafa307d038bf583395e1c1c2b761c47b8334025",
+      "title": "Watch the moment BBC presenter says goodbye after 35 years",
+      "url": "https://www.bbc.co.uk/news/videos/cr4gngzp33ydo?at_medium=RSS&at_campaign=rss",
+      "description": "\"Medium synopsis\" from Castaway",
+      "published_at": "2026-12-18T19:39:31+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "186703f434198f192e2e258005f40a9800c1c2ab37566715e98822f5623f04d6",
+      "title": "The human cost of India’s growing coal industry",
+      "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
+      "description": "A tragedy at a mine that has so far led to the deaths of at least of 42 people shows how the cracks in India’s growing coal sector exploit the most vulnerable and turn a blind eye to the safety of miners.",
+      "published_at": "2026-12-18T19:27:44+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "e3111e063f8baff74641a7cdf091e496d78e3bb433e4b2884f2a85327797ba54",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "description": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+      "published_at": "2026-12-18T19:09:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "2d90986824952e0f1d8cb18388f03cf2c436f6c74b52a3d8e69d107b353c318d",
+      "title": "Ryan McBride Brandywell stadium listed for sale",
+      "url": "https://www.bbc.co.uk/news/articles/ck5y1yx9nvq5o?at_medium=RSS&at_campaign=rss",
+      "description": "Earlier this year, councillors agreed to sell the stadium to Derry City Football Club.",
+      "published_at": "2026-12-18T19:06:52+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "dec61f96f83bc1423c4672325ac2f4faed719fa52d1af321d7295a2be9f7c232",
+      "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+      "url": "https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186",
+      "description": "Italian Prime Minister Giorgia Meloni said \"this latest tragedy once again underscores the need to stop human traffickers, criminal organisations that profit from desperation and put innocent lives at risk.\"",
+      "published_at": "2026-12-18T19:05:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "429368fc3a79baec8af018145c98457a9c10521414174baa2ca47e6e5186de3e",
+      "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
+      "description": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
+      "published_at": "2026-12-18T19:02:05+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "143e84b464cf2c8af3ba19cd0e8a039bb15fd52c4090f49c4f1bafecf7746d15",
+      "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
+      "description": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
+      "published_at": "2026-12-18T19:02:05+00:00",
+      "source": "BBC",
+      "categories": [
+        "Health"
+      ]
+    },
+    {
+      "id": "c8e48520ef00a8e5eaac0067eb91554cdc769e6efaf095fd7157d59609181a0c",
+      "title": "Takeover target Imperial should seek £52 a share or walk away, investor says",
+      "url": "https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211",
+      "description": "",
+      "published_at": "2026-12-18T18:59:26+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "644219bfaa4fa18cd9900bc8080a54f8b1d6f9fdaff5e64208a7b1d72ac6b66b",
+      "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+      "description": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. The US Commerce Department, which oversees export controls, added ‌47 entities to the entity list, including three Chinese firms, over national security and diversion concerns, according to a Federal Register notice published on Friday. Megaspeed’s Indonesian...",
+      "published_at": "2026-12-18T18:52:37+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "5ce2d5b117795992bef172dcbe297bcdd89ff65450d26355e5f729a8c3d79438",
+      "title": "Debutant Coates, 20, beats two-time winner Wright",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
+      "description": "Debutant Henry Coates produces a scintillating display to beat Scottish two-time winner Peter Wright at the PDC World Championship.",
+      "published_at": "2026-12-18T18:26:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "16fafd19583549504d4ed26ee27ad3dbb06f8e9d113dce904ac98e221f9a7430",
+      "title": "£1m spent but Caernarfon face pitch problems",
+      "url": "https://www.bbc.co.uk/sport/articles/c804w491z2zeo?at_medium=RSS&at_campaign=rss",
+      "description": "The Cymru Premier club is frustrated after drainage problems just months after a major FAW investment.",
+      "published_at": "2026-12-18T18:26:31+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "5036dd41eb2c42b2c360938124579745664ccc38dbd043e7e5f976544071af27",
+      "title": "Town pays final goodbye to local legend Reading Elvis",
+      "url": "https://www.bbc.co.uk/news/articles/ckd717x1ep11o?at_medium=RSS&at_campaign=rss",
+      "description": "David Allon, who was known to thousands as Reading Elvis, died last month.",
+      "published_at": "2026-12-18T18:16:09+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "3147ea6a044c7ad30c9d64432a3df51c07d6d93e3958a02368a6bd1368ba9894",
+      "title": "Mangione arrives in court for sentencing in health insurance CEO killing case",
+      "url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-6726111",
+      "description": "",
+      "published_at": "2026-12-18T18:11:19+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "cbfb6bfd6bcdd3fdf9fba4aa51c011e34bb9a0d9e66deb003f9d8917120d8e98",
+      "title": "Afghan men jailed for train sex attack on girl, 14",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
+      "description": "Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.",
+      "published_at": "2026-12-18T18:04:32+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "d54174e5dca513f2cbf8340925060c2d929370dea180ff00a8cc8e59780e53d7",
+      "title": "Mauritius says it has agreed to Chagos Islands ‘road map’ with UK",
+      "url": "https://www.scmp.com/news/world/africa/article/3378678/mauritius-says-it-has-agreed-chagos-islands-road-map-uk",
+      "description": "Mauritius has agreed to a “road map” with Britain towards reclaiming the strategic Chagos Islands in the Indian Ocean, home to a joint US-UK military base on Diego Garcia, Prime Minister Navinchandra Ramgoolam said on Friday. The agreement to return the islands, signed by London in May 2025 after years of negotiations and a decades-long dispute, was paused in April this year after US President Donald Trump denounced it. “I can state that Mauritius is now in possession of an agreed, credible road...",
+      "published_at": "2026-12-18T17:47:49+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "8243ec1047d2805f84345841921256c53c918f5ccb0cbdd82613284f0b0de6c1",
+      "title": "Arsenal Women appoint former Man City boss Cushing as new coach",
+      "url": "https://www.channelnewsasia.com/sport/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-6726151",
+      "description": "",
+      "published_at": "2026-12-18T17:36:16+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "67e405364eec2db45f9b4874a59d71ddbd3abd014a9f7bb990f26ad9862172d5",
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://www.channelnewsasia.com/business/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-in-new-congress-6726146",
+      "description": "",
+      "published_at": "2026-12-18T17:36:06+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "b079ebd4ce2c395db902d2503b3aa7f29c5f791b7782356cca63821df841b945",
+      "title": "Woman who 'couldn't deal with giant spider' called 999",
+      "url": "https://www.bbc.co.uk/news/articles/cm36g6n5e0e8o?at_medium=RSS&at_campaign=rss",
+      "description": "North Wales Police shared the call on social media, as part of the 'Make the Right Call' campaign.",
+      "published_at": "2026-12-18T17:33:37+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "cd45add1c4861ebf6ac553232d8c49ed56ce2c201bbab7da9753bd7ef991bae3",
+      "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+      "description": "Ukraine launched another air attack on the Kerch Bridge linking Russia to the occupied Crimean Peninsula, forcing the suspension of rail traffic across the span for hours but causing no critical damage to the structure, authorities said. “We conducted an inspection,” Russian Deputy Prime Minister Marat Khusnullin told Russian state television. “No critical damage has been caused. Yes, there are risks, but we believe the bridge will remain functional.” The company running train passenger services...",
+      "published_at": "2026-12-18T17:24:50+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "ce3db8c92363b03fc9d79786e34463a8eb0db1aa9bc414d1e7db8b53f2e608cd",
+      "title": "Killers who chased man unable to swim into river are jailed",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewvwl255p8o?at_medium=RSS&at_campaign=rss",
+      "description": "Conor Kinlan would not have gone into the river if he felt there was another option, a judge says.",
+      "published_at": "2026-12-18T17:15:27+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "08b5a726cc08d8db3e8d03b3ed2835848910976265a30085c7655d45d4331513",
+      "title": "Hull being investigated by football regulator over stadium security disclosure",
+      "url": "https://www.channelnewsasia.com/sport/hull-being-investigated-football-regulator-over-stadium-security-disclosure-6726116",
+      "description": "",
+      "published_at": "2026-12-18T17:13:22+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "ddbc4417f3a28068038c829d30646bc3f55ed60cdfbb20f1ad046d2cb5cf1bd2",
+      "title": "Tourist tax is right thing to do, mayor insists",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnglpp342o?at_medium=RSS&at_campaign=rss",
+      "description": "Hospitality businesses warn North Yorkshire's mayor about the impact of a visitor levy on tourism.",
+      "published_at": "2026-12-18T17:11:21+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
+      "id": "d8035091ca77b58bbf9cda23ffc015687dac4c56bf07f716cc4afb657633a939",
+      "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
+      "url": "https://www.channelnewsasia.com/world/liang-jiecai-funeral-family-new-york-killing-6726031",
+      "description": "Jacky Liang Jiecai, a 42-year-old Chinese immigrant chef, was fatally beaten in a New York subway station in an attack that led to the arrest of three youths.",
+      "published_at": "2026-12-18T17:05:07+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "2339ad9221ebb087fc7746e502280240b641863caecd1e89ce91ad6c713cb735",
+      "title": "Driver killed teenager on e-bike after high-speed chase",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8ekkr290o?at_medium=RSS&at_campaign=rss",
+      "description": "Aaron McPherson, 17, suffered a serious brain injury and died more than a fortnight after the crash in Grangemouth.",
+      "published_at": "2026-12-18T17:03:17+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "7afeb57d13da0a018906687dd10833790696d3a2a9b94d43ac7c4fd4a531988d",
+      "title": "Driver killed teenager on e-bike after high-speed chase",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8ekkr290o?at_medium=RSS&at_campaign=rss",
+      "description": "Aaron McPherson, 17, suffered a serious brain injury and died more than a fortnight after the crash in Grangemouth.",
+      "published_at": "2026-12-18T17:03:17+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "de36b4d0a247b35d47cfb48327a383af8e558d341ba4c61d339d17a6c6d5ecc2",
+      "title": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "url": "https://www.channelnewsasia.com/business/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-threats-6726101",
+      "description": "",
+      "published_at": "2026-12-18T17:01:07+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "fc7e79d3f056d4dd60ca1740c9e7a62675a702759435ec2dd477f85970b184e6",
+      "title": "'Letters take five weeks to arrive - what's going on with our mail?'",
+      "url": "https://www.bbc.co.uk/news/articles/cmpw441kv2g4o?at_medium=RSS&at_campaign=rss",
+      "description": "Paul Halley from Stevenston has had issues with his mail since the summer - and he is not alone.",
+      "published_at": "2026-12-18T16:59:05+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "09c35f15465d6011e478d8ecbb983adb5d5f47df1ffbe365c79107516d7a9170",
+      "title": "Palace boss Frank takes swipe at fixture congestion",
+      "url": "https://www.channelnewsasia.com/sport/palace-boss-frank-takes-swipe-fixture-congestion-6726091",
+      "description": "",
+      "published_at": "2026-12-18T16:53:07+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "8399b5bd266cf72805e3ebc0edad78688b830f22ab508a1b044bfa3af318a4f5",
+      "title": "Health strategy to ensure women 'are listened to'",
+      "url": "https://www.bbc.co.uk/news/articles/cmly77yjwxz2o?at_medium=RSS&at_campaign=rss",
+      "description": "The strategy admits the area has not always been addressed well, but aims to give women better care.",
+      "published_at": "2026-12-18T16:49:22+00:00",
+      "source": "BBC",
+      "categories": [
+        "Health"
+      ]
+    },
+    {
+      "id": "9061670a10f2c03a477760f3593910f3592627e0773f4110d9305a6a7f18a833",
+      "title": "Liverpool star pays community centre surprise Christmas visit",
+      "url": "https://www.bbc.co.uk/news/articles/cmj4r4x5x8yyo?at_medium=RSS&at_campaign=rss",
+      "description": "Szoboszlai visited Southdene Community Centre, Kirkby, bringing toys, pyjamas and selection boxes.",
+      "published_at": "2026-12-18T16:47:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "52efe99b1ed1723f2b584d5fca1f2be7566299cdddc1d80692a432028ede697a",
+      "title": "Baker caps big week as England take control in Johannesburg",
+      "url": "https://www.channelnewsasia.com/sport/baker-caps-big-week-england-take-control-in-johannesburg-6726086",
+      "description": "",
+      "published_at": "2026-12-18T16:42:41+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "72d2bdf575d54232418b0343bb5f7b9ed4b7126aefdb9e8d8825b8f720e76ebe",
+      "title": "Chris Mason:  Burnham seems determined to scrap the Lords - but can he deliver?",
+      "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+      "published_at": "2026-12-18T16:36:56+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
+      "id": "65df48535442941e972b47bb3c2e3c2227154ae13bb155cba9b06c46e5c8cee1",
+      "title": "Burnham seems determined to scrap the Lords - but can he deliver?",
+      "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+      "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+      "published_at": "2026-12-18T16:36:56+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
+      "id": "374624cef23a2e2415f9604b92075ddc5e4ce9d9d31264ba625524863b988079",
+      "title": "Child Jehovah's Witness can receive blood in surgery, court rules",
+      "url": "https://www.bbc.co.uk/news/articles/c6lywy3lzw5do?at_medium=RSS&at_campaign=rss",
+      "description": "It comes after the nine-year-old's parents said they could not consent to a transfusion due to their faith.",
+      "published_at": "2026-12-18T16:35:12+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "258b4090222f19395c4cdf9f1abe0854090eb9349a6bf3b829b2220d5535f653",
+      "title": "Law student charged with being member of IRA",
+      "url": "https://www.bbc.co.uk/news/articles/cq0747n8ypnpo?at_medium=RSS&at_campaign=rss",
+      "description": "Isobel Perrie Sullivan, 25, from Abbeylands Park in Clane, County Kildare appeared at the three-judge, non-jury court to be formally charged with the offence.",
+      "published_at": "2026-12-18T16:31:07+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
     {
       "id": "cc90bc88840c8ff299c2639f075d411dba86217e64097f2905e2fbcea74fc950",
       "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
@@ -10,6 +599,17 @@
       "source": "BBC",
       "categories": [
         "UK"
+      ]
+    },
+    {
+      "id": "b99edbef05fd2619d24d6ae97263e6e099ea513ec955c15b243913709fe690a5",
+      "title": "Driver who killed volunteer NHS blood courier 'who died helping others' sentenced",
+      "url": "https://www.bbc.co.uk/news/articles/cq23j3km3jgxo?at_medium=RSS&at_campaign=rss",
+      "description": "Roger King cut across a carriageway in an \"unsafe manoeuvre\" and hit the Blood Bikes Wales volunteer.",
+      "published_at": "2026-12-18T16:28:42+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
       ]
     },
     {
@@ -35,6 +635,17 @@
       ]
     },
     {
+      "id": "0491662c5b19dadda595cfac7bddaa03a56ddfb5c38324eb464d6d182d5f9ac0",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "description": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "published_at": "2026-12-18T16:24:32+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
       "id": "def0ab1cee193842bfad54de009d42006312dcc1e18699030e510c774aea3fac",
       "title": "Regulate liquid BBLs, coroner warns after woman's death",
       "url": "https://www.bbc.co.uk/news/articles/c6pw44w577wpo?at_medium=RSS&at_campaign=rss",
@@ -43,6 +654,29 @@
       "source": "BBC",
       "categories": [
         "England"
+      ]
+    },
+    {
+      "id": "a8b969d4afe84ec3008dfa38fa52fdb9049ec7a8e3186d164b2b66d4b877be6b",
+      "title": "Minimart linked to rape case closed down",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l0l554908o?at_medium=RSS&at_campaign=rss",
+      "description": "Two men convicted of sexual offences against children worked at the minimart in Doncaster.",
+      "published_at": "2026-12-18T16:20:39+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "a4dcdf1669dbbf00b135dfe9aeeb91e65c366ae0408beca78773a68ae169ef5c",
+      "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+      "url": "https://www.channelnewsasia.com/business/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays-6726071",
+      "description": "",
+      "published_at": "2026-12-18T16:19:30+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
       ]
     },
     {
@@ -57,6 +691,17 @@
       ]
     },
     {
+      "id": "3d9e3c39edc5463ca96761991fc33f7003aacac19671f62eb6da122c3436de71",
+      "title": "Devious accountant stole £690K from duke's estate",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyey9w56x7o?at_medium=RSS&at_campaign=rss",
+      "description": "A judge says \"well paid\" Wayne Ross repeatedly stole from the Duke of Northumberland's company.",
+      "published_at": "2026-12-18T16:15:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
       "id": "d4d9159097a4b9c31877bb87f82d7015cff58bfb8106d30f9356f24fda52c1c9",
       "title": "Chloe Mitchell's killer was among NI's most dangerous sex offenders",
       "url": "https://www.bbc.co.uk/news/articles/cwnv44l877q6o?at_medium=RSS&at_campaign=rss",
@@ -65,6 +710,17 @@
       "source": "BBC",
       "categories": [
         "UK"
+      ]
+    },
+    {
+      "id": "0fb1ff2aaefc8793b197a594f37d21d7b85362b1af64795a10d5c448c6c70589",
+      "title": "Boy's footballer dreams after 2,769 keepie-uppies",
+      "url": "https://www.bbc.co.uk/news/videos/cxzd9dpmv9nzo?at_medium=RSS&at_campaign=rss",
+      "description": "Ten-year-old Maxon from Bournemouth dreams of becoming a professional footballer.",
+      "published_at": "2026-12-18T16:12:44+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
       ]
     },
     {
@@ -375,6 +1031,17 @@
       ]
     },
     {
+      "id": "e3fef963e0b1901b3113f0f193a90e9e3ad3be07095716c9ba63c42e9058bbc6",
+      "title": "Tories regain Staffordshire seat from Reform UK",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2gdkpn0ko?at_medium=RSS&at_campaign=rss",
+      "description": "Winner Mark Sutton lost the Brewood seat to Chris Large in May 2025 after holding it for 12 years.",
+      "published_at": "2026-12-18T15:27:44+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
       "id": "b879a1685633f2e0b1ab5f4cd9b8d5558759e4c0de0ccb79093ed658aa90ff89",
       "title": "Five firms to work on A9 dualling contracts totalling almost £2bn",
       "url": "https://www.bbc.co.uk/news/articles/c6grerjd7zzro?at_medium=RSS&at_campaign=rss",
@@ -526,7 +1193,7 @@
       "id": "42621eb06d6440f2ac4810f52e5e388d492d6c5ffca0f41cb8d9321824756c19",
       "title": "Father and brother: family and community leaders bid farewell to Jacky Liang Jiecai",
       "url": "https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai",
-      "description": "This live article is freely available to our registered users. Please log in or create an account. Jacky Liang Jiecai, a 42-year-old Chinese immigrant from Guangdong province who worked as a chef in Brooklyn was attacked by teenagers on the night of November 25, the eve of the Thanksgiving holiday, while riding the New York City subway home from work. After a brutal attack caught on video and nine days in a coma, he died on December 4. Three minors have been charged in connection with his...",
+      "description": "This live article is freely available to our registered users. Please log in or create an account. Jacky Liang Jiecai was laid to rest on Friday at Moravian Cemetery on Staten Island after hundreds of mourners gathered outside the Wan Shou Funeral Home in Brooklyn. As the coffin was brought out, the crowd chanted “We are Jacky”, “Justice for Jacky” and “We want justice”. The emotion was raw. Liang’s cousin Jimmy Wu broke down in tears while speaking, and Liang’s 11-year-old son walked in the...",
       "published_at": "2026-12-18T14:30:15+00:00",
       "source": "SCMP",
       "categories": [
@@ -644,6 +1311,7 @@
       "published_at": "2026-12-18T14:00:56+00:00",
       "source": "BBC",
       "categories": [
+        "Entertainment & Arts",
         "Technology"
       ]
     },
@@ -753,7 +1421,7 @@
       "id": "a70de350126eb3ae6018997a7478fa8b6c434ce83e96ebfa357a94fc66a8f78b",
       "title": "Troubled CalMac ferry out of action until January due to new fault",
       "url": "https://www.bbc.co.uk/news/articles/c6d01191lz19o?at_medium=RSS&at_campaign=rss",
-      "description": "MV Glen Sannox was scheduled to cover a route as part of CalMac's winter plan, but will now not return until the new year.",
+      "description": "MV Glen Sannox will not return from annual maintenance until January, while delivery of two other ferries being built in Turkey is pushed back again.",
       "published_at": "2026-12-18T13:31:32+00:00",
       "source": "BBC",
       "categories": [
@@ -887,6 +1555,17 @@
     },
     {
       "id": "6fac4feebf641c21af109a5925435f76de51ae356d3db5df2650247e275f279b",
+      "title": "Jail for man who conspired to carry out gangland hit",
+      "url": "https://www.bbc.co.uk/news/articles/cwy800822lyyo?at_medium=RSS&at_campaign=rss",
+      "description": "Scott Lawlor was found to have messaged members of an organised crime group on an encrypted platform.",
+      "published_at": "2026-12-18T13:07:40+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "e1c8410e3564452c5985f42943edf846add1a4ff2fc723244c32f075abcd70dc",
       "title": "Jail for man who conspired to carry out gangland hit",
       "url": "https://www.bbc.co.uk/news/articles/cwy800822lyyo?at_medium=RSS&at_campaign=rss",
       "description": "Scott Lawlor was found to have messaged members of an organised crime group on an encrypted platform.",
@@ -1323,6 +2002,17 @@
       ]
     },
     {
+      "id": "9b1426cfe0b5060e17a79c0d8361511252ec59cfff28958dd1f537ae65ee14a2",
+      "title": "Man kidnapped by masked attackers",
+      "url": "https://www.bbc.co.uk/news/articles/cmglrrl4546ko?at_medium=RSS&at_campaign=rss",
+      "description": "The man was found a short time later and sustained a number of injuries during the incident.",
+      "published_at": "2026-12-18T12:10:48+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "44470e71819f462e252ee7cc1f4f90c041ee23408a45d46e3b30627660b46189",
       "title": "Dragons aim to end Cardiff's decade of dominance",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o?at_medium=RSS&at_campaign=rss",
@@ -1446,6 +2136,17 @@
       ]
     },
     {
+      "id": "ad2ccffd8e286ed050d2b75dac4d3972d1c104b2f992d95edc8e6f5e50ed2495",
+      "title": "Your pictures of Scotland",
+      "url": "https://www.bbc.co.uk/news/articles/ckdd1119er8zo?at_medium=RSS&at_campaign=rss",
+      "description": "A selection of photographs submitted to BBC Scotland News from around the country this week.",
+      "published_at": "2026-12-18T11:31:51+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
       "id": "4a7999f61815f7cb96beeedad40116096e978f06f8252426b9ae5fac0b88e001",
       "title": "Maresca wary of high-flying Hull as Man City look to regain momentum",
       "url": "https://www.channelnewsasia.com/sport/maresca-wary-high-flying-hull-man-city-look-regain-momentum-6725551",
@@ -1541,6 +2242,7 @@
       "published_at": "2026-12-18T11:05:57+00:00",
       "source": "BBC",
       "categories": [
+        "Politics",
         "Scotland"
       ]
     },
@@ -1752,6 +2454,7 @@
       "published_at": "2026-12-18T10:05:05+00:00",
       "source": "BBC",
       "categories": [
+        "Entertainment & Arts",
         "Health",
         "UK"
       ]
@@ -2139,6 +2842,17 @@
       ]
     },
     {
+      "id": "c3c98ca60c77649d34cf18336a6ff565f535fe381fdb8c25cd7d47a157a70c2c",
+      "title": "Palace statement was 'reasonable', Burnham says",
+      "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+      "description": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+      "published_at": "2026-12-18T08:37:28+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
       "id": "bfd42c5fc9e823f3621f1c9e6b6a58eea4c502970e292cb06abe1e12114c05e6",
       "title": "Japan to prepare military, industry and civilians for prolonged conflict under new security plan",
       "url": "https://www.channelnewsasia.com/east-asia/japan-security-prepare-military-civilians-prolonged-conflict-6725141",
@@ -2275,6 +2989,17 @@
       ]
     },
     {
+      "id": "524845dbe2b1c19d8f1dcc1da45870b91a5bc4cd3ca2c504ce173f1e09ea0f0e",
+      "title": "Aer Lingus staff call off strike action over Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cvx2xxzd3w3ko?at_medium=RSS&at_campaign=rss",
+      "description": "The Fórsa trade union confirmed a breakthrough in talks following intensive negotiations with Aer Lingus.",
+      "published_at": "2026-12-18T07:56:19+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "faf763aebf952e68b6db261ac227194620b0b60ebabe16f553c91638bd160d38",
       "title": "Scotland's papers: King's warning over Lords plan and killer 'brought to justice'",
       "url": "https://www.bbc.co.uk/news/articles/c65y11xyezl9o?at_medium=RSS&at_campaign=rss",
@@ -2338,7 +3063,8 @@
       "published_at": "2026-12-18T07:48:21+00:00",
       "source": "BBC",
       "categories": [
-        "Business"
+        "Business",
+        "World"
       ]
     },
     {
@@ -2432,6 +3158,17 @@
       "source": "BBC",
       "categories": [
         "Entertainment & Arts"
+      ]
+    },
+    {
+      "id": "4dd3f2ef03e93fe3c67192b56ff73fba812c529a2116fbe74235bb473ea662bd",
+      "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
+      "url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+      "description": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+      "published_at": "2026-12-18T07:13:45+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
       ]
     },
     {
@@ -2638,7 +3375,8 @@
       "published_at": "2026-12-18T06:25:11+00:00",
       "source": "BBC",
       "categories": [
-        "UK"
+        "UK",
+        "Wales"
       ]
     },
     {
@@ -2939,7 +3677,8 @@
       "published_at": "2026-12-18T06:03:26+00:00",
       "source": "BBC",
       "categories": [
-        "UK"
+        "UK",
+        "Wales"
       ]
     },
     {
@@ -4638,7 +5377,8 @@
       "published_at": "2026-12-17T21:06:24+00:00",
       "source": "BBC",
       "categories": [
-        "UK"
+        "UK",
+        "Wales"
       ]
     },
     {
@@ -5015,7 +5755,8 @@
       "source": "BBC",
       "categories": [
         "Entertainment & Arts",
-        "Health"
+        "Health",
+        "Wales"
       ]
     },
     {
@@ -5176,6 +5917,7 @@
       "published_at": "2026-12-17T18:04:21+00:00",
       "source": "BBC",
       "categories": [
+        "Politics",
         "Wales"
       ]
     },
@@ -6417,6 +7159,7 @@
       "published_at": "2026-12-17T14:33:15+00:00",
       "source": "BBC",
       "categories": [
+        "Entertainment & Arts",
         "UK"
       ]
     },
@@ -7137,6 +7880,17 @@
     },
     {
       "id": "ae891f966b2348e19bb64e96f503280dc79ed5cd7ece46ed55ee377b7c01c169",
+      "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
+      "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+      "description": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+      "published_at": "2026-12-17T13:23:16+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics"
+      ]
+    },
+    {
+      "id": "fe944afd2463542fcb3574ac7a212171d9e8fdeb772baae86aa5bfffe4a1617d",
       "title": "Analysis: Burnham's 10-year plan felt like the launch of a personal manifesto",
       "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
       "description": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
@@ -10589,6 +11343,17 @@
       "source": "BBC",
       "categories": [
         "UK"
+      ]
+    },
+    {
+      "id": "5bd9187da6ab78d256c643671beb02ab0dad2f182820b36b630354f00f3ea6d2",
+      "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
+      "description": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
+      "published_at": "2026-12-17T01:07:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "Entertainment & Arts"
       ]
     },
     {
@@ -148437,1174 +149202,6 @@
       "source": "BBC",
       "categories": [
         "UK"
-      ]
-    },
-    {
-      "id": "5f17af9f604a77f73ad625cd497a581dfb09b5012ddb4797617f94a982dc9792",
-      "title": "TfL photocard breach exposes 265,000 customers",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kz3lgdz5o?at_medium=RSS&at_campaign=rss",
-      "description": "Names, addresses, dates of birth and security answers were accessed, Transport for London says.",
-      "published_at": "2026-11-18T20:49:53+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "b3b8e1f522e1b7bb004ab167160968e4d4ccc008b7d1279ec06f94ccebda05d0",
-      "title": "UK government asks for Russell Brand's YouTube account to be removed",
-      "url": "https://www.bbc.co.uk/news/articles/cmgrenln8p29o?at_medium=RSS&at_campaign=rss",
-      "description": "The comments came after YouTube owner Google refused a government request to remove a clip posted by the wife of the jailed comedian in which he claims he is innocent.",
-      "published_at": "2026-11-18T20:48:58+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts",
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "df75f84fba1f8205ae1b5334ae9916f275d8e3db6f987bf56be18a5a29d6e16f",
-      "title": "Anthropic IPO to mint thousands of millionaires",
-      "url": "https://www.channelnewsasia.com/business/anthropic-ipo-mint-thousands-millionaires-6563771",
-      "description": "",
-      "published_at": "2026-11-18T20:43:34+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "439494107fef33634286259ba506bc07e688cc87acf1c5c7593d1f47e26e3c6f",
-      "title": "Reconstruction begins at Limoges City Hall after devastating fire",
-      "url": "https://www.france24.com/en/reconstruction-begins-at-limoges-city-hall-after-devastating-fire",
-      "description": "It's been a month since the nationwide protests that degenerated in violence across France. The dramatic pictures of the historic City Hall in the French city of Limoges set on fire made headlines worldwide. To the relief of many, the reconstruction work on the building has now begun. Since the fire, donations have poured in and already about 80 percent of the necessary funding has been secured. FRANCE 24's Caitlin Brown reports.",
-      "published_at": "2026-11-18T20:31:40+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "79de87f59ca4a59c658f670e27966998ae4c2abe7985697d8ddde44a32f8f4e7",
-      "title": "Torrential rain causes widespread flooding in South Florida",
-      "url": "https://www.bbc.co.uk/news/videos/crgj3205jv98o?at_medium=RSS&at_campaign=rss",
-      "description": "Entire neighbourhoods remain under water as disruptions impact schools, roads, hospitals and airports.",
-      "published_at": "2026-11-18T20:29:18+00:00",
-      "source": "BBC",
-      "categories": [
-        "Science & Environment"
-      ]
-    },
-    {
-      "id": "ba0930495b6574ddd66458b778d75a55bb8cdf063f32b4e4181111b5a083c544",
-      "title": "Israeli military launches rare ground operation in Gaza beyond Yellow Line",
-      "url": "https://www.bbc.co.uk/news/articles/cw8r7510degno?at_medium=RSS&at_campaign=rss",
-      "description": "Hamas condemns the incursion, which the Israeli military says is dismantling a \"terror tunnel\", as a \"flagrant\" ceasefire violation.",
-      "published_at": "2026-11-18T20:14:57+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "3066a8976e75214d655c06d0fd5a52ca434d9a117c6821e6853cbac9f8ae89a7",
-      "title": "Failings contributed to arson attack deaths, family tells inquest",
-      "url": "https://www.bbc.co.uk/news/articles/cq8085jyn1jdo?at_medium=RSS&at_campaign=rss",
-      "description": "The family of a woman who was murdered, along with her four children, say police failed to intervene.",
-      "published_at": "2026-11-18T20:12:07+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "cd85a2da9bf9dd141968fa92090805d66864975d04a849b8af22c0a400afee6b",
-      "title": "'Dim achos dilys' dros uno heddluoedd Cymru, yn ôl cyn-gomisiynydd",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c6z9dp44wpggo?at_medium=RSS&at_campaign=rss",
-      "description": "Byddai lleihau nifer yr heddluoedd yng Nghymru o bedwar i un yn arwain at \"ganlyniadau difrifol\", yn ôl cyn-gomisiynydd Heddlu Gogledd Cymru.",
-      "published_at": "2026-11-18T20:08:49+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "45e8302562d6448bf7e6d1554b9f0c52a5ef21684aada3a156cdfe6a67d10f4e",
-      "title": "William and Kate meet PM Modi as they wrap up India tour",
-      "url": "https://www.bbc.co.uk/news/articles/cq62ped2ypy4o?at_medium=RSS&at_campaign=rss",
-      "description": "The meeting in New Delhi was a late addition to the royal couple's India visit, which also included their appearance at the annual Earthshot Prize",
-      "published_at": "2026-11-18T20:07:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "08e5194317c7e465d6480c7de831ad7a5c54d5f014b09a14c9487d583741cc79",
-      "title": "William and Kate meet PM Modi as they wrap up India tour",
-      "url": "https://www.bbc.co.uk/news/articles/cq62ped2ypy4o?at_medium=RSS&at_campaign=rss",
-      "description": "The meeting in New Delhi was a late addition to the royal couple's India visit, which also included their appearance at the annual Earthshot Prize",
-      "published_at": "2026-11-18T20:07:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK",
-        "World"
-      ]
-    },
-    {
-      "id": "546634803ea8d203b3cbefc67961d5bb95b116b3ac8d9bbd2f840ea7012b17df",
-      "title": "EU proposes 45-billion-euro Ukraine loan for 2027",
-      "url": "https://www.channelnewsasia.com/world/eu-proposes-45-billion-euro-ukraine-loan-2027-6563706",
-      "description": "The loan would cover most of Ukraine's €70 billion funding gap, with EU leaders set to discuss the proposal at a summit next week.",
-      "published_at": "2026-11-18T20:06:52+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "ed7cdb9f5a0fc6f66835e6431759b94ed14b4c0d70260c93966b371c0b93be76",
-      "title": "Minister criticises Belfast IT firm's notification delay over credit unions data breach",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg291vp0z9o?at_medium=RSS&at_campaign=rss",
-      "description": "Robert Troy said about 40 Irish credit unions are affected by the breach, which is believed to be linked to Wellington IT, a firm based in Belfast.",
-      "published_at": "2026-11-18T20:05:50+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "fc642c7a0c6157d008ee142b6d1251d58f40b1a5e5c25c7243ae2aeb1ee2443a",
-      "title": "Minister criticises Belfast IT firm's notification delay over credit unions data breach",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg291vp0z9o?at_medium=RSS&at_campaign=rss",
-      "description": "Robert Troy said about 40 Irish credit unions are affected by the breach, which is believed to be linked to Wellington IT, a firm based in Belfast.",
-      "published_at": "2026-11-18T20:05:50+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "411bf988a648a96e7d05d3acf5598f3286adda1b95f601ce66bbac31f39d24ba",
-      "title": "Minister criticises Belfast IT firm's notification delay over credit unions data breach",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg291vp0z9o?at_medium=RSS&at_campaign=rss",
-      "description": "Robert Troy said about 40 Irish credit unions are affected by the breach, which is believed to be linked to Wellington IT, a firm based in Belfast.",
-      "published_at": "2026-11-18T20:05:50+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "2ed471adf39e9cf47c8ceaac1b57433dc1a745ecf5427ce33509a3155c67925a",
-      "title": "US Democrats nominate Jeffries to be first Black House speaker",
-      "url": "https://www.france24.com/en/us-democrats-nominate-jeffries-to-be-first-black-house-speaker",
-      "description": "Hakeem Jeffries is on the cusp of becoming the first Black speaker of the US House of Representatives after Democrats elected him their leader Wednesday following a sweeping midterm election triumph. Jeffries faced no declared challenger, although opposition from some newly elected progressives had exposed divisions over how Democrats should wield their newfound power. FRANCE 24's Fraser Jackson reports from Washington.",
-      "published_at": "2026-11-18T19:58:23+00:00",
-      "source": "France 24",
-      "categories": [
-        "Americas",
-        "World"
-      ]
-    },
-    {
-      "id": "1b21613c94ca13c46b149112223655cfb4881dd832f932f26d81ad1515b0ff54",
-      "title": "Israeli army launches ground operation in Hamas-controlled area of Gaza",
-      "url": "https://www.france24.com/en/israeli-army-launches-ground-operation-in-hamas-controlled-area-of-gaza",
-      "description": "The Israeli military said it had launched an operation on Wednesday in a Hamas-controlled area of central Gaza, where an AFP journalist saw Israeli tanks position themselves east of the Nuseirat refugee camp. The rare ground operation comes after inconclusive Israeli elections, with the opposition's Gadi Eisenkot trying to form a government without caretaker prime minister Benjamin Netanyahu, who has built his brand on saying he will ensure Israel's security. FRANCE 24's Daniel Whittington reports.",
-      "published_at": "2026-11-18T19:55:15+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "ef1edeba7c3c25fd758838896e11030f8a8146faa5b0e82d32c67bedd40b8d6a",
-      "title": "Officer in tears as she admits errors in fatal crash inquiry",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vgq9y2q0o?at_medium=RSS&at_campaign=rss",
-      "description": "PC Lauren Livingstone said she could not remember if searches were carried out at the two missing women's homes.",
-      "published_at": "2026-11-18T19:53:39+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "57f70c64e0cdcc59cfb6053978fdba67955df6f7d664557b0e276c451e1f83d1",
-      "title": "Officer in tears as she admits errors connected to fatal crash inquiry, hearing told",
-      "url": "https://www.bbc.co.uk/news/articles/crq5vgq9y2q0o?at_medium=RSS&at_campaign=rss",
-      "description": "PC Lauren Livingstone said she could not remember if searches were carried out at the two missing women's homes.",
-      "published_at": "2026-11-18T19:53:39+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "3f7d520dea5b629dc2dea5ca1aa6a5411af9b295d0e4b4f6a79447dd7c1d826b",
-      "title": "Pope prays with families of the Disappeared during special audience",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjw5glv3vo?at_medium=RSS&at_campaign=rss",
-      "description": "Family members attended a special audience with the Pope in St Peter's Square.",
-      "published_at": "2026-11-18T19:50:49+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "4c2362d6f46e5b638d50fd464fa3ec3d79320d6b9e4ecbcdb4df7f44388a5ac6",
-      "title": "Pope prays with families of the Disappeared during special audience",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjw5glv3vo?at_medium=RSS&at_campaign=rss",
-      "description": "Family members attended a special audience with the Pope in St Peter's Square.",
-      "published_at": "2026-11-18T19:50:49+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "83d88a87e3137ce5952203ddce19858325d604cc180eb41d1fde8ec758cff673",
-      "title": "'Netanyahu's only 2 tickets are racism or starting a war: He stopped acting as a democratic player'",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261118-netanyahu-s-only-2-tickets-are-racism-or-starting-a-war-he-stopped-acting-as-a-democratic-player",
-      "description": "François Picard is pleased to welcome Israeli writer and filmmaker Etgar Keret, author of \"The Seven Good Years\", joining us from Tel Aviv. Keret argues that Netanyahu is seeking to remain in power, at any cost, including delegitimizing Arab parties and prolonging conflict. “For him, it could be a never-ending war as long as he's in power. He has no incentive to stop it,” he warns. Keret also calls for Israelis to examine how the war in Gaza was conducted, arguing that “the media as a whole ignored the war.”",
-      "published_at": "2026-11-18T19:45:16+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "b42eba80f64c46760a1ab7773db0f1eced34be2ba73764a3a3fa05f89cef16b0",
-      "title": "Xi welcomes Trump: Does Nvidia scandal upend US-China AI race?",
-      "url": "https://www.france24.com/en/tv-shows/the-debate/20261118-xi-welcomes-trump-does-nvidia-scandal-upend-us-china-ai-race",
-      "description": "You can strike Jensen Huang from the guest list, but good luck steering dinner conversation away from the topic in Shenzhen. The co-founder of the AI computing giant was set to accompany the US president to the APEC summit before he was undone by revelations of a dalliance with a Chinese national that happened to coincide with a Singapore client's backdoor skirting of sanctions on its powerful H200 chips.",
-      "published_at": "2026-11-18T19:42:17+00:00",
-      "source": "France 24",
-      "categories": [
-        "Asia/Pacific",
-        "World"
-      ]
-    },
-    {
-      "id": "c3d427f6be71fc1ad1e8b4f1b244b49eb7037be0484f04ef5892733aaa7f114a",
-      "title": "How high is UK inflation and how will you be affected?",
-      "url": "https://www.bbc.co.uk/news/videos/cxp80q5pv4q5o?at_medium=RSS&at_campaign=rss",
-      "description": "Prices rose 3.6% in the year to October, mainly because of higher petrol and diesel prices, official figures show.",
-      "published_at": "2026-11-18T19:37:27+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "a7e1135601cce2825b83ba813ea33099119b4b1e7b05a907b831f8dafbcb1e95",
-      "title": "How high is UK inflation and how will you be affected?",
-      "url": "https://www.bbc.co.uk/news/videos/cxp80q5pv4q5o?at_medium=RSS&at_campaign=rss",
-      "description": "Prices rose 3.6% in the year to October, mainly because of higher petrol and diesel prices, official figures show.",
-      "published_at": "2026-11-18T19:37:27+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "d8ee8abcb1f6fcfb08151cfaae2c003da683a1a5aed358364040243a73922590",
-      "title": "Raise The Colours member guilty of dancefloor murder",
-      "url": "https://www.bbc.co.uk/news/articles/cmd71dz58dnvo?at_medium=RSS&at_campaign=rss",
-      "description": "Billy Allison punched Matthew O'Gara in the neck at a bar in Lichfield in May.",
-      "published_at": "2026-11-18T19:15:27+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "64787639d4cdf6296ec061719fc30daa061f86a90a5acf162c3d083b53346570",
-      "title": "Raise The Colours member guilty of dancefloor murder",
-      "url": "https://www.bbc.co.uk/news/articles/cmd71dz58dnvo?at_medium=RSS&at_campaign=rss",
-      "description": "Billy Allison punched Matthew O'Gara in the neck at a bar in Lichfield in May.",
-      "published_at": "2026-11-18T19:15:27+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "4e81884d5a3e85910edc46f543c66174272f9e68e2a59b911dc17fd729defd37",
-      "title": "Police chief says racists and misogynists working inside force",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjw4d2gd3o?at_medium=RSS&at_campaign=rss",
-      "description": "Wales' four police chiefs were asked how they were clamping down on misconduct \"in a post-Sarah Everard era\".",
-      "published_at": "2026-11-18T19:10:40+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK",
-        "Wales"
-      ]
-    },
-    {
-      "id": "66d4e639f0adca70271d0e5ce090343ff786b7c190ac7b8761347e7278febf4f",
-      "title": "Police chief says racists and misogynists working inside force",
-      "url": "https://www.bbc.co.uk/news/articles/cm0qjw4d2gd3o?at_medium=RSS&at_campaign=rss",
-      "description": "Wales' four police chiefs were asked how they were clamping down on misconduct \"in a post-Sarah Everard era\".",
-      "published_at": "2026-11-18T19:10:40+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK",
-        "Wales"
-      ]
-    },
-    {
-      "id": "bd4a58469e9bb143775b148e882cf7983714a7187316fdb701d80f339e8ba80c",
-      "title": "From kit boy to manager at 28 - Dumbarton appoint Fellowes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c61k9mz9vvkyo?at_medium=RSS&at_campaign=rss",
-      "description": "Martin Fellowes becomes the youngest manager in SPFL history, taking on the Dumbarton job at the age of 28.",
-      "published_at": "2026-11-18T19:09:00+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "f11e7ba27559ad174c5184e58c1a3a3c3456177b2e9f661f4b294b83ad3854f7",
-      "title": "US and Venezuela sign deal to re-establish military ties during Hegseth visit",
-      "url": "https://www.scmp.com/news/world/americas/article/3374965/us-and-venezuela-sign-deal-re-establish-military-ties-during-hegseth-visit",
-      "description": "The United States and Venezuela have signed a deal to re-establish military ties, from training to intelligence sharing, US Defence Secretary Pete Hegseth said Wednesday on a visit with the South American nation’s interim leaders. Hegseth said that following the January capture of Venezuelan President Nicolas Maduro by the US military, the country “has gone from our most aggressive regional threat to a compliant security partner”. He also praised the “close cooperation” with interim President...",
-      "published_at": "2026-11-18T19:01:08+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "b8044f81b2d5c17a766e5ccad83e9da5cfdda4e8247f1fb9524f62c3d23148b6",
-      "title": "Hegseth makes surprise trip to Venezuela, renews military cooperation",
-      "url": "https://www.france24.com/en/americas/20261118-hegseth-makes-surprise-trip-to-venezuela-renews-military-cooperation",
-      "description": "US Defence Secretary Pete Hegseth made an unannounced visit to Caracas on Wednesday, announcing a resumption of military cooperation with Venezuela and vowing to crack down on drug traffickers. The trip marks the highest-level US visit since the ouster of Nicolas Maduro in January, signalling a dramatic shift in relations between the two countries.",
-      "published_at": "2026-11-18T18:59:20+00:00",
-      "source": "France 24",
-      "categories": [
-        "Americas",
-        "World"
-      ]
-    },
-    {
-      "id": "23b2153709419d997bc7b1c46875ccfc66d9d82b4c47f88f4a1c1b021a222de2",
-      "title": "Ferries boss says Ferguson shipyard should not get new CalMac contracts",
-      "url": "https://www.bbc.co.uk/news/articles/cr930ldw0z0do?at_medium=RSS&at_campaign=rss",
-      "description": "CMAL chief executive says he is opposed to directly awarding new ship orders to the nationalised firm, despite it being Scottish government policy.",
-      "published_at": "2026-11-18T18:53:46+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "517d43cfef15bdc2d9041cd6b10f575f961e1b6d73f81ee9b810161844107eb2",
-      "title": "Ferries boss says Ferguson shipyard should not get new CalMac contracts",
-      "url": "https://www.bbc.co.uk/news/articles/cr930ldw0z0do?at_medium=RSS&at_campaign=rss",
-      "description": "CMAL chief executive says he is opposed to directly awarding new ship orders to the nationalised firm, despite it being Scottish government policy.",
-      "published_at": "2026-11-18T18:53:46+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "7522f6989f591c7b4d25c4967db862d8c86ecdd88aac99f85b4acde66802dff2",
-      "title": "US women's coach Hayes leaning on veterans for World Cup qualifier",
-      "url": "https://www.channelnewsasia.com/sport/us-womens-coach-hayes-leaning-veterans-world-cup-qualifier-6563671",
-      "description": "",
-      "published_at": "2026-11-18T18:52:46+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "ad61954bd8ff482919c69b9ef594f9ae75841249b6dc95b7d48f8eafc1f31fb4",
-      "title": "Israel army launches ground operation in Hamas-controlled area of Gaza",
-      "url": "https://www.channelnewsasia.com/world/israel-army-launches-ground-operation-in-hamas-controlled-area-gaza-6563626",
-      "description": "The Israeli military said the operation aimed to remove threats to its troops, while residents reported heavy shelling and gunfire.",
-      "published_at": "2026-11-18T18:51:11+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "bb84532cf4764d53ae8402eddc43023cb30d13a10a65761648c5c53715b0696f",
-      "title": "'Lip King unbothered' when mum collapsed after BBL procedure",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrg02nkpjeo?at_medium=RSS&at_campaign=rss",
-      "description": "Alice Webb died in 2024 after having a procedure known as a Brazilian Butt Lift, an inquest hears.",
-      "published_at": "2026-11-18T18:49:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "755ea0625275f06480d65270d08be7169ba3600b5069c1de5ebe0bb55405d595",
-      "title": "Man jailed for recording female colleagues using toilet",
-      "url": "https://www.bbc.co.uk/news/articles/cje39ngn2n2no?at_medium=RSS&at_campaign=rss",
-      "description": "David O'Hara, 44, of Sea Coast Road in Limavady, had previously pleaded guilty to voyeurism by planting a camera in a unisex toilet.",
-      "published_at": "2026-11-18T18:49:00+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "61cfbeee98e8b699dca5ac5532340644e1252513809e66a1c2fa20d747b6a6a0",
-      "title": "Is there bad news for young people in Wales' budget?",
-      "url": "https://www.bbc.co.uk/news/videos/c69q8jev104yo?at_medium=RSS&at_campaign=rss",
-      "description": "There are concerns that young people might miss out on opportunities after the Welsh government's draft budget.",
-      "published_at": "2026-11-18T18:46:36+00:00",
-      "source": "BBC",
-      "categories": [
-        "Education & Family"
-      ]
-    },
-    {
-      "id": "4c500f6040999a7b6f70535dc9085e5d8ae94b2c4913d3bf8c0127aae46c1b0b",
-      "title": "GTA VI frenzy spotlights potential insurance risks lurking in digital infrastructure",
-      "url": "https://www.channelnewsasia.com/business/gta-vi-frenzy-spotlights-potential-insurance-risks-lurking-in-digital-infrastructure-6563661",
-      "description": "",
-      "published_at": "2026-11-18T18:45:26+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "4952ba6325b6414cd1f09314ac92168cc4e7253e106cb857381616b7de9c2f84",
-      "title": "Jury discharged in trial over baby's death",
-      "url": "https://www.bbc.co.uk/news/articles/cmzx9k3xeqexo?at_medium=RSS&at_campaign=rss",
-      "description": "The pair are due to face a retrial in connection with the death of the one-year-old girl, in 2025.",
-      "published_at": "2026-11-18T18:44:39+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "d9f31fe50558e682a54fa2147bee4120aaf9d709a2c57af6450378d93f711e19",
-      "title": "Ministers approve two controversial electricity substations",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80xj0v94zo?at_medium=RSS&at_campaign=rss",
-      "description": "The SSEN Transmission projects were opposed by Highland and Aberdeenshire councils.",
-      "published_at": "2026-11-18T18:38:31+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "f01e8fedd65728eebcfc19056346c4861ca8acd8f05fb5c150503d643551f192",
-      "title": "El Salvador’s Bukele says his troops destroyed gang leader’s mansion in Haiti",
-      "url": "https://www.scmp.com/news/world/americas/article/3374964/el-salvadors-bukele-says-his-troops-destroyed-gang-leaders-mansion-haiti",
-      "description": "El Salvador’s President Nayib Bukele said on Wednesday that his troops had demolished the lavish home of a prominent gang leader in Haiti known as Jeff. It was not immediately clear if he was killed. Bukele posted a video on social media that begins with old footage of Jeff posing in front of his mansion in the Caribbean country and then cuts to Salvadorean helicopters flying towards it as they fire shot after shot, with big plumes of smoke rising from Jeff’s home. “My gift to the Haitian people...",
-      "published_at": "2026-11-18T18:34:47+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "9cc085924149ef1d2508380d6ea940c351bbca6291b99e96c989f27ed9a25cf7",
-      "title": "US Democrats put Trump inner circle on notice over investigations",
-      "url": "https://www.channelnewsasia.com/world/us-democrats-trump-investigation-garcia-epstein-6563571",
-      "description": "Robert Garcia, the top Democrat on the House Oversight Committee, sent 12 letters targeting figures including the US president's sons, JD Vance and Jared Kushner.",
-      "published_at": "2026-11-18T18:27:48+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "00ad35b2a07549e877a018c9eadb70dde3dd197785888b885d58f42547f97b33",
-      "title": "Hotel owner ran up £160k water bill debt, court hears",
-      "url": "https://www.bbc.co.uk/news/articles/cj20q5n5d94do?at_medium=RSS&at_campaign=rss",
-      "description": "Sheikh Abid Gulzar is accused of fraud, alongside co-defendant Manasdeep Singh, which both deny.",
-      "published_at": "2026-11-18T18:21:10+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "7cff755d76e04960ffbd3dd2299df1c109ee808cb389631e8ce5387ab61806e1",
-      "title": "Council wins legal fight against flags on lamp-posts",
-      "url": "https://www.bbc.co.uk/news/articles/ckq5vg81805qo?at_medium=RSS&at_campaign=rss",
-      "description": "An interim High Court injunction prevents anyone putting Union or St George's flags on lamp-posts and bridges in Birmingham.",
-      "published_at": "2026-11-18T18:19:34+00:00",
-      "source": "BBC",
-      "categories": [
-        "England",
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "a2b5f88578c6fa046d6f8679cbe85ea568a82960fbf41ed4d652a39b4ab102b7",
-      "title": "Council wins legal fight against flags on lamp-posts",
-      "url": "https://www.bbc.co.uk/news/articles/ckq5vg81805qo?at_medium=RSS&at_campaign=rss",
-      "description": "In her decision, Judge Emma Kelly says there was a \"compelling need\" to grant the interim injunction.",
-      "published_at": "2026-11-18T18:19:34+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "80382895938b14a5ce5fdc9d32b1fde216d25a39d5d76a5e8dd78b30f314a417",
-      "title": "Grand Theft Auto staff 'caught red-handed' in confidentiality breach, tribunal hears",
-      "url": "https://www.bbc.co.uk/news/articles/cmn80y2vxd2po?at_medium=RSS&at_campaign=rss",
-      "description": "Rockstar Games said it took action after staff discussed confidential information on a Discord server which had hundreds of members.",
-      "published_at": "2026-11-18T18:17:38+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland",
-        "UK"
-      ]
-    },
-    {
-      "id": "131ace6224de28a63130773c803e26bf5887d08b179446b298c9167eeb3a93e4",
-      "title": "Grand Theft Auto staff 'caught red-handed' in confidentiality breach, tribunal hears",
-      "url": "https://www.bbc.co.uk/news/articles/cmn80y2vxd2po?at_medium=RSS&at_campaign=rss",
-      "description": "Rockstar Games said it took action after staff discussed confidential information on a Discord server which had hundreds of members.",
-      "published_at": "2026-11-18T18:17:38+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "a3bc40ee176274dcc7696c2adce86fcdf1932c557f032dcab95f8fab470b3e93",
-      "title": "Grand Theft Auto staff 'caught red-handed' in confidentiality breach, tribunal hears",
-      "url": "https://www.bbc.co.uk/news/articles/cmn80y2vxd2po?at_medium=RSS&at_campaign=rss",
-      "description": "Rockstar Games said it took action after staff discussed confidential information on a Discord server which had hundreds of members.",
-      "published_at": "2026-11-18T18:17:38+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "284686dbfca4cb4614d7cf36f5124e4eaf342652b931fc104a202526a7c33b04",
-      "title": "Why Ukraine keeps trying to bring down Russia's bridge to Crimea",
-      "url": "https://www.france24.com/en/europe/20261118-why-ukraine-keeps-trying-to-bring-down-russia-s-bridge-to-crimea",
-      "description": "A Ukrainian drone and missile strike on Monday night brought down a stretch of the bridge linking the annexed Crimean Peninsula to Russia, potentially crippling a route long used by Moscow to move men and materiel into Crimea and the southern front. Here’s why Kyiv keeps testing its strength against an infrastructure project that has become synonymous with Russian President Vladimir Putin’s 2014 seizure of the peninsula.",
-      "published_at": "2026-11-18T18:17:34+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "7eb3d4663ec5a411f3ed5065f9f643c212d9bf8403146217d273b2798f6ad78e",
-      "title": "Texas resumes issuing data center air permits, regulator says",
-      "url": "https://www.channelnewsasia.com/business/texas-resumes-issuing-data-center-air-permits-regulator-says-6563606",
-      "description": "",
-      "published_at": "2026-11-18T18:16:46+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "ce7ccdbfb7088370cc2c5dba534e3dd96bd994f8122fe12781a6d623905e9418",
-      "title": "Binance says it has court order to get back crypto frozen after $6.3 billion heist",
-      "url": "https://www.channelnewsasia.com/business/binance-says-it-has-court-order-get-back-crypto-frozen-after-63-billion-heist-6563601",
-      "description": "",
-      "published_at": "2026-11-18T18:12:28+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News"
-      ]
-    },
-    {
-      "id": "23bec597441c6e37d6f796a3fb03ac954280c6d840a77ec3d2565768868d9bcb",
-      "title": "UAE Court orders freeze on crypto tokens stolen from Binance wallets",
-      "url": "https://www.channelnewsasia.com/business/uae-court-orders-freeze-crypto-tokens-stolen-binance-wallets-6563601",
-      "description": "",
-      "published_at": "2026-11-18T18:12:28+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "43aa0a2bc8b3d87cdcf6d56272ade3142a1a5dce030e38871792000343d85997",
-      "title": "Three men arrested over Edinburgh  pub shooting",
-      "url": "https://www.bbc.co.uk/news/articles/crz6qpyyy9x8o?at_medium=RSS&at_campaign=rss",
-      "description": "One injured person was treated at the scene after shots were fired at a bar in Gilmerton last month.",
-      "published_at": "2026-11-18T18:05:57+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "7d33be8af7b251a352fa7475a1cb50b52c4af0ece67031306ba6d0098af967f5",
-      "title": "Three men arrested over Edinburgh  pub shooting",
-      "url": "https://www.bbc.co.uk/news/articles/crz6qpyyy9x8o?at_medium=RSS&at_campaign=rss",
-      "description": "One injured person was treated at the scene after shots were fired at a bar in Gilmerton last month.",
-      "published_at": "2026-11-18T18:05:57+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "07565b53b0b52a1ab7b5ab2fa0b451025a716cc92d853883017198d4dbb3db7a",
-      "title": "Chinese executive convicted in case linked to Bangkok tower collapse",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3374963/chinese-executive-convicted-case-linked-bangkok-tower-collapse",
-      "description": "A court in Thailand on Wednesday found a Chinese executive and Thai shareholders of a Thai subsidiary of a Chinese state-owned construction company guilty of illegally operating a business in Thailand in a case related to the collapse of a Bangkok office building last year. At least 92 people died on March 28, 2025, when an earthquake struck the partially built high-rise, which was to house the State Audit Office. It was the only building in Thailand to collapse completely due to the...",
-      "published_at": "2026-11-18T18:03:50+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "a6d76b56c310769c1b84e100a613de9807cf235463bf0dabefc4aee53c377e73",
-      "title": "Driver pleads guilty to causing deaths of married couple and friend",
-      "url": "https://www.bbc.co.uk/news/articles/c8qlqd9qw1z6o?at_medium=RSS&at_campaign=rss",
-      "description": "Josh McGleenan of Ashveagh in Benburb had been due to go on trial at Newry Crown Court on Tuesday for causing the deaths of three people.",
-      "published_at": "2026-11-18T18:03:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "e34762b8d2c484135cc4e5b29eb4e58ad4a2ddab03d55487867fe7e08f4ca66c",
-      "title": "Driver pleads guilty to causing deaths of married couple and friend",
-      "url": "https://www.bbc.co.uk/news/articles/c8qlqd9qw1z6o?at_medium=RSS&at_campaign=rss",
-      "description": "Josh McGleenan of Ashveagh in Benburb had been due to go on trial at Newry Crown Court on Tuesday for causing the deaths of three people.",
-      "published_at": "2026-11-18T18:03:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "8b223a40f135631585ea552ae93584d17672bbb9b5067a500d515c10fc0db70e",
-      "title": "Tandy considers Wales changes for Australia",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmx27pg95gvqo?at_medium=RSS&at_campaign=rss",
-      "description": "Wales head coach Steve Tandy is considering freshening up his team to face Australia on Saturday following the famous victory against New Zealand.",
-      "published_at": "2026-11-18T18:01:17+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "bad1f3a43617909edefaba539fd692636b364b73c5cde2ea27fac66f0ea85b04",
-      "title": "'Good for the people' if politicians stopped doing media, says NI secretary of state",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjw7xqqwlo?at_medium=RSS&at_campaign=rss",
-      "description": "Sir Chris Bryant said all that \"talking to the media emphasises the divisions rather than the collaborations\".",
-      "published_at": "2026-11-18T18:01:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland",
-        "UK"
-      ]
-    },
-    {
-      "id": "0c05b01ba0c774e6b62c008ee337c2ded853361dbf1cd96b81ecf558c5154d2e",
-      "title": "'Good for the people' if politicians stopped doing media, says NI secretary of state",
-      "url": "https://www.bbc.co.uk/news/articles/cr0qjw7xqqwlo?at_medium=RSS&at_campaign=rss",
-      "description": "Sir Chris Bryant said all that \"talking to the media emphasises the divisions rather than the collaborations\".",
-      "published_at": "2026-11-18T18:01:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "34f296b4c9e5afc9e319354a087a6d114d778a082d382e73775984832fc43f6d",
-      "title": "Rape retrial for Kosovan soldier is dropped",
-      "url": "https://www.bbc.co.uk/news/articles/cq1k9mpjy0kpo?at_medium=RSS&at_campaign=rss",
-      "description": "A man who had been training Ukrainian forces in Norfolk no longer faces a charge of rape in Norwich.",
-      "published_at": "2026-11-18T17:58:17+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "38bfed724869a1dfed0117e7218e43b3aeb8f57c02dab30b507003d39a9dcbdc",
-      "title": "Beijing has supported Moscow but 'China understands that America is way more important than Russia'",
-      "url": "https://www.france24.com/en/beijing-has-supported-moscow-but-china-understands-that-america-is-way-more-important-than-russia",
-      "description": "Following Xi Jinping's very friendly rare tarmac greeting for Donald Trump, Erin Ogunkeye is pleased to welcome Kerry Brown, Professor of Chinese Studies and Director of the Lau China Institute at King's College, London. Brown examines the complex relationship between the world's two largest economies, China's growing diplomatic influence and the competition over artificial intelligence.“China is the diplomatic center of the world,” says Brown, pointing to Beijing's ability to bring together leaders from Russia, the United States, Europe and elsewhere. He argues that China now has “extraordinary convening power\" and significant influence over Russia.",
-      "published_at": "2026-11-18T17:48:38+00:00",
-      "source": "France 24",
-      "categories": [
-        "Americas",
-        "Asia/Pacific",
-        "World"
-      ]
-    },
-    {
-      "id": "aef6499ce510fc440f73b2cb19954f2ec40b364d3c1f4711c77f554c4abc3f0c",
-      "title": "Regulator mistakenly sent complaints about doctors to newspaper",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5erexq0ko?at_medium=RSS&at_campaign=rss",
-      "description": "Information sent to the Times newspaper by the General Medical Council included summaries of complaints alleging antisemitism and Islamophobia against doctors.",
-      "published_at": "2026-11-18T17:48:10+00:00",
-      "source": "BBC",
-      "categories": [
-        "Health",
-        "UK"
-      ]
-    },
-    {
-      "id": "a583aa8966aa79096fde32879e9fb026f0f79d70b559383d9889d01da5683842",
-      "title": "Regulator mistakenly sent complaints about doctors to newspaper",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy5erexq0ko?at_medium=RSS&at_campaign=rss",
-      "description": "Information sent to the Times newspaper by the General Medical Council included summaries of complaints alleging antisemitism and Islamophobia against doctors.",
-      "published_at": "2026-11-18T17:48:10+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "6fa8fb6c2f2fa30390e7831a7de66144319a9ffbd65200a2c70d95eaf1d666e4",
-      "title": "US Democrats nominate Jeffries to be first Black House speaker",
-      "url": "https://www.channelnewsasia.com/world/hakeem-jeffries-democrats-leader-us-house-first-black-speaker-6563476",
-      "description": "Hakeem Jeffries was elected Democratic leader, securing 251 votes in a secret ballot, and is expected to become Speaker of the US House of Representatives when the new Congress convenes in January.",
-      "published_at": "2026-11-18T17:38:08+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "3084cdd598ca28c2a5766b6eb48a921c0a2ab04986dae3d875644d892e92ea32",
-      "title": "Teyrngedau yn y Senedd i dri Chymro a gollwyd",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ckn80y2jl0pyo?at_medium=RSS&at_campaign=rss",
-      "description": "Teyrngedau yn y Senedd i Robat Gruffudd, John Lewis a Jeremy Turner, a fu farw yn ddiweddar.",
-      "published_at": "2026-11-18T17:37:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "acace08492657e5be4abf6d1ba6318016616188c3502dce98ea64058ea9f7058",
-      "title": "'Nightmare' to save as average semi-detached house price hits 19-year high",
-      "url": "https://www.bbc.co.uk/news/articles/cv1j6gnw0eg9o?at_medium=RSS&at_campaign=rss",
-      "description": "The effects of inflation means that houses are still substantially cheaper in real terms today.",
-      "published_at": "2026-11-18T17:37:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "2ad7f747fc645b06a95fb2e1a3bfdf4ae26b8bd63630845eb8fc204500798d9e",
-      "title": "Grand Theft Auto 6 is a masterpiece, say critics",
-      "url": "https://www.bbc.co.uk/news/articles/cw8r75xm8v4po?at_medium=RSS&at_campaign=rss",
-      "description": "Critics have their say as to whether GTA 6, the most anticipated video game of all time, lives up to the hype.",
-      "published_at": "2026-11-18T17:34:25+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts"
-      ]
-    },
-    {
-      "id": "2910d8eef215579c6b4c449f695087ecb65caedb1d828ba832525b5610bffa26",
-      "title": "Democrats nominate Hakeem Jeffries to be US Speaker of the House",
-      "url": "https://www.bbc.co.uk/news/articles/cmy49873dn95o?at_medium=RSS&at_campaign=rss",
-      "description": "The nomination sets him on the path to become the first black lawmaker to lead the chamber when Democrats take control of the House in January.",
-      "published_at": "2026-11-18T17:34:23+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "3a2c86f54b8c79f716a844e5702fdc585d1a5038ccccfc3b385e78a834a6a216",
-      "title": "Men guilty of 'heinous' sex attack on lone girl, 14, on train",
-      "url": "https://www.bbc.co.uk/news/articles/cj04wn1lp426o?at_medium=RSS&at_campaign=rss",
-      "description": "Two men are convicted of sex offences after targeting a girl, aged 14, travelling alone from Sturry.",
-      "published_at": "2026-11-18T17:30:30+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "f55092e0447e8b402ad95ac33379dc986db71730fabccb5fec27270f5c33049c",
-      "title": "Transport for young musicians withdrawn amid EA cuts",
-      "url": "https://www.bbc.co.uk/news/videos/ckpqrly19w9no?at_medium=RSS&at_campaign=rss",
-      "description": "About 2,000 young musicians also take part in orchestras, bands and ensembles run by the EA.",
-      "published_at": "2026-11-18T17:29:24+00:00",
-      "source": "BBC",
-      "categories": [
-        "Education & Family"
-      ]
-    },
-    {
-      "id": "7b84a32a830858fe24c7886919c457a30230d09b2107b11a9f2112381a7f5962",
-      "title": "French ex-PM Philippe pledges to slash spending, hike retirement age as Elysée bid falters",
-      "url": "https://www.france24.com/en/france/20261118-french-ex-pm-philippe-pledges-to-slash-spending-hike-retirement-age-as-elys%C3%A9e-bid-falters",
-      "description": "Former prime minister Édouard Philippe pledged on Wednesday to slash public spending, scrap France’s statutory 35-hour workweek and raise the retirement age to 65 from the current 62.9 years as he unveiled a slew of measures aimed a staving off economic \"catastrophe\" for France. An early frontrunner in next year's presidential election, Philippe is now trailing rivals in opinion polls and at risk of missing out on the second-round runoff.",
-      "published_at": "2026-11-18T17:16:05+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "1df577e1272bd673f89870b6adab52e4ad5c18df8c04ca245855015aed96b23b",
-      "title": "Anthropic options could begin trading on Monday, expected to draw strong demand",
-      "url": "https://www.channelnewsasia.com/business/anthropic-options-could-begin-trading-monday-expected-draw-strong-demand-6563536",
-      "description": "",
-      "published_at": "2026-11-18T17:14:09+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "1b6465fb96593f2e00f609fb688765be79ff81a2d053b0d4b3a2711833effbdc",
-      "title": "Reform cancels debate on freedom of speech as Senedd boycott continues",
-      "url": "https://www.bbc.co.uk/news/articles/cjvg294zw9pzo?at_medium=RSS&at_campaign=rss",
-      "description": "Reform has withdrawn plans for a debate on freedom of speech as its boycott of proceedings continues.",
-      "published_at": "2026-11-18T17:13:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "593b6afd2bda2bd1423074d7c3072b43b218ce69ef60b28d5c01c71a98a9a693",
-      "title": "Reform cancels debate on freedom of speech as Senedd boycott continues",
-      "url": "https://www.bbc.co.uk/news/articles/cjvg294zw9pzo?at_medium=RSS&at_campaign=rss",
-      "description": "Reform has withdrawn plans for a debate on freedom of speech as its boycott of proceedings continues.",
-      "published_at": "2026-11-18T17:13:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "233ec6ef696b0f0f838363d4f969c4b8a6a143e139e5196a6e13967b71d01ff5",
-      "title": "Surge in software patches likely behind recent tech outages, experts say",
-      "url": "https://www.channelnewsasia.com/business/surge-in-software-patches-likely-behind-recent-tech-outages-experts-say-6563531",
-      "description": "",
-      "published_at": "2026-11-18T17:11:15+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "a9fb704eb75a8f281c1f777b9e81736f7888399159eecb96a833c6c9b782c033",
-      "title": "New video shows explosions moments before part of Crimea Bridge collapses",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg28jy77z5o?at_medium=RSS&at_campaign=rss",
-      "description": "BBC Verify analyses footage showing the final moments before part of the bridge fell and videos showing the scale of destruction.",
-      "published_at": "2026-11-18T17:09:43+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "0a3dd8cdc0ef7e268cba5e6bd7f5bcc67bce63505f09555e6254d6267085fbea",
-      "title": "Lammy urges Burnham to take UK back into the EU",
-      "url": "https://www.bbc.co.uk/news/articles/cm9q8jx05q3go?at_medium=RSS&at_campaign=rss",
-      "description": "The former deputy PM's intervention comes after Burnham reopened a debate over the UK's long-term future.",
-      "published_at": "2026-11-18T17:09:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics"
-      ]
-    },
-    {
-      "id": "64f4e1418fbc82a88f07f4862dc33ccdce651281ff9b23540e0c0f03b1bf8707",
-      "title": "Reform yn tynnu nôl eu dadl yn y Senedd ar ryddid i lefaru",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cqpv9m1dglkko?at_medium=RSS&at_campaign=rss",
-      "description": "Cafodd y ddadl a gyflwynwyd gan Reform yn cynnig bod y Senedd \"yn credu y dylid cynnal ac amddiffyn yr egwyddor o ryddid i lefaru\" ei thynnu nôl.",
-      "published_at": "2026-11-18T17:04:36+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "385bac366af21a5df5cc1ef5e07ce9336e95a2238a51cfa6ec97968db6c3b15d",
-      "title": "Inside the old gas pipeline where Ukraine is fighting an underground war with Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-      "description": "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones.",
-      "published_at": "2026-11-18T17:00:40+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "d4be77b635e9857a33c91e9ebfd01e55022b62c3d674ed116cefa5b2d0f0a0ad",
-      "title": "Inside the old gas pipeline where Ukraine is fighting an underground war with Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c8p3vw4q6nzzo?at_medium=RSS&at_campaign=rss",
-      "description": "Watch: The BBC's Jonathan Beale joins Ukrainian forces taking the battle below ground and out of sight of Russian drones.",
-      "published_at": "2026-11-18T17:00:40+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "3e86b89d5c7b5cb9a5dd0a31e1279e243025e48b0c37809c9c48f95f80eb9aca",
-      "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-      "url": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-      "description": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-      "published_at": "2026-11-18T17:00:04+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "ebddc820c578cc3f410dca1ca43d350c3afd97d98512f85f943854f16fa77510",
-      "title": "'The drones don't fly here' - BBC reports from Ukraine's new front line",
-      "url": "https://www.bbc.co.uk/news/articles/c32l507ev4v4o?at_medium=RSS&at_campaign=rss",
-      "description": "Ukrainian forces are fighting Russian troops in an old Soviet tunnel in the Kharkiv region.",
-      "published_at": "2026-11-18T17:00:04+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "f95598e75ed1fae62502e15396a6e1b890fa2c91cb7861b0a224044115829c27",
-      "title": "SDLP assembly member sorry for £550 coffee machine expenses claim",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyk9dyzl9wo?at_medium=RSS&at_campaign=rss",
-      "description": "Daniel McCrossan says he will donate the machine to a community group and repay the cost in full to the NI Assembly.",
-      "published_at": "2026-11-18T16:57:37+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "a94ec5f38c0a0bca4fbbbfae86c353cc9f04b96843a21cfa34ce0a43c1751663",
-      "title": "SDLP assembly member sorry for £550 coffee machine expenses claim",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyk9dyzl9wo?at_medium=RSS&at_campaign=rss",
-      "description": "Daniel McCrossan says he will donate the machine to a community group and repay the cost in full to the NI Assembly.",
-      "published_at": "2026-11-18T16:57:37+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "3daa2829dbc2c27b12852f1b6d3580416858096fe9c59ea32037ef3a96f69c0f",
-      "title": "SDLP assembly member sorry for £550 coffee machine expenses claim",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyk9dyzl9wo?at_medium=RSS&at_campaign=rss",
-      "description": "Daniel McCrossan says he will donate the machine to a community group and repay the cost in full to the NI Assembly.",
-      "published_at": "2026-11-18T16:57:37+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "d63e8cec8219c57009c956cbe40802edbb2b469072ac883a81f93db3dbf1ab68",
-      "title": "SDLP assembly member sorry for £550 coffee machine expenses claim",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyk9dyzl9wo?at_medium=RSS&at_campaign=rss",
-      "description": "Daniel McCrossan says he will donate the machine to a community group and repay the cost in full to the NI Assembly.",
-      "published_at": "2026-11-18T16:57:37+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "f216f42176162dedc03cc1c8289e9d4a522fdd046962e0137845cf882f33c8af",
-      "title": "War in Ukraine: Is France in direct conflict with Russia?",
-      "url": "https://www.france24.com/en/video/20261118-war-in-ukraine-is-france-in-direct-conflict-with-russia",
-      "description": "An investigation published by the French public radio channel RFI on November 17 revealed that a confidential mission by the French army known as \"Volia\" has been used for months to conceal the presence of French personnel in Ukraine. Russia was prompt to accuse France of direct involvement in the conflict. Is this true?",
-      "published_at": "2026-11-18T16:57:36+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "a494194dd0a8a96ebc918b9deb0ac957b298868d4b1a2ac32071aa3eee01f44f",
-      "title": "Rees-Zammit: From beating All Blacks to meeting Man Utd heroes",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmjeqxklkwx7o?at_medium=RSS&at_campaign=rss",
-      "description": "Louis Rees-Zammit has had a week to remember having helped Wales to a historic win over New Zealand and meeting his Manchester United heroes.",
-      "published_at": "2026-11-18T16:53:45+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "d2c607cf4e66288d8e1c74e0f0b9bc6d1e8657e76cb7ff504d1b8cc03d3060d9",
-      "title": "Driver accused of trying to murder man on electric motorbike",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg3vdg75qo?at_medium=RSS&at_campaign=rss",
-      "description": "Sinem Aktas, 29, denies attempted murder after an incident in Aberdeen in June last year.",
-      "published_at": "2026-11-18T16:53:22+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "3612573c57e62aa3414a432451e31811d826ff7db855037bc57d98ac3289f1bb",
-      "title": "Driver accused of trying to murder man on electric motorbike",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg3vdg75qo?at_medium=RSS&at_campaign=rss",
-      "description": "Sinem Aktas, 29, denies attempted murder after an incident in Aberdeen in June last year.",
-      "published_at": "2026-11-18T16:53:22+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "fcf05b1377936f046b43362778c486daec544a0872fcb071813a2be2a0a707f1",
-      "title": "Driver accused of trying to murder man on electric motorbike",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg3vdg75qo?at_medium=RSS&at_campaign=rss",
-      "description": "Sinem Aktas, 29, denies attempted murder after an incident in Aberdeen in June last year.",
-      "published_at": "2026-11-18T16:53:22+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "4817d71b45317ac8e030f13fb353221e0e3e3c137d268a1b7d1527ea37504a69",
-      "title": "Police investigate death of boy, 3, after nursery incident",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0q1p2q8jo?at_medium=RSS&at_campaign=rss",
-      "description": "The boy died in hospital three days after an incident at Cosy Toes Nursery in Middleton, police say.",
-      "published_at": "2026-11-18T16:51:58+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "8fdf03e67eb6a52f65053bbef311dcc8c2567b25e8fadf88f2a9b03ce4e374ca",
-      "title": "Police investigate death of boy, 3, after nursery incident",
-      "url": "https://www.bbc.co.uk/news/articles/cm8x0q1p2q8jo?at_medium=RSS&at_campaign=rss",
-      "description": "The boy died in hospital three days after an incident at Cosy Toes Nursery in Middleton, police say.",
-      "published_at": "2026-11-18T16:51:58+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "24e7685deec88fe867aa851fa69c3fc2863ccec3b76500aab967dab9e8cbd1eb",
-      "title": "Students face being 'turned away from college' over budget gap",
-      "url": "https://www.bbc.co.uk/news/articles/cw782xzn3m49o?at_medium=RSS&at_campaign=rss",
-      "description": "Elin Jones said the funding was a result of the \"financial reality\" the Welsh government are facing.",
-      "published_at": "2026-11-18T16:40:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "3e79558256bff2d0e08ed13eb565dbb6552d7c93fd5956c11039ad435567e57c",
-      "title": "Students face being 'turned away from college' over budget gap",
-      "url": "https://www.bbc.co.uk/news/articles/cw782xzn3m49o?at_medium=RSS&at_campaign=rss",
-      "description": "Elin Jones said the funding was a result of the \"financial reality\" the Welsh government are facing.",
-      "published_at": "2026-11-18T16:40:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Education & Family",
-        "Wales"
-      ]
-    },
-    {
-      "id": "171d40d6ffb5c35e7de7e426f112d0127ac907909a6d05ef79cb740423c913cb",
-      "title": "Democrats nominate Jeffries to be first black US House speaker",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3374962/democrats-nominate-jeffries-be-first-black-us-house-speaker",
-      "description": "Hakeem Jeffries vowed Wednesday to “hold the crooks accountable” after Democrats nominated him to become the first black speaker of the US House of Representatives, setting the stage for two years of confrontation with President Donald Trump. The 56-year-old New Yorker is poised to preside over a commanding Democratic majority following his party’s sweeping midterm election victory, as his lawmakers prepare to reverse Republican policies and investigate the Trump administration. Jeffries faced...",
-      "published_at": "2026-11-18T16:39:48+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "4d63b0a8e203182189d7e417c681c8a38416ba5e71ff678f5606421c4b8ea2be",
-      "title": "Senate leadership challenge exposes divisions among Democrat",
-      "url": "https://www.france24.com/en/video/20261118-senate-leadership-challenge-exposes-divisions-among-democrat",
-      "description": "As Democrats prepare to take control of the Senate, incumbent minority leader Chuck Schumer is facing an insurgent leadership bid from Senator Chris Van Hollen and disputes over party leadership are exposing divisions over what direction to take the Democratic party after their midterms sweep.",
-      "published_at": "2026-11-18T16:39:14+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "0e1fca661001e670b771283d71bec2a5eb06537b980415f0983778595c80750b",
-      "title": "Man who filmed 'horrific' animal fight videos jailed",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgx4e2enro?at_medium=RSS&at_campaign=rss",
-      "description": "Ryan Cringean has been jailed for 18 months and banned from keeping a dog for 10 years at Dumfries Sheriff Court.",
-      "published_at": "2026-11-18T16:33:21+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "63b46010ce00f061e6d2fd65b383dc499ac72a94cb9beb675a86accbe2fa4812",
-      "title": "Man who filmed 'horrific' animal fight videos jailed",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dgx4e2enro?at_medium=RSS&at_campaign=rss",
-      "description": "Ryan Cringean has been jailed for 18 months and banned from keeping a dog for 10 years at Dumfries Sheriff Court.",
-      "published_at": "2026-11-18T16:33:21+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "ebb769fec3b241902c854eba91d969bcee9d1f792077b8961d2506179f4be877",
-      "title": "Julio Iglesias facing court investigation over alleged sexual offences",
-      "url": "https://www.bbc.co.uk/news/articles/c6x284pnn4e2o?at_medium=RSS&at_campaign=rss",
-      "description": "The 83-year-old singer is accused of abusing two former employees at Caribbean residences in 2021.",
-      "published_at": "2026-11-18T16:33:16+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts",
-        "World"
-      ]
-    },
-    {
-      "id": "57faa4e477f28ca9ebdb971c36331de27c14f6f8521184142573fe0c7e1f222c",
-      "title": "Julio Iglesias facing court investigation over alleged sexual offences",
-      "url": "https://www.bbc.co.uk/news/articles/c6x284pnn4e2o?at_medium=RSS&at_campaign=rss",
-      "description": "The 83-year-old singer is accused of abusing two former employees at Caribbean residences in 2021.",
-      "published_at": "2026-11-18T16:33:16+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts"
       ]
     }
   ]
