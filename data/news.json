@@ -1,6 +1,625 @@
 {
-  "last_updated": "2026-12-23T20:17:28.217212+00:00",
+  "last_updated": "2026-12-24T00:59:24.182180+00:00",
   "articles": [
+    {
+      "id": "a4dfc8230f2bcb885d539f3b59bc47eee37444f75bdeaafbf50561f140554b90",
+      "title": "The Papers:  'A fistful of memories and 'Have more babies'",
+      "url": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_medium=RSS&at_campaign=rss",
+      "description": "A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.",
+      "published_at": "2026-12-24T00:56:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "924f9605c55e77a3410825b2dbac6397c3814d469173dd63e1e970237e571f82",
+      "title": "US and China extend trade truce by six months, freezing tariffs until July",
+      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+      "description": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until 10 July and averting a fresh escalation between the world's two largest economies, US President Donald Trump said Wednesday.",
+      "published_at": "2026-12-24T00:54:09+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas",
+        "World"
+      ]
+    },
+    {
+      "id": "935d107b733967382b277294969750046de965461119fb8457f222c73e841b85",
+      "title": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+      "url": "https://www.channelnewsasia.com/business/nissan-shares-surge-most-in-2-years-reports-toyota-tie-up-talks-6735136",
+      "description": "",
+      "published_at": "2026-12-24T00:45:41+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "b85c017ca0dc4f20f7157a4155630836bf6d61ba290856340a399d29c3619ed8",
+      "title": "US-China trade truce extended by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published_at": "2026-12-24T00:39:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "Business"
+      ]
+    },
+    {
+      "id": "1fa0a13a2136cb8eef01862621bea6e6360f24c368d8cfe1074318faa7f789c0",
+      "title": "Savings are safe from AI for now, but Hong Kong banks race to stay ahead",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
+      "description": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option? Combined with a recent string of breaches that compromised the databases of Hong Kong’s ubiquitous payment networks, Octopus and the Faster Payment System, the bank’s online shutdown for cybersecurity improvements fuelled widespread fears about the safety of the city’s digital financial architecture. “With Octopus and...",
+      "published_at": "2026-12-24T00:30:06+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "8762717e66c9bc001c79d43bea918419cee1cf8a3f931265619be8a7fd5c4ec9",
+      "title": "Japan's key services inflation stays elevated in November",
+      "url": "https://www.channelnewsasia.com/business/japans-key-services-inflation-stays-elevated-in-november-6735121",
+      "description": "",
+      "published_at": "2026-12-24T00:23:56+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "b8496bd4ef3c49285ac237d67b1f2db6548ad5ee399654c5776fe0ffef7c8a84",
+      "title": "6 major revelations from Apple TV's Justin Timberlake docuseries",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/justin-timberlake-apple-tv-documentary-revelations-6734671",
+      "description": "Among the revelations is that he was sexually abused at the age of 3. “It took me a long time to sort of come to terms with what it actually was,” Timberlake says.",
+      "published_at": "2026-12-24T00:14:42+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News"
+      ]
+    },
+    {
+      "id": "257ebb91c75bcc0cc8b937b972201cf8b1804732a7aa70271dfa7dd7d3f7f7fa",
+      "title": "No trains between Bangor and Belfast for 10 days over Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/crn44v98jpk3o?at_medium=RSS&at_campaign=rss",
+      "description": "Translink says that essential maintenance needs to take place on the rail line.",
+      "published_at": "2026-12-24T00:00:18+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "61e8d49f84ad6e22f2cc6ff05f007617f8fbe7c1eb222df8ae7c23ff56b621a4",
+      "title": "Pakistani astronaut reveals how much Chinese he needed to go into space",
+      "url": "https://www.scmp.com/news/china/science/article/3379164/pakistani-astronaut-reveals-how-much-chinese-he-needed-go-space",
+      "description": "Pakistani astronaut Muhammad Zeeshan Ali has told how he needed to master at least 1,000 Chinese words before his stint on the Tiangong space station. On Wednesday, he reflected on his five-day stay on the space station alongside four astronauts from mainland China and Lai Ka-ying, Hong Kong’s first astronaut. Travelling aboard Shenzhou-24 with two other astronauts, Ali became both the first foreign national to travel to China’s space station and Pakistan’s first astronaut to go into orbit,...",
+      "published_at": "2026-12-24T00:00:15+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "3b4af63875723ef32df21dae5cd0d3ed3fbd1e40dfa3564cc0da03c88a91b868",
+      "title": "Can Prabowo curb Indonesia’s subsidy bill without risking pre-Ramadan backlash?",
+      "url": "https://www.scmp.com/week-asia/politics/article/3379160/can-prabowo-curb-indonesias-subsidy-bill-without-risking-pre-ramadan-backlash",
+      "description": "Indonesian President Prabowo Subianto could face a painful choice between raising fuel prices and cutting spending on his flagship programmes next year as he pursues an ambitious economic growth target, analysts say. With household consumption accounting for 53.88 per cent of gross domestic product (GDP) in 2025, higher fuel prices risk eroding Indonesians’ purchasing power just as Jakarta seeks to accelerate growth to 6 per cent in Southeast Asia’s largest economy in 2027. Indonesia is...",
+      "published_at": "2026-12-24T00:00:12+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "a8fa4642d9ff49801c40094e19c8fb7c6313ade379452975e49a995394a3f838",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "published_at": "2026-12-24T00:00:08+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "9ec6209db4f25a0df0d7d73319ad0e7b05fe6d7b3bc3a87086882de7eddcbd0f",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "source": "BBC",
+      "categories": [
+        "Technology",
+        "World"
+      ]
+    },
+    {
+      "id": "e9f89e24023ffcf72ec6146e3515c9de1bf85c302e08525c716e5b4da7d83b58",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment"
+      ]
+    },
+    {
+      "id": "134b4f9baeb3155806baafd38f4838c90180dbc1f863232191316b8074e60c3b",
+      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "description": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country. Both sides have threatened immediate retaliation if the truce is breached.",
+      "published_at": "2026-12-23T23:38:15+00:00",
+      "source": "France 24",
+      "categories": [
+        "Europe",
+        "World"
+      ]
+    },
+    {
+      "id": "9a1a03d3691ab4e180972ef1c0498d30803bbafa2e10b9ff85a593fdea82a8a3",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "published_at": "2026-12-23T23:35:36+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment",
+        "World"
+      ]
+    },
+    {
+      "id": "efcf191c3490f04aec37488b052bb03dff3418c9a1305ad30ffaa36e585d4934",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379179/spacex-says-it-slowed-starlink-ukraine-over-unauthorised-drone-use",
+      "description": "SpaceX said on Wednesday it imposed speed limits on its Starlink satellite internet service in Ukraine in October over suspected unauthorised drone use, a move Ukrainian officials have said disrupted military operations against Russia. Elon Musk’s space company said ‌it took action after learning that satellite connections supplied under a US Air Force contract for Ukraine were being used for drone warfare, an activity it said was not authorised under the agreement. Starlink has transformed...",
+      "published_at": "2026-12-23T23:35:30+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "614afb5d5192ea2f714e117eaf582a437e7ec44f6f3b4b5bd7c753189026dd23",
+      "title": "Firmer, smoother, brighter skin: What can needle-free aesthetic treatments really achieve?",
+      "url": "https://www.channelnewsasia.com/lifestyle/wellness/needle-free-facial-aesthetic-treatments-6719561",
+      "description": "From sagging skin and pigmentation to enlarged pores and fine lines, doctors share which needle-free facial treatments to consider, how much downtime to factor in.",
+      "published_at": "2026-12-23T23:16:48+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News"
+      ]
+    },
+    {
+      "id": "0c4efca286187c2101b7a2fb9e4c9d76ee5c7fa9891ba71423166d1adba49e06",
+      "title": "Heartbroken family pay tribute to 'fun-loving boy' and flood couple's ordeal",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgg77k4lgno?at_medium=RSS&at_campaign=rss",
+      "description": "A review of the front page stories from the daily and weekly newspapers in Wales.",
+      "published_at": "2026-12-23T23:02:25+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "42c8ebe67a3b2ba432f6699b1d3f46fe3010a7fb76f95231fb9118e7d7cce76c",
+      "title": "My festive holiday will be spent building a toilet block for a school in Malawi",
+      "url": "https://www.bbc.co.uk/news/articles/c9e85lljjk7eo?at_medium=RSS&at_campaign=rss",
+      "description": "Two Scouts swap grey skies and relaxing for physical labour under the sun this festive season.",
+      "published_at": "2026-12-23T23:01:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "58932b65ba5ef86efa4a7109ee33f54104ac28ccfe3b9e5b881cca55135d84e1",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "description": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "published_at": "2026-12-23T23:00:52+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "497726fe1e0e36ca4bb729d64ad52c6127886a66be22f4ec8e2b12015279219a",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "description": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "published_at": "2026-12-23T23:00:48+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "dd011bed045a1cf97ce3e3673aa0a622b2749359bb9bc29cf9bdf1e2b44b1689",
+      "title": "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
+      "url": "https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market",
+      "description": "Buyer caution has intensified across Hong Kong’s residential property market after the one-month Hong Kong interbank offered rate (Hibor) held above the 4 per cent threshold, at a near 20-month high, for a third consecutive day on Wednesday. Driven by year-end liquidity demand, a recent US interest rate increase, and expectations of further tightening in the first half of next year, the one-month Hibor stood at about 4.15 per cent on Wednesday. It crossed 4 per cent on Monday and surged past 4.2...",
+      "published_at": "2026-12-23T23:00:05+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "b93cb23796448db94f825de1422e0d07222bf499878e2507b90fa2c0472c71a5",
+      "title": "I struggle to eat since having cancer - Christmas is daunting",
+      "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
+      "description": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+      "published_at": "2026-12-23T23:00:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "a8dbc01e5af2f3910f6dd55ec926a845021cd26adba0ce23d90016909a6d71de",
+      "title": "I struggle to eat since having cancer - Christmas is daunting",
+      "url": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
+      "description": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+      "published_at": "2026-12-23T23:00:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "Health"
+      ]
+    },
+    {
+      "id": "fd7a21ddceffb9bcf45bf4986f5d12364bc22198d4bace0e94912e7da050c8b3",
+      "title": "Australia's Praemium's wealth management platform hit by cyberattack",
+      "url": "https://www.channelnewsasia.com/business/australias-praemiums-wealth-management-platform-hit-cyberattack-6735031",
+      "description": "",
+      "published_at": "2026-12-23T22:55:52+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "50405fff123af8fc9a5191a83fd207035bb00db31f82d23980e7596f6e48d0a9",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "published_at": "2026-12-23T22:54:43+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "cb5f311bc75595bd4ec7826c05dcda51b1dbe3bc1d16b32d36fc9cf09467c41b",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "published_at": "2026-12-23T22:54:43+00:00",
+      "source": "BBC",
+      "categories": [
+        "Health"
+      ]
+    },
+    {
+      "id": "b77642e34ab15d77497e0e97ecad72a6e0da71ef82323cc2813aa82c4b970c68",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "published_at": "2026-12-23T22:54:43+00:00",
+      "source": "BBC",
+      "categories": [
+        "Health"
+      ]
+    },
+    {
+      "id": "c1df70a8b31faa771f09d660d22cbcc4e52a18e73ecf660a78e63e9b3ebb8a4b",
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011",
+      "description": "",
+      "published_at": "2026-12-23T22:48:48+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "97fe78ab51f72b2db2c0794a5ee1f37036e56286c330e771c48c2c323fd1565f",
+      "title": "The snow art Christmas scenes that have taken over part of Glasgow",
+      "url": "https://www.bbc.co.uk/news/articles/c3177gj5471ro?at_medium=RSS&at_campaign=rss",
+      "description": "Lisa Good has created snow art for the windows of more than two dozen shops and homes in the Shawlands area.",
+      "published_at": "2026-12-23T22:46:43+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "1e54a650da9b6bc3f2a7d78437c8a7ea026e7ce354360d28a51f13edc0a0a151",
+      "title": "Students fear for final grades after months of university strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
+      "description": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
+      "published_at": "2026-12-23T22:46:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "9b8f679f00ec60271b96e95b32cf948b06a9b05628c81e7d782f840c7f475a5e",
+      "title": "Students fear for final grades after months of university strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cm700wez28kpo?at_medium=RSS&at_campaign=rss",
+      "description": "The teaching of most subjects has been disrupted by the industrial action but some have been hit harder than others.",
+      "published_at": "2026-12-23T22:46:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "Education & Family"
+      ]
+    },
+    {
+      "id": "b741e13232bde796b42b74806b199e44f304b68ffdab25455fc07ec456dde89b",
+      "title": "Boy with rare neurological condition determined to walk, run and climb",
+      "url": "https://www.bbc.co.uk/news/articles/cxe881zypglgo?at_medium=RSS&at_campaign=rss",
+      "description": "Five-year-old Gregor Corse from Orkney has been praised for his fundraising efforts.",
+      "published_at": "2026-12-23T22:46:30+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "4625cb8d90909554ab3dd450fcfd5c3648bcd3265c23007a599c3fe8b6fe8bef",
+      "title": "US forward Wilson to leave Portland Thorns",
+      "url": "https://www.channelnewsasia.com/sport/us-forward-wilson-leave-portland-thorns-6735016",
+      "description": "",
+      "published_at": "2026-12-23T22:44:36+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "74666e166cc6268b70daca80010454ab84e1c6fa0a12f3d3a9c1992e1360abb5",
+      "title": "Woods to use career money exemption for PGA Tour access in 2027",
+      "url": "https://www.channelnewsasia.com/sport/woods-use-career-money-exemption-pga-tour-access-in-2027-6735006",
+      "description": "",
+      "published_at": "2026-12-23T22:41:32+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "5d3f1d0543570f6f0b34e7ad4e97e41d9c1d0716fd935e83bd87b6173ba462bd",
+      "title": "Chinese ultra-thin heat shield becomes new hot property in aerogel technology",
+      "url": "https://www.scmp.com/news/china/science/article/3379147/chinese-ultra-thin-heat-shield-becomes-new-hot-property-aerogel-technology",
+      "description": "It is about as thick as cardboard, can withstand heat as high as molten lava and is the latest in aerogel technology drawing attention to Chinese advances in materials science. The ultra-thin heat shield, which can survive temperatures above 1,000 degrees Celsius (1,832 Fahrenheit), was thrust into the spotlight earlier this month when Chinese ambassador to the US Xie Feng shared a video of the material on social media. The footage shows Liu Yongli, deputy general manager of Hebei Zhongzeng...",
+      "published_at": "2026-12-23T22:00:13+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "4e63f26cd13c1ecb3657e05db45829f2a0b81f0aebc8d330c6d59d90f4f20c48",
+      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+      "description": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "published_at": "2026-12-23T22:00:01+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "e277f963ed8ed879071b91585460d869d448a2cbf0a6149d12e97107d713001e",
+      "title": "No new cyber defence laws needed for now, but authorities should make fuller use of existing powers: Experts",
+      "url": "https://www.channelnewsasia.com/singapore/pdpc-csa-cybersecurity-data-breach-experts-businesses-6734016",
+      "description": "Cybersecurity experts and business groups cautioned, however, that excessive penalties could backfire if organisations lack the resources to comply rather than the willingness to do so.",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Singapore"
+      ]
+    },
+    {
+      "id": "1db27f6b1d7c4a598d4a3e9296c78777a9bf8d67e4425e3ec86bdcd8d8afa23e",
+      "title": "The Christmas shop owner in Geylang keeping a century-old family business going",
+      "url": "https://www.channelnewsasia.com/singapore/henry-christmas-wholesaler-decoration-family-business-6728926",
+      "description": "Every September, Mr Derrick Tan transforms his bicycle shop along Geylang Road into a Christmas wonderland.",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Singapore"
+      ]
+    },
+    {
+      "id": "a345962c0e41c5044ac02ca6ae29c8f33c1b8162c330c2050b470fa06baae9fe",
+      "title": "Commentary: Why did the life and death of Punch the baby monkey move so many of us?",
+      "url": "https://www.channelnewsasia.com/commentary/punch-japan-baby-monkey-dies-lesson-empathy-6724831",
+      "description": "In a world scarred by wars, hate crimes and cyberbullying, perhaps our love for a little monkey can teach us something about empathy, says writer Annie Tan.",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "8ac532416e23689827d1119576051fecf21eb0402452592d35de5fd52e54411c",
+      "title": "Commentary: India, Canada's rapid thaw shows how middle powers are hedging against the US",
+      "url": "https://www.channelnewsasia.com/commentary/india-canada-trade-deal-tariffs-trump-6734011",
+      "description": "It took a powerful external shock to force New Delhi and Ottawa to overcome domestic political friction and forge a pragmatic partnership, says this writer.",
+      "published_at": "2026-12-23T21:59:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Asia",
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "4102f2136e6bfd06d780630fca6bcb7ff9d466b8bf4abec493318c71d2dc869a",
+      "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+      "description": "The US and China have agreed to extend their trade truce by half a year, US President Donald Trump said on Wednesday, days after he met with Chinese leader Xi Jinping in Miami. “The United States has just agreed on a six-month extension of our Busan Agreement on trade,” Trump said, adding that “people were worried about that”. “Both sides will avoid further escalation. That means tariffs,” Trump said. “This will allow us to continue our unprecedented progress, reshoring critical businesses back...",
+      "published_at": "2026-12-23T21:47:01+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "61f53badd3cffe860227d57f16a7f6efc422386516c267890fde8acb3f5b4258",
+      "title": "The quiet economic win of electrifying Asia’s three-wheelers",
+      "url": "https://www.scmp.com/opinion/asia-opinion/article/3378869/quiet-economic-win-electrifying-asias-three-wheelers",
+      "description": "If you’re Asian, you might have grown up around the humble autorickshaw. You might have taken one to school, squeezed in with far too many members of your family or haggled with a driver over the fare. Known affectionately as tuk-tuks in many parts of Asia, these nimble, motorised three-wheelers that ferry passengers through narrow lanes and alleys, and just about everywhere else, are a godsend in neighbourhoods poorly served by public transport. Much of the global conversation around electric...",
+      "published_at": "2026-12-23T21:30:07+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "048627ab78e8f44addfdc76e052ec65f0f42776359d1ffbfc41418505ff01337",
+      "title": "Travel trends 2027: From chasing exchange rates to taking multiple honeymoons",
+      "url": "https://www.channelnewsasia.com/luxury/experiences/travel-trends-2027-singapore-6722201",
+      "description": "Favourable exchange rates, shared spending habits, fitness-focused getaways and a fascination with ancient civilisations could shape the way Singaporeans holiday in the coming year.",
+      "published_at": "2026-12-23T21:27:48+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News"
+      ]
+    },
+    {
+      "id": "63fa37abefdce1ad1b6e34745b55e762bb1372ce5babe805c474bfce4602d65e",
+      "title": "US says China trade truce extended until Jul 10",
+      "url": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
+      "description": "Washington said the US and China agreed to a six-month extension of the Busan Agreement, which was due to expire in January.",
+      "published_at": "2026-12-23T21:23:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "14dec15fae5c30f73715fed2abb0e2e60f2058d49748987841c66abf89d78614",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+      "description": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "published_at": "2026-12-23T21:14:42+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "6b2220daa3db68521f886d18adf9a7d04dbd18213990555d34be3bdda592b8ff",
+      "title": "Police close Aberdeen esplanade over 'hazardous substance' at restaurant",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyyjj3g57do?at_medium=RSS&at_campaign=rss",
+      "description": "Officers say a number of people were checked over by paramedics at the scene as a precaution.",
+      "published_at": "2026-12-23T21:07:10+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "2b67603f710b20ba38daad8406ee9d518964a08360ba6e058194bd554a716691",
+      "title": "Police close Aberdeen esplanade over 'hazardous substance' at restaurant",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyyjj3g57do?at_medium=RSS&at_campaign=rss",
+      "description": "Officers say a number of people were checked over by paramedics at the scene as a precaution.",
+      "published_at": "2026-12-23T21:07:10+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "709381b29a4bff3b1654d29b0e40e41a5f13502cea1d5101f7f7f2147acd4924",
+      "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+      "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+      "description": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28. Her appointment as caretaker follows a two-month deadlock that saw UN members fail to agree on a new chief for the first time since 1961.",
+      "published_at": "2026-12-23T21:05:23+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas",
+        "World"
+      ]
+    },
+    {
+      "id": "bf91e9c2552be6d34ee058f130a3f7a05b4e43ffc6dce5df8bcd9d2a683f8a1a",
+      "title": "Urgent warning to recall vodka brand after toxic solvent found in bottles",
+      "url": "https://www.bbc.co.uk/news/articles/cqwyy9yng78jo?at_medium=RSS&at_campaign=rss",
+      "description": "Powys Council said Bad Manners Vodka was found to contain isopropyl alcohol, which can cause nausea and vomiting.",
+      "published_at": "2026-12-23T20:33:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "756260d8b9d655570ec4b6cb1c806b5a6e038b4e4f5d52188f216af93ac21849",
+      "title": "Brazil police raid network suspected of planning violent attacks during Lula's inauguration",
+      "url": "https://www.channelnewsasia.com/world/brazil-police-raid-network-violent-attack-lula-6734236",
+      "description": "The Dec 23 operation targeted 15 suspects across 14 cities in eight states, including Sao Paulo, Rio de Janeiro and Minas Gerais.",
+      "published_at": "2026-12-23T20:33:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "35006dd93f2b9d843af74e7235c747ead814422cc8f600a7503fb26980d0fc83",
+      "title": "Cardiff Devils thump Dundee Stars to end losing run",
+      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c6pwwr5d0kr0o?at_medium=RSS&at_campaign=rss",
+      "description": "Cardiff Devils get back to winning ways in the Elite League with a thumping 8-2 win over Dundee Stars at the Vindico Arena.",
+      "published_at": "2026-12-23T20:26:39+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "4b672149a1244c3b360953ac2787d9c87fd76018f39fb0a4b02ec2cc6be06c06",
+      "title": "Student denies charge over World Cup horn honking",
+      "url": "https://www.bbc.co.uk/news/articles/c6reezd5rw4jo?at_medium=RSS&at_campaign=rss",
+      "description": "The student said he was not \"deliberately trying to cause a disturbance\" during the celebrations.",
+      "published_at": "2026-12-23T20:09:19+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "0a57ef46e2976a1fd3293c1707dc868e4b0da44edf871b7f788ddd0cbab17a2d",
+      "title": "Student denies charge over World Cup horn honking",
+      "url": "https://www.bbc.co.uk/news/articles/c6reezd5rw4jo?at_medium=RSS&at_campaign=rss",
+      "description": "The student said he was not \"deliberately trying to cause a disturbance\" during the celebrations.",
+      "published_at": "2026-12-23T20:09:19+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
     {
       "id": "473ecbbb6c2a1541e00ffebd9a325935c202e91bb347fd69207406584b8ea927",
       "title": "Charity offers £50k for ex-minister's stolen medals",
@@ -54,6 +673,7 @@
       "published_at": "2026-12-23T19:38:54+00:00",
       "source": "BBC",
       "categories": [
+        "Entertainment & Arts",
         "UK"
       ]
     },
@@ -75,6 +695,18 @@
       "url": "https://www.channelnewsasia.com/world/trump-lauds-clint-eastwoods-conservative-politics-after-actors-death-6734811",
       "description": "The actor had welcomed Trump's rejection of political correctness but said he did not always agree with him.",
       "published_at": "2026-12-23T19:33:14+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "49c9fba170f680e05ec4b8ec6c9d0295d14bef75c2cbc0c804c55c89d6d232e4",
+      "title": "Trump lauds Clint Eastwood's conservative politics after actor's death",
+      "url": "https://www.channelnewsasia.com/world/trump-clint-eastwood-conservative-politics-6734811",
+      "description": "The actor had welcomed US President Donald Trump's rejection of political correctness but said he did not always agree with him.",
+      "published_at": "2026-12-23T19:33:00+00:00",
       "source": "CNA",
       "categories": [
         "Latest News",
@@ -123,7 +755,8 @@
       "published_at": "2026-12-23T19:01:26+00:00",
       "source": "BBC",
       "categories": [
-        "Entertainment & Arts"
+        "Entertainment & Arts",
+        "Wales"
       ]
     },
     {
@@ -198,6 +831,18 @@
       ]
     },
     {
+      "id": "82eb0d92d867a695a330f671819dae45313089cdba585495728f7256ae91121f",
+      "title": "Finland shoots down flying object in latest security scare",
+      "url": "https://www.channelnewsasia.com/world/finland-security-scare-flying-object-6734421",
+      "description": "Defence Minister Antti Hakkanen said he had granted permission to shoot down the object in a safe area.",
+      "published_at": "2026-12-23T18:26:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
       "id": "6ed5fdbc8ea4b2be12d6ec3503f731da059b274b12785f462486a88c960879e9",
       "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
       "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
@@ -231,6 +876,17 @@
       "categories": [
         "Asia/Pacific",
         "World"
+      ]
+    },
+    {
+      "id": "1af2de7902532ad5949ab5900998801ed6c91e9245809087a0a1ffaca4317be3",
+      "title": "ICE detention 'scary and lonely' for deported Brit",
+      "url": "https://www.bbc.co.uk/news/articles/cwr5540l6el7o?at_medium=RSS&at_campaign=rss",
+      "description": "Back in Durham, Callum Oakes recalls a \"surreal couple of weeks\" awaiting deportation from the US.",
+      "published_at": "2026-12-23T17:54:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
       ]
     },
     {
@@ -314,6 +970,17 @@
       ]
     },
     {
+      "id": "9ed69b7da03d977f3ce52fc9f8ba7da355902105187b16d7315dc23cf9a02f65",
+      "title": "France advances 2027 presidential election by a week",
+      "url": "https://www.channelnewsasia.com/world/france-presidential-election-week-2027-6734506",
+      "description": "The race to succeed President Emmanuel Macron is fragmented, with more than 30 candidates seeking to replace him.",
+      "published_at": "2026-12-23T17:22:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "World"
+      ]
+    },
+    {
       "id": "dfab21ba846822424bda04fb74f8675e2ea5a584ac55daabcb558f46f5c1e64e",
       "title": "Biathlon-IBU ban on Russian athletes remains in place after CAS ruling",
       "url": "https://www.channelnewsasia.com/sport/biathlon-ibu-ban-russian-athletes-remains-in-place-after-cas-ruling-6734686",
@@ -381,6 +1048,17 @@
       ]
     },
     {
+      "id": "4c3be52edd34b977a0ae4862def2c5053f427abd9ec40951d72e0682269fef42",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "description": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "published_at": "2026-12-23T16:54:36+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
       "id": "096bdc5b8385835bdfbcca320166e565c37726973f0b75901215b729bd825c16",
       "title": "Brazil police say they foiled attack plot before Lula’s swearing-in",
       "url": "https://www.scmp.com/news/world/americas/article/3379175/brazil-police-say-they-foiled-attack-plot-lulas-swearing",
@@ -394,6 +1072,17 @@
     },
     {
       "id": "8f5ee95320e7d4c443e409e9ed9ae7a1aeb5a9285e421f154e8b93a788562d3d",
+      "title": "CalMac cancels 18 Rothesay-Wemyss Bay sailings due to staff sickness",
+      "url": "https://www.bbc.co.uk/news/articles/cq3ddvglrxvpo?at_medium=RSS&at_campaign=rss",
+      "description": "All services on one of the two vessels on the route have been scrapped from 13:00 on Thursday until 27 December.",
+      "published_at": "2026-12-23T16:49:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "626a23328a7be96fc5b14230e2f58738bfb50c587a6d5e820fccc571c46185c5",
       "title": "CalMac cancels 18 Rothesay-Wemyss Bay sailings due to staff sickness",
       "url": "https://www.bbc.co.uk/news/articles/cq3ddvglrxvpo?at_medium=RSS&at_campaign=rss",
       "description": "All services on one of the two vessels on the route have been scrapped from 13:00 on Thursday until 27 December.",
@@ -646,7 +1335,7 @@
       "id": "5b7e672fb9d27d029b21b18d423de014ce1b6663279b1d19f2144730cc6198ee",
       "title": "Dollar gains as inflation, growth data back Fed hike bets",
       "url": "https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-      "description": "",
+      "description": "The Fed is raising rates to bring down inflation that has run above its 2 percent target for almost six years.",
       "published_at": "2026-12-23T15:17:53+00:00",
       "source": "CNA",
       "categories": [
@@ -725,6 +1414,17 @@
     },
     {
       "id": "2515b93513541cff3db3c200f727a7a739af837434fb53924277a0eccbe52b1d",
+      "title": "Revised plans for 'map of Scotland' viewpoint centre submitted",
+      "url": "https://www.bbc.co.uk/news/articles/c8e33z96ey5yo?at_medium=RSS&at_campaign=rss",
+      "description": "Developers say the £20m project would create 50 jobs at the spot overlooking Loch Garry in the Highlands.",
+      "published_at": "2026-12-23T15:01:27+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "e86f7a9e6f8b0122ba813d9cb8730dd12e198fc651bfdf392f69cf868df8d1d7",
       "title": "Revised plans for 'map of Scotland' viewpoint centre submitted",
       "url": "https://www.bbc.co.uk/news/articles/c8e33z96ey5yo?at_medium=RSS&at_campaign=rss",
       "description": "Developers say the £20m project would create 50 jobs at the spot overlooking Loch Garry in the Highlands.",
@@ -1575,7 +2275,8 @@
       "published_at": "2026-12-23T12:02:03+00:00",
       "source": "BBC",
       "categories": [
-        "Health"
+        "Health",
+        "Wales"
       ]
     },
     {
@@ -1797,6 +2498,17 @@
       ]
     },
     {
+      "id": "90692a5e2f761e8a6f8dca0c36e4c28c75767a7c22975c9e9b1cbed47a6f1726",
+      "title": "Victim left 'shocked' by bike gang assault and robbery",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mm9vvzg8eo?at_medium=RSS&at_campaign=rss",
+      "description": "Police say the man was attacked by the gang while heading along High Street at about 23:25 on Tuesday.",
+      "published_at": "2026-12-23T11:22:14+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
       "id": "6337f54f0eeb34f2b29121f5da7a001b111f9e1ccf04dad0dfc15d5a25287d0e",
       "title": "Man in his 40s dies in single-vehicle crash",
       "url": "https://www.bbc.co.uk/news/articles/cq1448d4n7klo?at_medium=RSS&at_campaign=rss",
@@ -1861,6 +2573,17 @@
       "categories": [
         "Business",
         "Latest News"
+      ]
+    },
+    {
+      "id": "33a54c841c07d9726e671877cf5de668f9b1e8bbd2c7470b3e6fd5153c6710c7",
+      "title": "Warnings of cyber disruptions spur demand for cash at Canadian ATMs",
+      "url": "https://www.channelnewsasia.com/business/warnings-cyber-disruptions-spur-demand-cash-canadian-atms-6734116",
+      "description": "",
+      "published_at": "2026-12-23T11:01:35+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business"
       ]
     },
     {
@@ -2808,6 +3531,17 @@
       ]
     },
     {
+      "id": "0df894475676cabfcbaeafc36c8dd03beef172d1c59676046158aa9f5f42ac8f",
+      "title": "AI slop at Christmas markets is ruining my livelihood",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrrldkvx00o?at_medium=RSS&at_campaign=rss",
+      "description": "A graphic designer says the rise of signs and branding created by AI is a threat to her livelihood.",
+      "published_at": "2026-12-23T06:43:45+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
       "id": "d7233fd27529805fbc4d377ecb6d7653a7694a90952f9e3c0e247af12c8473bf",
       "title": "Actor Zheng Geping mourns mother's death: 'You will forever be missed'",
       "url": "https://www.channelnewsasia.com/lifestyle/entertainment/zheng-geping-mourns-mothers-death-6733101",
@@ -2828,6 +3562,17 @@
       "categories": [
         "Asia",
         "Latest News"
+      ]
+    },
+    {
+      "id": "dee6b4cdbac93a5ac2bf40acfb81c603e65fe27a2e58aa1caf32978f4081706b",
+      "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o?at_medium=RSS&at_campaign=rss",
+      "description": "Kacey Lukins says her dream of having a baby this year was \"ripped away\" by her eighth miscarriage.",
+      "published_at": "2026-12-23T06:32:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
       ]
     },
     {
@@ -3350,6 +4095,17 @@
       "source": "BBC",
       "categories": [
         "England",
+        "UK"
+      ]
+    },
+    {
+      "id": "c065cd4cf70c2feec01c14b49264fb958161bdde2f0e78bd0e477f20644d4163",
+      "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
+      "description": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.",
+      "published_at": "2026-12-23T05:57:57+00:00",
+      "source": "BBC",
+      "categories": [
         "UK"
       ]
     },
@@ -4628,6 +5384,17 @@
     },
     {
       "id": "8e61dc93e5006d4b49781e44e72a9478b262624c5b0e489e2bf1d91729b8d648",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+      "description": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+      "published_at": "2026-12-22T22:37:13+00:00",
+      "source": "BBC",
+      "categories": [
+        "Entertainment & Arts"
+      ]
+    },
+    {
+      "id": "a6692e298b0c08d563d3b7d9e9f58d7b657b74aaa2befe160142a119eb462217",
       "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
       "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
       "description": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
@@ -6148,6 +6915,17 @@
       "categories": [
         "Latest News",
         "Sports"
+      ]
+    },
+    {
+      "id": "f7a8e45314f047441475e7363f819ed8cd97f4b25463024f31961f443e5f86e2",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "description": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "published_at": "2026-12-22T14:38:28+00:00",
+      "source": "BBC",
+      "categories": [
+        "Business"
       ]
     },
     {
@@ -146673,1143 +147451,6 @@
       "categories": [
         "Asia",
         "News"
-      ]
-    },
-    {
-      "id": "0454e9d8ba6215cf91bde3d659f04bc861d85596c46114e7bd2d0c776e67ee2b",
-      "title": "Benefits review to suggest quicker payment for some disabled people",
-      "url": "https://www.bbc.co.uk/news/articles/cvx2xjed2r3ro?at_medium=RSS&at_campaign=rss",
-      "description": "The Timms review will recommend those with severe conditions will not need to be reassessed to receive Pip.",
-      "published_at": "2026-11-24T00:53:31+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "17a7d5c20a8103cc5d38eb41387d381dd1f2f18bbec6f87dbcf7ee6876ed2f2b",
-      "title": "Chinese official sentenced to death for leaking secrets to foreign country",
-      "url": "https://www.channelnewsasia.com/east-asia/china-official-death-sentence-leaking-secrets-6574956",
-      "description": "A Chinese administrative official, surnamed Ma, was reportedly recruited by a foreign spy agency while serving abroad.",
-      "published_at": "2026-11-24T00:51:10+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "bdfea8647ea1647fbb3bcfd71c198789042899ed072c156c197deead6c69c188",
-      "title": "Chris Mason: Can Burnham turn volume down on EU debate?",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw47jyyz5no?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Chris Mason analyses what the EU conversation means for Labour and the PM.",
-      "published_at": "2026-11-24T00:45:53+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "2d1189b590aeb1ec117fe983bc8f669649006418a48fcced43b4bb4721bc7ddc",
-      "title": "Chris Mason: Can Burnham turn volume down on EU debate?",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw47jyyz5no?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Chris Mason analyses what the EU conversation means for Labour and the PM.",
-      "published_at": "2026-11-24T00:45:53+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "37ff3f128738c1db3420891a0d3b4af229807ca58ca43da8e6e7cddb22f373aa",
-      "title": "Chris Mason: Can Burnham turn volume down on EU debate?",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw47jyyz5no?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's Chris Mason analyses what the EU conversation means for Labour and the PM.",
-      "published_at": "2026-11-24T00:45:53+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics"
-      ]
-    },
-    {
-      "id": "605bb1c67e8bd28e3e7eef9b6abba39208aa84bf655e0ce78f5bed3f7b7e0aa9",
-      "title": "Japan's factory activity expands in November, PMI shows",
-      "url": "https://www.channelnewsasia.com/business/japans-factory-activity-expands-in-november-pmi-shows-6576456",
-      "description": "",
-      "published_at": "2026-11-24T00:35:24+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "619870c6cf6e2f4db34e60506865e4bd228f429d56faebcfa54763c0e28d15e2",
-      "title": "No 10 North will face greater scrutiny as Burnham's 10-year plan looms",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo?at_medium=RSS&at_campaign=rss",
-      "description": "The work of Number 10 North in Manchester has been kept largely away from the headlines since it opened in July.",
-      "published_at": "2026-11-24T00:31:28+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "1b7562ec983c6bf023cebd035e898a89034c58597c700affaa38fdae323d758b",
-      "title": "No 10 North will face greater scrutiny as Burnham's 10-year plan looms",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo?at_medium=RSS&at_campaign=rss",
-      "description": "The work of Number 10 North in Manchester has been kept largely away from the headlines since it opened in July.",
-      "published_at": "2026-11-24T00:31:28+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics"
-      ]
-    },
-    {
-      "id": "1f4fdf4517fdbf569cda9344acbc300e99b05afdeb9f67ae6d4f3da757df0247",
-      "title": "No 10 North will face greater scrutiny as Burnham's 10-year plan looms",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg7jx5gdgo?at_medium=RSS&at_campaign=rss",
-      "description": "The work of Number 10 North in Manchester has been kept largely away from the headlines since it opened in July.",
-      "published_at": "2026-11-24T00:31:28+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics"
-      ]
-    },
-    {
-      "id": "96b2748004421d93bc37b9c7a165c484ef0e7c8c8c1939dda7f5bc8e7d89440e",
-      "title": "Zelensky urges four-way peace talks with Russia, Europe and US 'as soon as possible'",
-      "url": "https://www.france24.com/en/europe/20261124-zelensky-urges-four-way-peace-talks-with-russia-europe-and-us-as-soon-as-possible",
-      "description": "Ukrainian President Volodymyr Zelensky is calling for a new round of negotiations involving Ukraine, Russia, the United States and European leaders, saying Kyiv is ready to meet as early as Tuesday.",
-      "published_at": "2026-11-24T00:30:11+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "425bd74a5f2dec1178907ce8c0484e4466a068d4037a4fd34010eeab3a79eae9",
-      "title": "Fresh faces in Election Committee: how will they affect the chief executive race?",
-      "url": "https://www.scmp.com/news/hong-kong/politics/article/3375521/fresh-faces-election-committee-how-will-they-affect-chief-executive-race",
-      "description": "Newcomers are making up one-third of Hong Kong’s powerful Election Committee tasked with selecting the next city leader, with politicians and analysts saying the influx of fresh faces could bring new policy perspectives to next year’s chief executive race and strengthen post-election oversight. A South China Morning Post tally found that at least 482 returning members of the 1,500-seat electoral college previously nominated John Lee Ka-chiu in 2022. But political observers said it was premature...",
-      "published_at": "2026-11-24T00:30:09+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "118ad9e2fc256bd97da8a8ba47510d2914ff9d2a7a4a44fc18340bd1d3fcd280",
-      "title": "Britain's landlords are getting bigger. A two-tier rental market may follow",
-      "url": "https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
-      "description": "Companies building flats that they then rent out could usher in big changes for renters.",
-      "published_at": "2026-11-24T00:28:48+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "8476e4ec82068761f1f64dd8c14ffce5df448778f4337a7e688b0a777fdda244",
-      "title": "The shake-up facing renters as a new kind of landlord emerges",
-      "url": "https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
-      "description": "Companies building flats that they then rent out could usher in big changes for renters.",
-      "published_at": "2026-11-24T00:28:48+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "39070fd8083ad358a0f25521c035cf05d1b0cb969bdb38b7c1dc6009a29ee434",
-      "title": "The shake-up facing renters as a new kind of landlord emerges",
-      "url": "https://www.bbc.co.uk/news/articles/c6n90g2l82d1o?at_medium=RSS&at_campaign=rss",
-      "description": "Companies building flats that they then rent out could usher in big changes for renters.",
-      "published_at": "2026-11-24T00:28:48+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "887180ae4cbc839bef0ebe590f4f17336ba5418e169756e9db0546a1957f8114",
-      "title": "King Charles and Elton John pay tribute to Australian music legend Molly Meldrum",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj57rkd2k1o?at_medium=RSS&at_campaign=rss",
-      "description": "The promoter and broadcaster helped define the music tastes of Australians for decades.",
-      "published_at": "2026-11-24T00:23:25+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts",
-        "World"
-      ]
-    },
-    {
-      "id": "a2ead1e1a44565c2578a4f3ab468c1e8053c05fd5ccb3aaf3931f520444e3888",
-      "title": "StarHub set to merge with M1 by mid-2027; will acquire Circles.Life in separate deal",
-      "url": "https://www.channelnewsasia.com/business/starhub-m1-merger-keppel-confirmed-telco-6576341",
-      "description": "StarHub and M1 customers will retain their existing plans, services and points of contact, with both telcos saying they will operate and compete independently until completion of the merger.",
-      "published_at": "2026-11-24T00:18:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "41b7434e0fe1cc8a0142f7b5751c35f9b12e5c9978153df1acfe4e087f0c9a3b",
-      "title": "CFTC staff advisory says crypto can count toward reserves, not liquidity rule",
-      "url": "https://www.channelnewsasia.com/business/cftc-staff-advisory-says-crypto-can-count-toward-reserves-not-liquidity-rule-6576391",
-      "description": "",
-      "published_at": "2026-11-24T00:17:29+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "55e0d6f2f087e15631d6375a0cba51718f1489883eb3f6e1893cad20c9e0ba29",
-      "title": "BBC secret filming shows dog breeder selling sick puppies for £2k each",
-      "url": "https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
-      "description": "The breeder's rating was downgraded but he continued to advertise as five-star, investigation finds.",
-      "published_at": "2026-11-24T00:11:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business",
-        "England",
-        "UK"
-      ]
-    },
-    {
-      "id": "4bf906813945a37299096da173bc1f98b046b69191f1f62a0dcd7b230dfc7bc6",
-      "title": "BBC secret filming shows dog breeder selling sick puppies for £2k each",
-      "url": "https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
-      "description": "The breeder's rating was downgraded but he continued to advertise as five-star, investigation finds.",
-      "published_at": "2026-11-24T00:11:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business",
-        "UK"
-      ]
-    },
-    {
-      "id": "e8bf2037f1fdf8e2c0f49463826aef5c1147415fd1eb1e558bef7d5938dfea64",
-      "title": "BBC secret filming shows dog breeder selling sick puppies for £2k each",
-      "url": "https://www.bbc.co.uk/news/articles/c8d36d43y8po?at_medium=RSS&at_campaign=rss",
-      "description": "The breeder's rating was downgraded but he continued to advertise as five-star, investigation finds.",
-      "published_at": "2026-11-24T00:11:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "6e0e984e3b815959aa85bfddf66acfcfb64d04cc08ba76e29ddb0db6f4a2a26d",
-      "title": "Vote on Irish schools law set to fall after Stormont veto",
-      "url": "https://www.bbc.co.uk/news/articles/crgj38nlj45wo?at_medium=RSS&at_campaign=rss",
-      "description": "The bill would have required the Department of Education to prepare a workforce plan for schools where all subjects are taught in Irish.",
-      "published_at": "2026-11-24T00:08:29+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland",
-        "UK"
-      ]
-    },
-    {
-      "id": "2e56a81f6ac3bc480c28fdc6cb35c284dcb95e806e3be034283b46b8a2057073",
-      "title": "Vote on Irish schools law set to fall after Stormont veto",
-      "url": "https://www.bbc.co.uk/news/articles/crgj38nlj45wo?at_medium=RSS&at_campaign=rss",
-      "description": "The bill would have required the Department of Education to prepare a workforce plan for schools where all subjects are taught in Irish.",
-      "published_at": "2026-11-24T00:08:29+00:00",
-      "source": "BBC",
-      "categories": [
-        "Education & Family",
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "3720b86e134a7e5461222778f53dde2e8bcfb2c53bcfe38551cdbf5f3645a328",
-      "title": "Coldest spell of autumn continues with risk of hill snow, ice and heavy rain",
-      "url": "https://www.bbc.co.uk/weather/articles/cmz9dyk4y8xdo?at_medium=RSS&at_campaign=rss",
-      "description": "Colder weather continues for much of the UK with some ice and hill snow but milder and wetter in the south and west, as Simon King explains",
-      "published_at": "2026-11-24T00:03:36+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "c5b6ef9352b3149b8dab2a234fe9b7999b8dccbc31fddc4984ee20004b682862",
-      "title": "New Zealand lose Tickner to hamstring injury for second India test",
-      "url": "https://www.channelnewsasia.com/sport/new-zealand-lose-tickner-hamstring-injury-second-india-test-6576331",
-      "description": "",
-      "published_at": "2026-11-24T00:02:29+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "c1b6ba35c6ff812b607bab62f9ebc35d59ac85d8f34007637914846cbabbe643",
-      "title": "Dad who discovered daughter's murder on Facebook feels ignored by South African police",
-      "url": "https://www.bbc.co.uk/news/articles/cqglr0d5jejxo?at_medium=RSS&at_campaign=rss",
-      "description": "South African communities tell the BBC of measures they're taking to keep women safe after a wave of horrific killings.",
-      "published_at": "2026-11-24T00:02:15+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "3071248e3c6e445d44c0423de964a6306e30c7ccc19b20ffd84547dddc9486de",
-      "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
-      "description": "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.",
-      "published_at": "2026-11-24T00:01:04+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "1c013fa742dd8e49cb623615ce28e272b9cf6c6ca764acfb4b971c056e20a19c",
-      "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
-      "description": "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.",
-      "published_at": "2026-11-24T00:01:04+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "949e2b8e1e03147a68999ad5bfdfb9784b03f335753f56d7aa32df748456dd7b",
-      "title": "I pay £250 a month for someone else to do my life admin - it's worth it",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjr3g13zkno?at_medium=RSS&at_campaign=rss",
-      "description": "Busy mothers on both sides of the Atlantic are paying companies to handle their to-do lists.",
-      "published_at": "2026-11-24T00:01:04+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "e6d90383ce94e28e7246b87e432a1ae4b6cd9bbbc4b27d92b402abddae60b517",
-      "title": "Why I don't always tell potential employers I'm dyslexic",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
-      "description": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
-      "published_at": "2026-11-24T00:00:47+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "396d76fa08620354a1e6eccfc444309182525f17d3e1c941ff6e0ff54b8a7a4e",
-      "title": "Why I don't always tell potential employers I'm dyslexic",
-      "url": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
-      "description": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
-      "published_at": "2026-11-24T00:00:47+00:00",
-      "source": "BBC",
-      "categories": [
-        "Health"
-      ]
-    },
-    {
-      "id": "2613d80f33df4252f52f0336969fa39b32bdf6230b43aef7f055d696da043987",
-      "title": "Malaysia’s Anwar says easier to deal with China than US amid tech tensions",
-      "url": "https://www.scmp.com/week-asia/politics/article/3375516/malaysias-anwar-says-easier-deal-china-us-amid-tech-tensions",
-      "description": "China has never raised any concerns about Malaysia being close to the United States nor stood in the way of any technology arrangements with the Americans, the Southeast Asian country’s Prime Minister Anwar Ibrahim has said. In an interview with the South China Morning Post in Shenzhen before a bilateral meeting with China’s President Xi Jinping, Anwar said he found Beijing easier to deal with than Washington but maintained that his government was not leaning towards one side or the other. The...",
-      "published_at": "2026-11-24T00:00:19+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "1e5ed24f732fb4c7de212fdf744ad9f97e0423287ba5f4380ba1b9bf9eeb5e1c",
-      "title": "What’s at stake and the battlegrounds to watch as Taiwan heads to the polls",
-      "url": "https://www.scmp.com/news/china/politics/article/3375455/whats-stake-and-battlegrounds-watch-taiwan-heads-polls",
-      "description": "Taiwan’s local elections on Saturday will test the ruling Democratic Progressive Party’s political strength, the opposition’s unity and the island’s direction ahead of the 2028 leadership race. Voters will elect officials across 22 cities and counties. But attention is focused on Taipei and New Taipei City, where closely watched contests could have significant implications for Taiwanese leader William Lai Ching-te and main opposition Kuomintang chairwoman Cheng Li-wun. Adding an unexpected twist...",
-      "published_at": "2026-11-24T00:00:07+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "f32d12d2d71c3122e31493d73929f35b3f2949466acdc5e6de01ca85cd0c0069",
-      "title": "Singapore upgrades 2026 GDP growth forecast to around 6%; economy expanded 6.1% in Q3",
-      "url": "https://www.channelnewsasia.com/singapore/economy-gdp-growth-q3-forecast-meti-6573976",
-      "description": "Singapore’s GDP growth is expected to moderate to between 2.5 per cent and 4.5 per cent in 2027, as growth in most of its key trading partners is projected to soften and the pace of expansion in new AI investments slows.",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "9d5e81d70369bfd48c2154d1884f08e44a2ecb12b930e377a87e9178257792bf",
-      "title": "Israel leadership rivals clash over Iran threat ahead of coalition talks",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3375535/israel-leadership-rivals-clash-over-iran-threat-ahead-coalition-talks",
-      "description": "Gadi Eisenkot, who is tasked with forming the next Israeli government, said he saw no immediate reason for attacking Iran on Monday, contradicting caretaker Prime Minister Benjamin Netanyahu who warned against playing down “grave threats”. The remarks from both politicians came hours before their parties were due to meet for the third time to discuss possible coalition-building, after lengthy negotiations the day before delivered no breakthrough. Eisenkot has until December 6 – a deadline which...",
-      "published_at": "2026-11-23T23:58:57+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "670ddb9a44ab1ff241f2a06cf683f7b464ecc2722f2334ece3d0c7cfb3e4676f",
-      "title": "CFTC finalises permanent data-reporting rules for event contracts",
-      "url": "https://www.channelnewsasia.com/business/cftc-finalises-permanent-data-reporting-rules-event-contracts-6576311",
-      "description": "",
-      "published_at": "2026-11-23T23:55:20+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "de6f12134d503bd18328bed1d7ac48ea723d70b8353127730b814cda285e3f89",
-      "title": "Actor Darren Lim does not plan to leave inheritance for his children: 'I don't want to make them lazy'",
-      "url": "https://www.channelnewsasia.com/entertainment/darren-lim-inheritance-kids-6574311",
-      "description": "“You don’t want to give them so much materially that you lose them emotionally,” says Evelyn Tan on why the couple aren’t chasing a big inheritance for their children.",
-      "published_at": "2026-11-23T23:52:18+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "9ace96a654f5bbceacfb05966fe269660e19c5916e470f77d5f5b65c8f13f905",
-      "title": "Trump targets Newsom and Democrats in Justice Department speech focused on violent crime",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375534/trump-targets-newsom-and-democrats-justice-department-speech-focused-violent-crime",
-      "description": "US President Donald Trump condemned California Governor Gavin Newsom’s decision to commute hundreds of death sentences in the state, using a Justice Department visit to sharply chastise an outspoken Democratic critic who is considering his own bid for the White House. The speech offered the president a platform to showcase what he said was his administration’s success in combating violent crime, a favoured Trump topic he has repeatedly invoked to rally his Republican base. But the address,...",
-      "published_at": "2026-11-23T23:37:59+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "8a066798d24ee4c090f324f6c5e2445f17951e15acb78b3f0cd6dd92dec553ef",
-      "title": "Why your blowout falls flat in Singapore’s humidity – and how to make it last longer",
-      "url": "https://www.channelnewsasia.com/style-beauty/how-make-blowout-last-singapore-humidity-6499526",
-      "description": "Humidity, perspiration and even the wrong styling products can undo a perfect blowout in minutes. Hair experts share how to beat the frizz, keep your volume and make your style last longer.",
-      "published_at": "2026-11-23T23:29:05+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News"
-      ]
-    },
-    {
-      "id": "e7db9f3b14bd1bdb814c051f3d0c3e9148bc3a10c709acfa9d9cdb23c3a222e6",
-      "title": "US says detained Princeton PhD student from China overstayed visa in 2016",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3375533/us-says-detained-princeton-phd-student-china-overstayed-visa-2016",
-      "description": "The US Department of Homeland Security (DHS) has said a Chinese PhD student at Princeton University in New Jersey, detained by immigration authorities last week, overstayed her authorised period of stay in the country in 2016. A DHS spokesperson told the South China Morning Post on Monday that US Immigration and Customs Enforcement (ICE) carried out a “targeted immigration enforcement operation” at Ronald Reagan National Airport in Washington on November 19 to arrest Eva Yi Xie. Xie was admitted...",
-      "published_at": "2026-11-23T23:28:12+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "120d6f3d467ef41b6b1ae564af14364d9c1e4aa861e37149cb75650793877936",
-      "title": "Everton manager Moyes' special night ruined by heavy defeat at Brentford",
-      "url": "https://www.channelnewsasia.com/sport/everton-manager-moyes-special-night-ruined-heavy-defeat-brentford-6576226",
-      "description": "",
-      "published_at": "2026-11-23T23:23:14+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "2359b859723a6ac6e99465527f83e5666debbe663c0ce168dc2c8cc5eeff46f6",
-      "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss",
-      "description": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public.",
-      "published_at": "2026-11-23T23:16:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Technology",
-        "World"
-      ]
-    },
-    {
-      "id": "17f41fa2f6b18ecaa733de14f70a8ec7545b9e549d6f8f766ab23f2fc5c730bc",
-      "title": "14 countries acknowledge ICJ ruling of genocide against Rohingya",
-      "url": "https://www.france24.com/en/asia-pacific/20261123-14-countries-acknowledge-icj-ruling-of-genocide-against-rohingya",
-      "description": "Fourteen countries from Europe, Africa and Oceania have acknowledged a landmark ruling by the International Court of Justice (ICJ) that Myanmar committed genocide against its Rohingya minority, calling on the country to comply with its obligations under international law. The United Kingdom separately announced sanctions against five senior Myanmar military figures and said it would formally recognise the genocide.",
-      "published_at": "2026-11-23T23:10:22+00:00",
-      "source": "France 24",
-      "categories": [
-        "Asia/Pacific",
-        "World"
-      ]
-    },
-    {
-      "id": "7e9276155fe106088827ab57e42556d6604b6dffffccee0f1a0d645eb332541a",
-      "title": "Key questions as Rangers host Aberdeen & Dundee visit Hibs",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kvdr2mmyo?at_medium=RSS&at_campaign=rss",
-      "description": "What are the key things to look out for as Rangers host Aberdeen while Hibernian entertain Dundee in the Scottish Premiership on Tuesday?",
-      "published_at": "2026-11-23T23:07:48+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "b64aa772a8ae3411b5f302e3afa56e1da2c38160c63efd39c9675038a4fa4f6c",
-      "title": "F1 hails Las Vegas success after record overtakes and sold-out crowd",
-      "url": "https://www.channelnewsasia.com/sport/f1-hails-las-vegas-success-after-record-overtakes-and-sold-out-crowd-6576191",
-      "description": "",
-      "published_at": "2026-11-23T23:05:31+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "f1bce44cc13ee0d73ef7c9d4fb05789e61238e6154c791978e9d78673506401c",
-      "title": "I'm angry my Jehovah's Witness mum died - she didn't want to 'disobey God'",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv942eeymwo?at_medium=RSS&at_campaign=rss",
-      "description": "Estera Pawlek's mother Ela refused potentially life-saving surgery due to her religious beliefs.",
-      "published_at": "2026-11-23T23:01:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "c21cedc474718600cd2b91e8c4423175a7c57a926563b22d160b71633fa693f7",
-      "title": "I'm angry my Jehovah's Witness mum died - she didn't want to 'disobey God'",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv942eeymwo?at_medium=RSS&at_campaign=rss",
-      "description": "Estera Pawlek's mother Ela refused potentially life-saving surgery due to her religious beliefs.",
-      "published_at": "2026-11-23T23:01:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland",
-        "UK"
-      ]
-    },
-    {
-      "id": "8750f1427cc0385d5875c399b5503bfa3e217c71dd775b34c3a634d452fbf056",
-      "title": "Germans reject choosing between US and China as faith in the West crumbles",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3375525/germans-reject-choosing-between-us-and-china-faith-west-crumbles",
-      "description": "Amid heated superpower rivalry, a vast majority of Germans want to remain neutral between the United States and China, even as a major new survey also reveals anxiety about the economic threat posed by Beijing. The Berlin Pulse, an annual survey, showed that 83 per cent do not want to pick a side between the world’s two foremost powers. Just two per cent wished to side with China, compared with 15 per cent for the US. The desire for neutrality spanned party lines and demographics, and...",
-      "published_at": "2026-11-23T23:00:11+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "5d4f4a4e7476fdb607bf956fa55c947410e5cbc08bd474ad818aedcacc0445ad",
-      "title": "Property firm told to repay customers thousands over 'unfair' sales tactics",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1vp20rx1o?at_medium=RSS&at_campaign=rss",
-      "description": "Let Property must make the \"unprecedented\" number of repayments after complaints were made to a watchdog.",
-      "published_at": "2026-11-23T23:00:02+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland",
-        "UK"
-      ]
-    },
-    {
-      "id": "a71f9e14230c8e138d1ff4fa64710e4d53d88270c24adbbc3cc1c56a8b4cf71c",
-      "title": "Outrage after ICE arrest father and daughter at Seattle airport",
-      "url": "https://www.bbc.co.uk/news/videos/crd910g5x882o?at_medium=RSS&at_campaign=rss",
-      "description": "ICE officers arrested two passengers, a father and daughter, as they were boarding a flight in Seattle on Saturday.",
-      "published_at": "2026-11-23T22:59:07+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "636b3961039dac5caf9f90a7061866ddba18de5036496170d53a50cd80d31665",
-      "title": "Cold War missile tucked away in a field hides love story for man's late wife",
-      "url": "https://www.bbc.co.uk/news/articles/cre3d45key2xo?at_medium=RSS&at_campaign=rss",
-      "description": "Adrian Hyde and his wife Janette spent years talking about owning a military vehicle.",
-      "published_at": "2026-11-23T22:56:11+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK",
-        "Wales"
-      ]
-    },
-    {
-      "id": "1b7bf1eecd601efe149e010d0b1bd99ebcecb31aa7872fa934c725d0b4714b06",
-      "title": "'A nightmare I'd like to forget' - patients of failing health board say it's beyond redemption",
-      "url": "https://www.bbc.co.uk/news/articles/cmde19r99w9go?at_medium=RSS&at_campaign=rss",
-      "description": "Patients describe days waiting in A&E at a health board in special measures for almost a decade.",
-      "published_at": "2026-11-23T22:55:38+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "9e1f2002e129b8ab22645d5c277dbbcc90244b350c74a86b007932871d417078",
-      "title": "'A nightmare I'd like to forget' - patients of failing health board say it's beyond redemption",
-      "url": "https://www.bbc.co.uk/news/articles/cmde19r99w9go?at_medium=RSS&at_campaign=rss",
-      "description": "Patients describe days waiting in A&E at a health board in special measures for almost a decade.",
-      "published_at": "2026-11-23T22:55:38+00:00",
-      "source": "BBC",
-      "categories": [
-        "Health",
-        "Wales"
-      ]
-    },
-    {
-      "id": "36c84d255ef7ddf88d2d32800643b70e64a4efa66a3479be262e284f7cdb0fe4",
-      "title": "Tarkowski's first Premier League red ruins Moyes' night - was it deserved?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmqx5eynvpqno?at_medium=RSS&at_campaign=rss",
-      "description": "Everton captain James Tarkowski was sent off for the first time in his Premier League career in Monday's 4-0 loss at Brentford - but was it a harsh decision?",
-      "published_at": "2026-11-23T22:43:39+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "cf8ec74ba2248e91b99586e06f43548a05743673e7475625655111127c2be3c8",
-      "title": "Meta pauses Class C share issuance amid shareholder lawsuit",
-      "url": "https://www.channelnewsasia.com/business/meta-pauses-class-c-share-issuance-amid-shareholder-lawsuit-6576156",
-      "description": "",
-      "published_at": "2026-11-23T22:37:41+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "5bb3b04d7ab8783b27911d28eba0c939d0fd89e3f4997e5350b5f3703cc0c651",
-      "title": "NATO vows space defence after Russia nuclear satellite report",
-      "url": "https://www.france24.com/en/nato-vows-space-defence-after-russia-nuclear-satellite-report",
-      "description": "NATO chief Mark Rutte said Monday the alliance would defend against threats in space when asked about German media reports that Russia may be preparing to launch a nuclear-armed satellite. The media reports, citing unnamed German military and BND spy agency sources, said Moscow was thought to be planning such a launch in the coming weeks, giving it the capability to destroy other satellites. FRANCE 24's Laurent Berstecher reports.",
-      "published_at": "2026-11-23T22:33:03+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "729d2862e6e334f6aaf21c1d6e8c21e1e959485b66b8010ade208f35d69ca717",
-      "title": "US states sue Musk companies over flood of sexualised images made with AI chatbot Grok",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3375532/us-states-sue-musk-companies-over-flood-sexualised-images-made-ai-chatbot-grok",
-      "description": "Elon Musk’s businesses harmed consumers by avoiding safeguards when they designed and launched an artificial intelligence chatbot capable of creating sexualised images, two Democratic attorneys general argued in lawsuits filed on Monday. The choices that went into building Grok led to a proliferation of child sexual abuse material and other nonconsensual intimate imagery on the companies’ platforms, the lawsuits said. The companies prioritised their business model over the safety of millions of...",
-      "published_at": "2026-11-23T22:26:15+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "d53d4d12a9556b434d592c46f424b4ffe51260cb5b99fc1617cda76ce81cfacf",
-      "title": "Africa disappointed with COP31 outcome",
-      "url": "https://www.france24.com/en/africa-disappointed-with-cop31-outcome",
-      "description": "In tonight's edition, the COP31 climate summit in Turkey has failed to reach an agreement, exposing deep divisions over fossil fuels and climate finance. Also, DR Congo's Félix Tshisekedi and Kenya's William Ruto agree to restore relations and boost regional cooperation. And determined to help their children, parents in a South African township have transformed a discarded shipping container into a sensory room.",
-      "published_at": "2026-11-23T22:14:17+00:00",
-      "source": "France 24",
-      "categories": [
-        "Africa",
-        "World"
-      ]
-    },
-    {
-      "id": "065c1ed10ef1ebf848a19f79b5231d4d40225af47d7c13c3d9a7f5d441ac22af",
-      "title": "Jensen Huang reinstated as Nvidia CEO",
-      "url": "https://www.france24.com/en/tv-shows/business/20261123-jensen-huang-reinstated-as-nvidia-ceo",
-      "description": "In a stunning U-turn, Nvidia's board has reinstated Jensen Huang as the company's President and CEO. The announcement came just days after the board rejected a petition calling for the tech titan's return. US President Donald Trump said had personally got in touch with the board to advocate for his return. Nvidia's stock surged 32%, adding nearly $1 trillion to its market cap while the rest of Wall Street also rallied.",
-      "published_at": "2026-11-23T22:10:10+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "9f66593a9ce62eccd1b54de9e0dc2da2ddc3a30af460e3b9e1f53f07ab80f146",
-      "title": "Jensen Huang’s stunning return in 11 days – 5 key takeaways",
-      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3375531/jensen-huangs-stunning-return-11-days-5-key-takeaways",
-      "description": "Jensen Huang’s dramatic return as Nvidia’s CEO on Monday, engineered through US President Donald Trump’s personal intervention, carries major implications for Washington’s AI policy, priorities within the administration and its rivalry with Beijing. What began with US media reports of his alleged affair with Alice Huang, a former executive at Singapore-based Megaspeed, quickly morphed into a wider saga involving spying allegations, suspected AI chip smuggling to China, tighter export controls...",
-      "published_at": "2026-11-23T22:06:52+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "16fb67692b972c41835d97fecb0e5b3d07a946f9f7eb92bdfc3afc6559ac9d31",
-      "title": "'Life is not infinite': Catherine talks about 'mortality' in new documentary clip",
-      "url": "https://www.bbc.co.uk/news/videos/c920x1534e31o?at_medium=RSS&at_campaign=rss",
-      "description": "The Princess of Wales talks about her cancer journey in a new clip from the upcoming BBC documentary, Heal.",
-      "published_at": "2026-11-23T22:01:09+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "ede04fa9755eefaff377bf5bf0bf02e87af0bf359a968d084dcb85a5d90d3e71",
-      "title": "How US restrictions on China are reshaping the science race",
-      "url": "https://www.scmp.com/news/us/article/3375472/how-us-restrictions-china-are-reshaping-science-race",
-      "description": "As the United States and China compete for scientific leadership, Washington and a growing number of states are imposing restrictions on academic ties with China. Since 2018, Congress and 23 states have introduced 158 bills curbing how US universities work with foreign scientists, students and institutions; 24 became law, according to a new tracker from the Committee of 100, a non-profit organisation of prominent Chinese Americans. Its interactive map shows 13 states with a law or executive...",
-      "published_at": "2026-11-23T22:00:11+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "dcb1cf9498d5e4f95804522af7dfc13df43cb4f8da2c4f9e3453436a3ba69d7d",
-      "title": "Gaming cafes packed, offices declare holidays: How Grand Theft Auto VI fever gripped India",
-      "url": "https://www.channelnewsasia.com/asia/gaming-cafes-packed-offices-declare-holidays-how-grand-theft-auto-vi-fever-gripped-india-6574361",
-      "description": "From gamers travelling up to 70km to play Grand Theft Auto VI (GTA VI) to cafes booked for days, the launch has highlighted India's appetite for gaming. Cafe owners hope the boom will last, while industry experts tell CNA that enthusiasm for premium games extends far beyond console ownership.",
-      "published_at": "2026-11-23T22:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "4d56c09ebeae97d63633847925f84035428cd8093feae563f548b96b8a2e8bb6",
-      "title": "Commentary: Historic Xi-Trump-Putin summit reveals an unsettling truth about great power diplomacy",
-      "url": "https://www.channelnewsasia.com/commentary/xi-trump-putin-trilateral-summit-apec-great-power-diplomacy-6574241",
-      "description": "The three leaders gathered in the name of peace but showed little willingness to tackle the conflicts threatening global stability, says Patricia M Kim from the Brookings Institution.",
-      "published_at": "2026-11-23T22:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "137a2c950a265fd55386156de009332fb66859c5915ef07e2bb7b35a09f3ebc5",
-      "title": "More ways for Singapore retail investors to buy gold, but volatility remains a risk",
-      "url": "https://www.channelnewsasia.com/singapore/physical-gold-investing-bank-6571501",
-      "description": "As banks widen gold access, experts say the metal still carries risks for local investors.",
-      "published_at": "2026-11-23T22:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "38aea98a52ce5af31151a88ad34bd7d394230cc646d9795e58a94233f1bb8785",
-      "title": "Can Indonesia turn over 12 million hectares of degraded land into food and biofuel farms?",
-      "url": "https://www.channelnewsasia.com/asia/indonesia-degraded-land-farms-food-biofuel-6568511",
-      "description": "Indonesia plans to turn millions of hectares of degraded land into farms and biofuel plantations. Experts warn that costly rehabilitation, unsuitable soil conditions and the risk of further environmental damage could undermine the ambitious plan.",
-      "published_at": "2026-11-23T22:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "605658a7ba20536c4edb8db7a9b922cf59b4aac4e06a0c15f6c0c886cd9daa2b",
-      "title": "'You don't need to own the console': How Indians joined the Grand Theft Auto VI frenzy",
-      "url": "https://www.channelnewsasia.com/asia/you-dont-need-own-console-how-indians-joined-grand-theft-auto-vi-frenzy-6574361",
-      "description": "From gamers travelling up to 70km to play Grand Theft Auto VI (GTA VI) to cafes booked for days, the launch has highlighted India's appetite for gaming. Cafe owners hope the boom will last, while industry experts tell CNA that enthusiasm for premium games extends far beyond console ownership.",
-      "published_at": "2026-11-23T22:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia"
-      ]
-    },
-    {
-      "id": "f484cc612d2071ebadebfb69131ba7182ef915ba0e6d7a22a57a33548dc18231",
-      "title": "Commentary: What it was like to watch crucial COP climate talks fall apart at the last minute",
-      "url": "https://www.channelnewsasia.com/commentary/cop31-climate-conference-united-nations-fall-apart-6574376",
-      "description": "In the last three days, the talks became a rollercoaster, says an environment and energy editor covering the COP31 conference.",
-      "published_at": "2026-11-23T21:59:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "25f016d8c42e27207ecac36ecdb271043fcb55c733727996956f46e00735819e",
-      "title": "Commentary: This is the problem with the circular AI economy",
-      "url": "https://www.channelnewsasia.com/commentary/circular-financing-ai-economy-nvidia-fallout-6574436",
-      "description": "What will happen if the Jenga tower of Nvidia’s vendor financing collapses? Rana Foroohar from the Financial Times gives her take.",
-      "published_at": "2026-11-23T21:58:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "a2a69f781d06db07b0fbd62a75ae6de2e389c3102c6aabfcf39ddb7366dd26db",
-      "title": "US blacklists Megaspeed chip firm linked to Nvidia scandal",
-      "url": "https://www.channelnewsasia.com/world/us-blacklists-megaspeed-chip-firm-linked-nvidia-scandal-6576001",
-      "description": "Megaspeed, whose controlling shareholder Alice Huang is reportedly alleged to be a spy for Beijing, is closely tied to an espionage investigation involving Nvidia.",
-      "published_at": "2026-11-23T21:57:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "7cbcee5c2e971205c51a6c35a05a62ce1ba24931224721341178832d2d11d7f2",
-      "title": "US blacklists Alibaba subsidiary and Megaspeed over Nvidia scandal",
-      "url": "https://www.channelnewsasia.com/world/us-blacklist-megaspeed-alibaba-nvidia-scandal-6576001",
-      "description": "Megaspeed, whose controlling shareholder Alice Huang is reportedly alleged to be a spy for Beijing, is closely tied to an espionage investigation involving Nvidia.",
-      "published_at": "2026-11-23T21:57:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "5f2ac803e7944046f7f170ff387c53ee6040e9ee8b90a1e66128025e70c7df23",
-      "title": "From private villas to festive suites: Where to stay this Christmas in Singapore",
-      "url": "https://www.channelnewsasia.com/experiences/christmas-staycations-in-singapore-2026-6562231",
-      "description": "Whether you’re planning a romantic getaway or a festive break with the family, these luxury hotels offer Christmas staycations with thoughtful touches and special experiences to make the holidays even more memorable.",
-      "published_at": "2026-11-23T21:56:54+00:00",
-      "source": "CNA",
-      "categories": [
-        "Singapore"
-      ]
-    },
-    {
-      "id": "246e09f6f2314e281ae868457e6aa7bfa797a51132be2c66f26e3673258d8415",
-      "title": "'A war of unmanned machines, AI and total transparency of the battlefield'",
-      "url": "https://www.france24.com/en/tv-shows/a-propos/20261123-a-war-of-unmanned-machines-ai-and-total-transparency-of-the-battlefield",
-      "description": "Speaking with FRANCE 24's Sharon Gaffney, Nobel Peace Prize laureate Oleksandra Matviichuk, Director of the Centre for Civil Liberties, says that today's war in Ukraine \"is a war of unmanned machines, AI, total transparency of the battlefield, mass drones attacks and long range weapons, and this means we have to rethink how to protect human beings\".",
-      "published_at": "2026-11-23T21:56:25+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "65d5fa3bb5e3227cbc221e2ff5992291e358dbaee41aaad764e064c16ab88cfa",
-      "title": "'A war of unmanned machines, AI and total transparency of the battlefield'",
-      "url": "https://www.france24.com/en/a-war-of-unmanned-machines-ai-and-total-transparency-of-the-battlefield",
-      "description": "Speaking with FRANCE 24's Sharon Gaffney, Nobel Peace Prize laureate Oleksandra Matviichuk, Director of the Centre for Civil Liberties, says that today's war in Ukraine \"is a war of unmanned machines, AI, total transparency of the battlefield, mass drones attacks and long range weapons, and this means we have to rethink how to protect human beings\".",
-      "published_at": "2026-11-23T21:54:56+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "e55d9577214c978949b92d18d5915ac56c32986c9b97a74a2f4136ff1dd556be",
-      "title": "Wall Street jumps back as Jensen Huang returns as Nvidia CEO",
-      "url": "https://www.channelnewsasia.com/world/nvidia-wall-street-us-stocks-huang-ceo-shares-6576061",
-      "description": "The Nasdaq Composite and S&P 500 posted their biggest daily gains since April 2025 after Nvidia shares surged as much as 36.6 per cent.",
-      "published_at": "2026-11-23T21:46:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "World"
-      ]
-    },
-    {
-      "id": "1d4963c18963bfa808ab5769e5c2e8129b10aedb4d808cf04412c1c5d9ecc10c",
-      "title": "A comeback for the ages: Trump's influence on Huang's return to Nvidia",
-      "url": "https://www.bbc.co.uk/news/videos/ckp80d5nl586o?at_medium=RSS&at_campaign=rss",
-      "description": "The BBC's business correspondent Michelle Fleury explains what role Trump's support played in Huang's comeback.",
-      "published_at": "2026-11-23T21:40:30+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "e542b407af959acc1d2c5b8e944255d9ffec932879eac2eddf5834cf5f67aa60",
-      "title": "Why Hong Kong must ensure journalistic access to the Land Registry",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375290/why-hong-kong-must-ensure-journalistic-access-land-registry",
-      "description": "Hong Kong’s property market is one of the pillars upon which the city’s success has been built, with transactions this year exceeding HK$600 billion (US$76.49 billion). This pivotal role requires quick and easy public access to information about property, providing transparency and guarding against abuse. That is why government plans to tighten searches of the Land Registry are a concern. Journalists and others conducting investigations in the public interest will find it more difficult and...",
-      "published_at": "2026-11-23T21:30:05+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "0b2b4d463004884487ba2e9466a35145544dede64ea2eeb5a7f05e104128f4c5",
-      "title": "From 'nightmare' to first PGA Tour title - Penge claims 2027 card",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/cv0l3nxgw5jno?at_medium=RSS&at_campaign=rss",
-      "description": "England's Marco Penge completed a remarkable comeback from illness and personal struggles to win the RSM Classic in Georgia and secure his PGA Tour card for 2027.",
-      "published_at": "2026-11-23T21:27:58+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "db73738da775e08d5a85846b472d47330f086a3c3fd5be1d1b20b5ec788cb9f5",
-      "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-      "description": "The publisher of an essay on coercive control apologises for \"an unfortunate and inappropriate communication\".",
-      "published_at": "2026-11-23T21:24:47+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "a7674be0a2173b2586123a5b76465d58810d12e4f5fee9ed3d4ec0339e926fa5",
-      "title": "Gisèle Pelicot 'humiliated' after nude photos sent to media to promote book",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eg502nxw2o?at_medium=RSS&at_campaign=rss",
-      "description": "The publisher of an essay on coercive control apologises for \"an unfortunate and inappropriate communication\".",
-      "published_at": "2026-11-23T21:24:47+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "e8bc6512ae51a0fa2a9100b4ebfa74d4506ecd74241979d646267fc61c1213ba",
-      "title": "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns",
-      "url": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-      "description": "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%.",
-      "published_at": "2026-11-23T21:23:42+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business",
-        "Technology"
-      ]
-    },
-    {
-      "id": "6a4717950c493f0f5318d6e36ef6bfe30639746b9ae9a169568360616a57d1cc",
-      "title": "Nvidia value climbs by almost $1tn and tech stocks rally after Jensen Huang returns",
-      "url": "https://www.bbc.co.uk/news/articles/cq62pn6j42jko?at_medium=RSS&at_campaign=rss",
-      "description": "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 6.5%.",
-      "published_at": "2026-11-23T21:23:42+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "a3f7618b2cb9c5309bf36a83f79e131d850e2a192506eecd5a8332cc7c633579",
-      "title": "EU moves to ban Russian flags at sports events under new sanctions",
-      "url": "https://www.scmp.com/news/world/europe/article/3375530/eu-moves-ban-russian-flags-sports-events-under-new-sanctions",
-      "description": "European Commission President Ursula von der Leyen has announced a proposal for the next sanctions package over Russia’s war against Ukraine that would ban Russian teams and individual athletes from competing under the Russian flag at events in the EU in the future. The plan also includes banning the display of official Russian symbols and restricting financial flows from Russian sponsors to sports and cultural associations based in Europe. Russian nationals would also no longer be allowed to...",
-      "published_at": "2026-11-23T21:15:30+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "bc2afb0387f10bea6d9d93bfd63d00c50b4450ad9aca70f1a9512057892d8ce2",
-      "title": "Burnham does not view Wales as an equal nation, claims first minister",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gzmgm33ko?at_medium=RSS&at_campaign=rss",
-      "description": "The first minister asks for an urgent meeting after Andy Burnham rejected calls for more powers in Cardiff.",
-      "published_at": "2026-11-23T21:10:24+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "709ce4e829017ed20056060dfa2e13b55e5132b2869f8ca2b2347237fd01bf84",
-      "title": "Burnham does not view Wales as an equal nation, claims first minister",
-      "url": "https://www.bbc.co.uk/news/articles/cqr7gzmgm33ko?at_medium=RSS&at_campaign=rss",
-      "description": "The first minister asks for an urgent meeting after Andy Burnham rejected calls for more powers in Cardiff.",
-      "published_at": "2026-11-23T21:10:24+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "Wales"
-      ]
-    },
-    {
-      "id": "a9035eb207b23df9f27eb86a59e9135914b6b2150a9a75bea7631f835655d34f",
-      "title": "Esteghlal draw ends Al-Ain's perfect Asian Champions League start",
-      "url": "https://www.channelnewsasia.com/sport/esteghlal-draw-ends-al-ains-perfect-asian-champions-league-start-6576036",
-      "description": "",
-      "published_at": "2026-11-23T21:10:04+00:00",
-      "source": "CNA",
-      "categories": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "5a1050ce8122244de50e7b6238cd818ffd15d4711baa66e4c9f8493236283c98",
-      "title": "Iran lashes singer dozens of times over concert: reports",
-      "url": "https://www.channelnewsasia.com/world/iran-singer-lashes-ahmadi-hijab-concert-video-6576006",
-      "description": "Iranian singer Parastoo Ahmadi was subjected to 74 lashes for a viral music video in which she performed without wearing a hijab, violating Iran's strict dress code.",
-      "published_at": "2026-11-23T21:08:40+00:00",
-      "source": "CNA",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "388e69738b76e25ae07813b0ee8de3b7e83f3a5ce6c05660a0ebe45ba3025503",
-      "title": "Hosting World Cup means decade of excitement - Weir",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c95y1kjvxmdyo?at_medium=RSS&at_campaign=rss",
-      "description": "Scotland captain Caroline Weir says hosting the 2035 Women's World Cup along with England, Northern Ireland and Wales will usher in \"an amazing decade of excitement\" for the game in her homeland.",
-      "published_at": "2026-11-23T21:03:42+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "bb9cfa35454bdadb715de751102495339077cf2d1d1c8ada56b5605b6e68fc67",
-      "title": "Hosting World Cup means decade of excitement - Weir",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c95y1kjvxmdyo?at_medium=RSS&at_campaign=rss",
-      "description": "Scotland captain Caroline Weir says hosting the 2035 Women's World Cup along with England, Northern Ireland and Wales will usher in \"an amazing decade of excitement\" for the game in her homeland.",
-      "published_at": "2026-11-23T21:03:42+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "eccef7be287021ff008db7ad6e8122903043aecb6379ff14787924c288546488",
-      "title": "Hosting World Cup means decade of excitement - Weir",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c95y1kjvxmdyo?at_medium=RSS&at_campaign=rss",
-      "description": "Scotland captain Caroline Weir says hosting the 2035 Women's World Cup along with England, Northern Ireland and Wales will usher in \"an amazing decade of excitement\" for the game in her homeland.",
-      "published_at": "2026-11-23T21:03:42+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "b215c8ae41de801b8770163bb3d48098f74d6fc90aa1b69adb6fce9dfcd8493a",
-      "title": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo?at_medium=RSS&at_campaign=rss",
-      "description": "The UK is joined by several other nations in recognising an ICJ ruling that Myanmar carried out genocide.",
-      "published_at": "2026-11-23T21:03:34+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "c3d603fe105ba903e0d42382f80139ed6822d120eb741da3153d37adc2209a5a",
-      "title": "Mercury spacecraft BepiColombo 'on track' despite glitch, ESA says",
-      "url": "https://www.channelnewsasia.com/business/mercury-spacecraft-bepicolombo-track-despite-glitch-esa-says-6576011",
-      "description": "",
-      "published_at": "2026-11-23T21:03:22+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "3cdd47940cffd08861e82386edcb4c3f80f9d6af453202e706f072876241e691",
-      "title": "US rapper postpones two arena shows after Manchester evacuation",
-      "url": "https://www.bbc.co.uk/news/articles/ck3rgp4gv9pxo?at_medium=RSS&at_campaign=rss",
-      "description": "Don Toliver's show on Sunday was evacuated after an \"unknown substance\" was released into the crowd.",
-      "published_at": "2026-11-23T20:49:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts",
-        "UK"
-      ]
-    },
-    {
-      "id": "32f51082035b9d20afeb035d86730a1a67f31b11b955e5a3617858aefa71f390",
-      "title": "US rapper postpones two arena shows after Manchester evacuation",
-      "url": "https://www.bbc.co.uk/news/articles/ck3rgp4gv9pxo?at_medium=RSS&at_campaign=rss",
-      "description": "Don Toliver's show on Sunday was evacuated after an \"unknown substance\" was released into the crowd.",
-      "published_at": "2026-11-23T20:49:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts"
-      ]
-    },
-    {
-      "id": "32426c124bc21115ebdcf98040e51bc1143932168ab8644e5df2faf1b1529a13",
-      "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-      "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-      "description": "Ukraine's sinking of a Russian battleship at a port in Libya raises the stakes of the war a notch, writes Frank Gardner.",
-      "published_at": "2026-11-23T20:48:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "682e0dcb1768581fe2b5bdadecf0efb4bac43cb4783c411295eda380eb421ad3",
-      "title": "What strike on Russian ship in Libya says about spread of Ukraine war",
-      "url": "https://www.bbc.co.uk/news/articles/cm894p88jzxpo?at_medium=RSS&at_campaign=rss",
-      "description": "Ukraine's sinking of a Russian battleship at a port in Libya raises the stakes of the war a notch, writes Frank Gardner.",
-      "published_at": "2026-11-23T20:48:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "0e004e7bc85f195c535548923931b4c85c6b4b9af3c1c5c2c579fd719caaf5c5",
-      "title": "Yemen's Houthis say Saudi attack kills 17",
-      "url": "https://www.channelnewsasia.com/world/yemen-houthis-saudi-strikes-kill-seventeen-6575956",
-      "description": "The Houthis said the strikes disrupted telecoms and internet services for tens of thousands, while Saudi Arabia did not immediately comment.",
-      "published_at": "2026-11-23T20:42:37+00:00",
-      "source": "CNA",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "1000575cb646c7167d41dc313627e580b65cb47931ed0516db9b8800c464d302",
-      "title": "Social media companies not liable for Buffalo mass shooting, New York's highest court rules",
-      "url": "https://www.channelnewsasia.com/business/social-media-companies-not-liable-buffalo-mass-shooting-new-yorks-highest-court-rules-6575981",
-      "description": "",
-      "published_at": "2026-11-23T20:36:42+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "8d65f15b7b21ac0589fe2f86029dae47f7e0c713f2f94b54f739e3a444ba7a6f",
-      "title": "UK sanctions Myanmar’s Min Aung Hlaing over genocide ruling; giving Rohingya aid, money",
-      "url": "https://www.scmp.com/news/world/europe/article/3375529/uk-sanctions-myanmar-president-military-figures-after-genocide-ruling",
-      "description": "Britain ⁠on Monday announced sanctions against five ‌people under its Myanmar and global human rights sanctions ⁠regimes, including senior ‌members of the nation’s military. The ‌sanctions were announced ⁠after ⁠the ‌International Court of Justice (ICJ) ruled last ‌week ‌ruled that ‌Myanmar had committed state-sponsored ⁠genocide against the ⁠Muslim Rohingya minority population in ‌2017. Foreign Secretary Ed Miliband said restrictions would be placed on President Min Aung Hlaing and four other...",
-      "published_at": "2026-11-23T20:29:04+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
       ]
     }
   ]
