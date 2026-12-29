@@ -1,6 +1,1546 @@
 {
-  "last_updated": "2026-12-29T10:12:13.775980+00:00",
+  "last_updated": "2026-12-29T18:23:51.589446+00:00",
   "articles": [
+    {
+      "id": "77a4a3868d368f72278afc25a61cf523d8af6608ea51ecebcd64006155028c31",
+      "title": "German police identify suspect in building collapse that killed 2",
+      "url": "https://www.scmp.com/news/world/europe/article/3379726/german-police-identify-suspect-building-collapse-killed-2",
+      "description": "German police suspect that a resident may have triggered a deadly explosion and subsequent collapse of a four-storey residential building in the western city of Leverkusen, police said on Tuesday. At least two people were killed in the explosion and subsequent collapse in the early hours of Monday, and rescuers are still searching for six missing people in the rubble of the building. Three people were rescued by emergency services and taken to hospital while another was able to free himself from...",
+      "published_at": "2026-12-29T18:21:34+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "2ef4c773215424520a35b2faaefdfab81bddeb1042190acbad3d4dfe23dc6668",
+      "title": "Flooding and power outages as storms hit US coasts",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "description": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+      "published_at": "2026-12-29T18:15:14+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment"
+      ]
+    },
+    {
+      "id": "c84d97605dd52cd535b22363a959a6830f70ef0004a3923ade25bab179957922",
+      "title": "Cathedral collection box containing £2,000 stolen",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqj1x30nzo?at_medium=RSS&at_campaign=rss",
+      "description": "The theft of the alms box took place at Brecon Cathedral in Powys on Sunday, police say.",
+      "published_at": "2026-12-29T18:10:45+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "4942ac95949f0e7737d17cd9b26c128f6346464c1646ac4dc29dbf31df5c5ece",
+      "title": "Stanley Cup ring, NHL lockouts and wet noodles - Skille's journey to Scotland",
+      "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o?at_medium=RSS&at_campaign=rss",
+      "description": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
+      "published_at": "2026-12-29T18:09:03+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "3a92af3b984b9634aa231b32920d818b762fb77462a61281579782b284a19ebb",
+      "title": "In pictures: How France's youth movement sparked protests across Europe",
+      "url": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
+      "description": "Protests in France made global headlines in 2026, bringing together demonstrators with common ground on a host of issues including the rising cost of living, police violence and discrimination against minority groups. At the heart of the movement, however, were high-school students asking for better resources for their schools, inspiring similar protests internationally. FRANCE 24 takes a look back at how the movement evolved.",
+      "published_at": "2026-12-29T18:00:02+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "088dcfd78ccb64a6ae04bea66727d2eb1f2d99a563f23fc9407518ea6b9df95e",
+      "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+      "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+      "description": "US President Donald Trump's administration says the US strikes on Cuba were aimed at destroying an arsenal of drones that posed a “direct threat” to US territory. But an analysis of the photos proffered by US authorities have left experts questioning whether the drones were sufficiently sophisticated to pose a real threat to the US mainland.",
+      "published_at": "2026-12-29T17:56:02+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas",
+        "World"
+      ]
+    },
+    {
+      "id": "5e1d80cdefe7e497942fa57c49c80aa3883e3a8e2dd968e4a3cda6cabc69bc8f",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "published_at": "2026-12-29T17:54:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "6725d866d4c769d1adbf3d953709380f9fb28771f029198e441d22b5a82d1292",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "description": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+      "published_at": "2026-12-29T17:48:33+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "1e3c1030067d4e47b51bde1d16308d9fec422c43b566a89fa48d4cbc1dc653e4",
+      "title": "World powers urge US to halt Cuba strikes at emergency UN Security Council session",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+      "description": "World powers urged the United States on Tuesday to hold off from further attacks against Cuba, as US President Donald Trump’s administration insisted that the “failed” communist state poses a military threat. Havana residents voiced anxiety in the wake of Monday’s bombing by US jets of a naval shipyard in the capital. The first direct military attack on Cuba since the failed CIA-backed Bay of Pigs invasion in 1961 ramped up months of US pressure to cripple the island’s economy and overturn its...",
+      "published_at": "2026-12-29T17:48:20+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "78866155c31505c5ad9498fa13f12704ed512f2cc36acf5deaaba185b8cb0282",
+      "title": "Man dies in west Belfast house fire",
+      "url": "https://www.bbc.co.uk/news/articles/c6j44nxg4gd8o?at_medium=RSS&at_campaign=rss",
+      "description": "Emergency services responded to reports of an incident in the Forest Street area at about 16:15 GMT.",
+      "published_at": "2026-12-29T17:35:16+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "82a108596c90398c5e27c718b2524e559ad8499351ebcb6e8d8e93e338326674",
+      "title": "Why did clubs fail to vote through youth football changes in 2026?",
+      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o?at_medium=RSS&at_campaign=rss",
+      "description": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+      "published_at": "2026-12-29T17:30:56+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "3be350f1ed39026a2684e14f205a2468872975aab4ba3330f5debdb5dbad4804",
+      "title": "Alpine skiing-Pinheiro Braathen and Colturi take unconventional paths to World Cup summit",
+      "url": "https://www.channelnewsasia.com/sport/alpine-skiing-pinheiro-braathen-and-colturi-take-unconventional-paths-world-cup-summit-6741851",
+      "description": "",
+      "published_at": "2026-12-29T17:25:52+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "21a6d5234d7e39b291a66f580ef930a50c4b4344579580f736896fe0ccf90b5a",
+      "title": "Water supplies restored to thousands of homes after water main burst",
+      "url": "https://www.bbc.co.uk/news/articles/c6d9927nl8qpo?at_medium=RSS&at_campaign=rss",
+      "description": "A total of 7,600 properties across the EH49, EH51 and EH52 postcodes around Linlithgow were affected.",
+      "published_at": "2026-12-29T17:21:11+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "dfc7c7a752ab0aea9419b25da92aabff4d2e4b929e9d196b6400fa3b4e4482d5",
+      "title": "Water supplies restored to thousands of homes after water main burst",
+      "url": "https://www.bbc.co.uk/news/articles/c6d9927nl8qpo?at_medium=RSS&at_campaign=rss",
+      "description": "A total of 7,600 properties across the EH49, EH51 and EH52 postcodes around Linlithgow were affected.",
+      "published_at": "2026-12-29T17:21:11+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "23933d31200f01cb57aae724bce1b21544bda0f9bf71de872e1f3d9c93819e36",
+      "title": "Vet helps raise thousands for charity after parents die a year apart",
+      "url": "https://www.bbc.co.uk/news/articles/cwq66yz047mgo?at_medium=RSS&at_campaign=rss",
+      "description": "Beth Sweeney's mum Christine was diagnosed with MND in 2016, and her dad Phil was found to have a brain tumour two years later.",
+      "published_at": "2026-12-29T17:17:24+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "f4713b2f5d643e66a6ee3f41d219ac165c712cb22f5067716276bdd8d1439113",
+      "title": "US strikes on Havana: What prompted the attack and why now?",
+      "url": "https://www.france24.com/en/video/20261229-us-strikes-on-havana-what-prompted-the-attack-and-why-now",
+      "description": "Hours ⁠after striking military facilities ​in Cuba on Monday, US President Donald Trump alleged the island's leaders had been developing sophisticated weapons and the country had been a base for espionage activities ​by US adversaries. The White House faced new pressure on Tuesday to provide evidence that Cuba ​posed a threat serious enough, as Democrats challenged President Donald Trump's rationale and American allies called for restraint. For more, FRANCE 24's Sharon Gaffney is joined by Daniel Lansberg-Rodriguez, Founding partner of Aurora Macro Strategies.",
+      "published_at": "2026-12-29T17:10:12+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "71d9bdc2bbe2c9bf20c738f49fa9c6ee779cf10ec37ea1044b921907d7a35b64",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "published_at": "2026-12-29T17:09:57+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment",
+        "World"
+      ]
+    },
+    {
+      "id": "1d5f12235438debf2c147c13e5e450bde284b82963693bb89408b5d3d554a777",
+      "title": "Gaza: Holding on to joy in an act of defiance",
+      "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+      "description": "In Gaza, where the war has devastated daily life, moments of joy have become an act of defiance. From children following a man dressed as Santa Claus through the streets of Gaza City to a university graduation and a wedding, Palestinians are finding ways to celebrate life despite the devastation around them.",
+      "published_at": "2026-12-29T17:04:58+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "3f9f0e7001d190b2b31e7dd2fd3cf04e5e29916120d913a24203335624ecb051",
+      "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+      "url": "https://www.france24.com/en/video/20261229-us-strikes-on-cuba-an-unprecedented-escalation-in-the-modern-era",
+      "description": "The United States launched predawn airstrikes Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the US homeland. The strike marked a dramatic escalation following months of threats and resulted in the deepest rupture in decades between the Western Hemisphere neighbors. For more analysis on this \"unprecedented\" attack, FRANCE 24's Yuka Royer is joined by Teishan A. Latner, Associate professor of History at Thomas Jefferson University in Philadelphia.",
+      "published_at": "2026-12-29T17:04:09+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "8203f085f74feee034dc556e938be5dc7fe5d59508f574139454b5d3390dc673",
+      "title": "Billionaire's staff cottages plans branded 'feudal'",
+      "url": "https://www.bbc.co.uk/news/articles/cr2kkgql1k2do?at_medium=RSS&at_campaign=rss",
+      "description": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
+      "published_at": "2026-12-29T17:03:23+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "ecbf79b696ba29874c5fba3fe5128952af1376897b6600cade22cbd45eedf662",
+      "title": "Australian Rules-Hawthorn defender Impey dies at 31 in boating accident",
+      "url": "https://www.channelnewsasia.com/sport/australian-rules-hawthorn-defender-impey-dies-31-in-boating-accident-6741796",
+      "description": "",
+      "published_at": "2026-12-29T16:53:06+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "7e57ab5395fd01699df0acd43bdc374c21e86591d588566bd3a3a0c12a033aec",
+      "title": "Admiralty MTR flashes ‘station closed’ and fire alert, but trains run as normal",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379723/admiralty-mtr-flashes-station-closed-and-fire-alert-trains-run-normal",
+      "description": "Hong Kong’s Admiralty MTR station displayed “station closed” signs late on Tuesday night and broadcast a fire alarm alert, though train services appeared to continue normally. A South China Morning Post reporter observed platform display screens reading “station closed” at 11.35pm, telling passengers to “follow the flashing exit sign to leave the station”. Announcements also stated that a fire alarm alert system had been triggered, though no alarm sounded. Passengers boarded trains as usual with...",
+      "published_at": "2026-12-29T16:52:30+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "5a780fb983f37074ce2b759d948ea0379ce52ea0d933e3f54b0b46d72ba60843",
+      "title": "Russia and Ukraine to swap POWs as Kyiv warns of major missile strike before ceasefire",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire",
+      "description": "Russia and Ukraine are poised to swap hundreds more prisoners of war this week, officials said on Tuesday, while Kyiv warned that Moscow is preparing a major missile attack before a coming ceasefire. The countries will exchange 700 prisoners from each side on Wednesday, said Davyd Arakhamia, the parliamentary head of Ukraine’s governing party. Vladimir Medinsky, Russia’s chief negotiator in talks, confirmed the swap and said it would stretch over two days. The swap is set to complete the largest...",
+      "published_at": "2026-12-29T16:51:25+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "1c5c930f30f55d45f5d4455daa0d675480799d1355e166a28fa75bde02af16a1",
+      "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+      "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
+      "description": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation,\" Guterres said. He added that at a time of growing division and dangerous confrontation, \"the force of law must prevail over the law of force.\"",
+      "published_at": "2026-12-29T16:48:03+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "71ba24ec835945ec29fee9f2949168c245525f0a43eadc0808e044c52e2a89c7",
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+      "description": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+      "published_at": "2026-12-29T16:47:20+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "e8b222d72b6fab480d32c4a619c21ab40777613fadecfe725edad102a4cc9b39",
+      "title": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
+      "url": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
+      "description": "He has only ever known a Cuba ruled by the Castros. Yet he is not one of them. Born in 1960, a year after the Cuban revolution, Miguel Díaz-Canel became president in 2019 before consolidating his power in 2021 as head of the Communist Party, becoming the first non-Castro to lead the country since 1959. Long seen as a low-profile leader, the 66-year-old is now in the spotlight following Donald Trump's strikes on Havana. He condemned the attacks and vowed to defend Cuba's sovereignty.",
+      "published_at": "2026-12-29T16:46:29+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "c191eaa22fe7a16a4ba84f7d176799461ab605f968166a47ed6a124591cb0a63",
+      "title": "French drug trafficker on the run after court blunder",
+      "url": "https://www.france24.com/en/france/20261229-french-drug-trafficker-on-the-run-after-court-blunder",
+      "description": "A prominent figure in France's drug trafficking underworld is on the run after a judicial blunder forced his release from a high-security prison, a judicial source told AFP.",
+      "published_at": "2026-12-29T16:46:03+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "fc25819ff04a07e925ad695d6b566cce60ec85adf08135c0563461489fd958bd",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "description": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "published_at": "2026-12-29T16:44:33+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "817531733f79b03c549f620b43ead6257876137fd91c39df29070403fbb0d28e",
+      "title": "US-Cuba: UN chief warns against further escalation",
+      "url": "https://www.france24.com/en/us-cuba-un-chief-warns-against-further-escalation",
+      "description": "🇺🇳 The #UN Security Council met following #US strikes on Cuba, as Secretary-General António Guterres renewed his condemnation of the military action on Tuesday. 🇨🇺 🇺🇸 He urged both countries to refrain from further military action, exercise maximum #restraint and make full use of #diplomatic channels to prevent further #escalation.",
+      "published_at": "2026-12-29T16:34:54+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas",
+        "World"
+      ]
+    },
+    {
+      "id": "ba9ae4e41db38f7ffb6d1455c946fe10a2fb2ec5f0991679cea739cdbbaa620d",
+      "title": "Two in court over alleged assault that left man in critical condition",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggwnvywl2o?at_medium=RSS&at_campaign=rss",
+      "description": "The incident is said to have happened in Chattan Avenue, Inverness, on Sunday night.",
+      "published_at": "2026-12-29T16:19:39+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "d5d53c4cf2b1702646b1fde1c75ae1fde006313c956279b1167e3fddacc40886",
+      "title": "Mum killed at Christmas was kind friend, say family",
+      "url": "https://www.bbc.co.uk/news/articles/cv8ee76r02g9o?at_medium=RSS&at_campaign=rss",
+      "description": "Claire Harvey's family say they are \"heartbroken\" following her death on Christmas Day.",
+      "published_at": "2026-12-29T16:19:05+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "765491147ef90c7ed8c88181f85d02e7b7fe2c0cc8ada1064790d85466d676e7",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "published_at": "2026-12-29T16:18:28+00:00",
+      "source": "BBC",
+      "categories": [
+        "Business",
+        "Northern Ireland",
+        "UK"
+      ]
+    },
+    {
+      "id": "8618b226a5e774b5c630088057c0282a798be827de5d6af2c8a5e5707130fe9a",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "published_at": "2026-12-29T16:18:28+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "d27c24f3917a30577318fb868a8d277ef12e4bfecb20b04257302a77a915c44b",
+      "title": "Mayfair club closed over drugs and spiking fears",
+      "url": "https://www.bbc.co.uk/news/articles/cmqlldq25kn4o?at_medium=RSS&at_campaign=rss",
+      "description": "Dear Darling has its licence suspended following a Met Police investigation.",
+      "published_at": "2026-12-29T16:18:10+00:00",
+      "source": "BBC",
+      "categories": [
+        "England",
+        "UK"
+      ]
+    },
+    {
+      "id": "5b45661db52969428039240135defea443703a51aa8ab300be586e0c02c866e2",
+      "title": "US House panel sets February hearing with leading AI executives",
+      "url": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
+      "description": "",
+      "published_at": "2026-12-29T16:16:44+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "ed0b684556d2b73552a6c4aaa0c26cef8a615f0ca8b6880ea1133cfa43a21769",
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+      "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "published_at": "2026-12-29T16:09:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "6be6e115e9c5b3b76b06e2b85e591e8e214cffb37649a2d6819407b7b28dcdfb",
+      "title": "Tribute to dad stabbed outside home on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
+      "description": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
+      "published_at": "2026-12-29T16:06:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "England",
+        "UK"
+      ]
+    },
+    {
+      "id": "2aec74bb4caad1b906fe929080214844ca964d6a2d924392e7e2ffff94014d79",
+      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "description": "Polish Prime Minister Donald Tusk warned Tuesday that Moscow was attempting to divide NATO allies by pursuing different diplomatic strategies after violating EU airspace. While Russian President Vladimir Putin has accepted \"responsibility\" for an airspace incursion in Finland, Moscow continues to deny that it was behind a drone that fell in Poland over Christmas.",
+      "published_at": "2026-12-29T15:54:55+00:00",
+      "source": "France 24",
+      "categories": [
+        "Europe",
+        "World"
+      ]
+    },
+    {
+      "id": "3f7ad1520ca509257821b3b2b4d7395ed96efcabdfd790094d0f16f0f90382b7",
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "published_at": "2026-12-29T15:51:58+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics",
+        "UK"
+      ]
+    },
+    {
+      "id": "a1d191fa45ea07c8af8b73a88afd040330ffa9b4b936d66cbc6db3dd026607ce",
+      "title": "S.Africa's emphatic test victory over England hailed by captain and coach",
+      "url": "https://www.channelnewsasia.com/sport/safricas-emphatic-test-victory-over-england-hailed-captain-and-coach-6741741",
+      "description": "",
+      "published_at": "2026-12-29T15:48:11+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "13d9f5ba357cc4d6333cb48ce523a1a36e63ecde2ec08932057e0fc580e72b05",
+      "title": "Cuba : Protests against US strikes held around the world",
+      "url": "https://www.france24.com/en/cuba-protests-against-us-strikes-held-around-the-world",
+      "description": "#Demonstrators across several countries condemned #US strikes on #Cuba, voiced solidarity with the Cuban people and defended the island’s sovereignty.",
+      "published_at": "2026-12-29T15:45:19+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas",
+        "World"
+      ]
+    },
+    {
+      "id": "9ffbea639aee45cbc16d11db6536fa204113cb1ac09c62343a7865f2aa26f5b1",
+      "title": "Pochettino avoided league table as Man Utd battle to escape relegation zone",
+      "url": "https://www.channelnewsasia.com/sport/pochettino-avoided-league-table-man-utd-battle-escape-relegation-zone-6741726",
+      "description": "",
+      "published_at": "2026-12-29T15:26:12+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "82330e70b7904a336e91819395cf6e8ebfb0fa4a965304955d2cfa81e134063f",
+      "title": "Coroner raises name change concerns after ruling fraudster killed wife",
+      "url": "https://www.bbc.co.uk/news/articles/c5djjyzz34l8o?at_medium=RSS&at_campaign=rss",
+      "description": "A coroner ruled wealthy heiress, Paula Leeson, from Sale, was unlawfully killed by her husband.",
+      "published_at": "2026-12-29T15:25:09+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "76a04a0b4cbdccf79879a1534be81b67b5391aabb2ed02d2d1775af93f74f5fa",
+      "title": "Cardiff recall Wilde from Ospreys ahead of Welsh derby",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3y005vkxr2lo?at_medium=RSS&at_campaign=rss",
+      "description": "Cardiff Rugby recall fly-half Harri Wilde from his loan at Ospreys after losing Jarrod Evans to injury.",
+      "published_at": "2026-12-29T15:18:01+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "11089c90ce9e0ea698e7a42a76ac3e7c0cefaeeaa46a9f06117a2b1b68fc19e1",
+      "title": "Pine martens spotted in Glasgow as species recovers from near extinction",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88vz4nmp2o?at_medium=RSS&at_campaign=rss",
+      "description": "Wildlife photographer and documentary maker Gordon Buchanan tells BBC Scotland the mammals have been making a remarkable comeback.",
+      "published_at": "2026-12-29T15:15:38+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "f04c9a63adff362f5f0d63d9ad34b6de3a0d0d682b79cebc71cb11a409e89481",
+      "title": "Co-op ram-raid gang sentenced for shop attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss",
+      "description": "More than £50,000 was stolen from different stores between January and March 2025, a court hears.",
+      "published_at": "2026-12-29T15:14:44+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "2df250583245b38c7374094e7d48e9ca381195d272ba5a68e552a71990fe4df6",
+      "title": "Co-op ram-raid gang sentenced for shop attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss",
+      "description": "More than £50,000 was stolen from different stores between January and March 2025, a court hears.",
+      "published_at": "2026-12-29T15:14:44+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "43f636619cbab00b7abbfb45702f4c40b5ad4866efe0310c44091b4417712534",
+      "title": "How the rivalry between the US and Cuba began",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "description": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "published_at": "2026-12-29T15:02:48+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "faf37e768a21b71f7f39333acf5c5b44cf213dc0cc86b51f01e4deaca248fb2e",
+      "title": "Dutch coach Schreuder leaves to join Sporting Kansas City",
+      "url": "https://www.channelnewsasia.com/sport/dutch-coach-schreuder-leaves-join-sporting-kansas-city-6741681",
+      "description": "",
+      "published_at": "2026-12-29T14:57:34+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "91b043bbbbf6ec207997ab70bbd1d431f10f919c784cd53a34e1ecbc49b63d69",
+      "title": "Liverpool's Iraola uncertain over squad availability for Villa trip",
+      "url": "https://www.channelnewsasia.com/sport/liverpools-iraola-uncertain-over-squad-availability-villa-trip-6741676",
+      "description": "",
+      "published_at": "2026-12-29T14:51:52+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "2c971628bdf3be7fcbdb2b01ba721834d3eb8b29e315087bedc1c7c1cc66e352",
+      "title": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return",
+      "description": "The ⁠death toll from violence around ousted Bangladeshi prime minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with a former national cricket captain among scores of arrests. The unrest, which spread across a quarter of Bangladesh’s 64 districts, has raised fears of a wider campaign of reprisals against Hasina supporters in the ‌nation of 170 million people where she tried to return on Monday. Clashes erupted between Awami League...",
+      "published_at": "2026-12-29T14:51:06+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "17412809d833999fcdbbf8058e950a71bf826c72cb333b04cf5241eb54b6f477",
+      "title": "Hong Kong showcases heavy-lift cargo drones as part of low-altitude economy push",
+      "url": "https://www.scmp.com/news/hong-kong/transport/article/3379712/hong-kong-showcases-heavy-lift-cargo-drones-part-low-altitude-economy-push",
+      "description": "Hong Kong could start using heavy-lift drones to transport sewage sludge between outlying islands, as the city pushes ahead with developing its low-altitude economy. The city on Tuesday showcased trial flights of two types of unmanned aircraft under the government’s “regulatory sandbox X”, an initiative aimed at exploring more complex applications of the low-altitude economy. Secretary for Transport and Logistics Mable Chan, who attended the demonstration in Mui Wo, said they were witnessing two...",
+      "published_at": "2026-12-29T14:50:10+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "04fb2225550e540f9ff0b0764a2c08d9cea935202971f8b5984ac82579cf90b0",
+      "title": "From wildfires to floods: The growing cost of the climate crisis",
+      "url": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+      "description": "From wildfires and floods to droughts, 2026 has been marked by extreme weather events around the world. Beyond their devastating environmental impact, these disasters have also caused enormous economic losses. A new report by British NGO Christian Aid ranks the year's costliest climate disasters according to the damage they inflicted on property, highlighting the growing economic toll of climate change.",
+      "published_at": "2026-12-29T14:49:26+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "6315222e345553849563bbdefe6be77ac48857f2c9dbc58cf65bdb133358a71e",
+      "title": "Russian strikes kill three in battered southern Ukrainian city",
+      "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city",
+      "description": "Russian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine's police said. A 48-hour Christmas truce between Russia and Ukraine ended last week, ahead of two other ceasefire periods Moscow and Kyiv have agreed to within the next fortnight. The second and third ones are scheduled for New Year's Eve and Orthodox Christmas in January. FRANCE 24's Emmanuelle Chaze reports from Kharkiv, Ukraine.",
+      "published_at": "2026-12-29T14:47:37+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "46e5aa329d518902384c62495aa3b5c8336125a55f2d9344ec41ebd8c66c90f9",
+      "title": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+      "url": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
+      "description": "One year after the deadly fire in Crans-Montana, Switzerland, survivors are still trying to rebuild their lives and come to terms with what happened that night. The blaze claimed 41 lives and left 115 people injured. Our colleagues at France 2 spoke to some of those who survived.",
+      "published_at": "2026-12-29T14:46:42+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "3712ad3cf53f93683b07fd615fe094db7f04d899e1a585de8b9cf7f55953413f",
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "description": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.",
+      "published_at": "2026-12-29T14:43:12+00:00",
+      "source": "France 24",
+      "categories": [
+        "Europe",
+        "World"
+      ]
+    },
+    {
+      "id": "e58a6d7e9f681506952f2e37d991d026a678a7028284baee84880f52519e1a1e",
+      "title": "England's cavalier batting not explained by Root as critics round on approach",
+      "url": "https://www.channelnewsasia.com/sport/englands-cavalier-batting-not-explained-root-critics-round-approach-6741651",
+      "description": "",
+      "published_at": "2026-12-29T14:41:19+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "7b86896040ebc01056f7accf0ac0f49747856e507b5dfc40f0a746c825e85f82",
+      "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
+      "url": "https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
+      "description": "",
+      "published_at": "2026-12-29T14:41:09+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "c27d18f98cbb483f3526cdee672c64968dcb84e04f93a8fa5d9fe10539e4148c",
+      "title": "Auto parts maker Marelli closer to exiting bankruptcy as US court approves restructuring",
+      "url": "https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656",
+      "description": "",
+      "published_at": "2026-12-29T14:41:01+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "6b057a14a5bdb7174b9a0de07e6cdf65548685907cf0078c7772d6199598ffe4",
+      "title": "Extra blankets for patients as hospital heating fails on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg1pxe84no?at_medium=RSS&at_campaign=rss",
+      "description": "The health board used portable heaters and provided extra blankets due to issues with the heating system",
+      "published_at": "2026-12-29T14:37:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "1bdb84f221bab27262c5f42a3360ed0081d72a8b6350e542e8fa739199fde5dc",
+      "title": "Extra blankets for patients as hospital heating fails on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg1pxe84no?at_medium=RSS&at_campaign=rss",
+      "description": "The health board used portable heaters and provided extra blankets due to issues with the heating system",
+      "published_at": "2026-12-29T14:37:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "31bc384e905f421da73c257427d2e9a5d8ee5f155e0d98034387c6eac018b95a",
+      "title": "Extra blankets for patients as hospital heating fails on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg1pxe84no?at_medium=RSS&at_campaign=rss",
+      "description": "The health board used portable heaters and provided extra blankets due to issues with the heating system",
+      "published_at": "2026-12-29T14:37:26+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "2d466eb37b34ee8264768aee4eb04bd30347d6232085e0004097ee0bc9cc30b4",
+      "title": "Dyn 59 oed wedi marw yn dilyn gwrthdrawiad yng Ngwynedd",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cj5yy4q4v7glo?at_medium=RSS&at_campaign=rss",
+      "description": "Mae dyn 59 oed wedi marw yn dilyn gwrthdrawiad yng Ngwynedd.",
+      "published_at": "2026-12-29T14:31:12+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "9295908c2d33036bbd18a3c003ef5b7ea9c88e33f534471744bb11587af0c8b6",
+      "title": "Chelsea's Alonso backs Rogers amid criticism, Fofana apologises to fans",
+      "url": "https://www.channelnewsasia.com/sport/chelseas-alonso-backs-rogers-amid-criticism-fofana-apologises-fans-6741631",
+      "description": "",
+      "published_at": "2026-12-29T14:29:25+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "5cff141e6aec2fbc6a9054482a1cf7ee71ecb446b992cfd089108b61ed2d74c5",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "description": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "published_at": "2026-12-29T14:27:41+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "e3e00ed1eab20e063092938a5eeec66edf8e5eb1960e460baa4a266b5d262e6b",
+      "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+      "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
+      "description": "More than 5,700 migrants died trying to reach Spain this year, almost double the figure for 2025 as deaths on the Atlantic route from Gambia soared, a Spanish migration rights group said on Tuesday. Caminando Fronteras (Walking Borders) said the journey from west Africa to the Canary Islands accounted for most of the 5,735 victims it recorded until December 15, up from 3,090 last year. Of the 3,893 people to have died attempting the long crossing, 2,704 perished on the Gambian route, which...",
+      "published_at": "2026-12-29T14:26:03+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "2000f4e12ce2e97b309a2df0a4ff218e1682cd17511d79d04510f22f00ab86fc",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
+      "description": "",
+      "published_at": "2026-12-29T14:21:31+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "27f410a46cb7a47f232ac4cba3678f34f5a1e6c6624070312d73f58ac44cc114",
+      "title": "Whitecaps' White hopes MLS champions stay in Vancouver",
+      "url": "https://www.channelnewsasia.com/sport/whitecaps-white-hopes-mls-champions-stay-in-vancouver-6741586",
+      "description": "",
+      "published_at": "2026-12-29T14:11:49+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "d512525df4bbb3a3673a3a3cc1bd97825d79de2056bbb37917119464609ed60e",
+      "title": "2 women charged over allegedly making false police reports about rapes",
+      "url": "https://www.channelnewsasia.com/singapore/women-charged-false-police-reports-rapes-6741416",
+      "description": "One woman allegedly claimed that she was abducted, raped and threatened at gunpoint by four unknown men.",
+      "published_at": "2026-12-29T14:11:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Singapore"
+      ]
+    },
+    {
+      "id": "5f240a4e7ecf77039801f84d4ca4ef7900ee75a367ec37f79f3de657e4496cd7",
+      "title": "Firefighters tackle blaze at derelict hotel",
+      "url": "https://www.bbc.co.uk/news/articles/creddlygvpvxo?at_medium=RSS&at_campaign=rss",
+      "description": "People are urged to avoid the area while the firefighters tackle the blaze.",
+      "published_at": "2026-12-29T14:04:39+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "2febbeaee1dddd79e8d7e443929ef9cf2e135fee615952cb3e6bd214c31735ac",
+      "title": "Badminton-World number three Yamaguchi stunned by low-ranked Matsumoto​",
+      "url": "https://www.channelnewsasia.com/sport/badminton-world-number-three-yamaguchi-stunned-low-ranked-matsumoto-6741576",
+      "description": "",
+      "published_at": "2026-12-29T14:04:34+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "e8ca6eb57d409546fbda2eccffe5d5c7a5c2455ed13491e4637699e89c9ecd97",
+      "title": "McInnes warns of Dundee threat to Premiership leaders",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no?at_medium=RSS&at_campaign=rss",
+      "description": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+      "published_at": "2026-12-29T14:03:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "9a632685e817fca0b9f851e64691d923a7c2f485f2d79629bd065ee91cf89b18",
+      "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
+      "description": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing is expected to respond through diplomacy and humanitarian channels rather than direct military involvement, according to analysts. US President Donald Trump said on Monday that American forces had conducted a “precision strike” targeting Cuba’s “offensive drone and missile” programme, which he said could threaten US security. Cuban...",
+      "published_at": "2026-12-29T14:00:15+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "a6dbc462c3a85c40286bfbb9b7ac81cff7a18cdae0c7dd7d152dea0f60f62922",
+      "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested",
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456",
+      "description": "The unrest has raised fears of a wider campaign of reprisals against supporters of ousted prime minister Sheikh Hasina.",
+      "published_at": "2026-12-29T13:54:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Asia",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "24ee126f46817c11774b7cd83fcd3d14dcb0989158a4fc28811d5a78cfadad55",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "published_at": "2026-12-29T13:52:30+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "e1716a1f73c2a0ac476d9555bd1bc4730687b2a7e7117ef32a22c703a47fea1b",
+      "title": "Alpine skiing-Shiffrin leads American one-two in Gosau for first win of season",
+      "url": "https://www.channelnewsasia.com/sport/alpine-skiing-shiffrin-leads-american-one-two-in-gosau-first-win-season-6741541",
+      "description": "",
+      "published_at": "2026-12-29T13:38:27+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "62c65191f5a100d32c55083420aaf7c864b744dd1e61d8a8c12d4352c8be7c42",
+      "title": "Scarlets sign Leinster's Soroka on short-term deal",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6z99n3kv8q7o?at_medium=RSS&at_campaign=rss",
+      "description": "Scarlets have signed back-rower Alex Soroka on a three-month loan deal from fellow URC side Leinster.",
+      "published_at": "2026-12-29T13:35:37+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "a29bb9995cca37d78604d46c0aefe32723ecf72f090eaa374accba8f636f4ae9",
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "description": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "published_at": "2026-12-29T13:34:52+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "0d95c41ad5ec8c3ce81ccc0bf239bc5cdbbdd65f236d9d90236ff036864fe831",
+      "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+      "description": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on Monday. In a post on WeChat, the Shanghai-based company said its simulations of automated AI-powered cyberattacks demonstrated “penetration speed far exceeding expectations”, with its security team having to deal with “numerous simulated intrusions” deep into its internal network each...",
+      "published_at": "2026-12-29T13:30:10+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "affdc585889e2bafbc2d019418e9bc1ac85fbfb5287533f30e044eef79b6fb5c",
+      "title": "Coroner urges action after boy killed by train",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgge16pq57o?at_medium=RSS&at_campaign=rss",
+      "description": "A coroner calls for faster safety measures at level crossings following a schoolboy's death.",
+      "published_at": "2026-12-29T13:25:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "b63ba9364ae77684b330e1e2ce42a5a6964d1944a2fcd3e4fcaeee720f3eb897",
+      "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
+      "url": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486",
+      "description": "New energy vehicles, cleaning robots and kitchen gas appliances are among the products eligible for subsidies under China’s renewed trade-in scheme.",
+      "published_at": "2026-12-29T13:24:58+00:00",
+      "source": "CNA",
+      "categories": [
+        "Asia",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "121b08bd176456ce2698399409f66224eeada5c017679b576b2259d8ac1a3e54",
+      "title": "England crumble to huge defeat in second Test",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "description": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "published_at": "2026-12-29T13:15:53+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "5bd99940cfe17ba7091f6716674b47e439a31393b8c5e8b52e74cccc063fee93",
+      "title": "Hen ysbyty iechyd meddwl bellach yn rhoi cymorth i gannoedd o bobl bob mis",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ckz66j0g2x89o?at_medium=RSS&at_campaign=rss",
+      "description": "Mae 'na obaith y gallai canolfan sy'n gartref i 20 o elusennau a phrosiectau cymunedol osod cynsail i fentrau tebyg yn y dyfodol.",
+      "published_at": "2026-12-29T13:15:16+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "79ab1dc3ea81db01778f48c2b8a36ed9e81c00a118e5c34b323e643dfb457002",
+      "title": "New helipad at Queen Mary Hospital could save time for critically ill patients",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379705/new-helipad-queen-mary-hospital-will-help-save-time-critically-ill-patients",
+      "description": "A rooftop helipad at the new clinical block of Hong Kong’s Queen Mary Hospital could cut travel times for emergency patients from outlying islands by at least a third, with the service expected to start in the third quarter of 2027. Ahead of the new block’s opening next month, safety checks have also been in the spotlight, with the hospital revealing that all 28 lifts are operating smoothly and safely after serious defects delayed the launch of services. The problem first came to light in July,...",
+      "published_at": "2026-12-29T13:12:28+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "f0fcb52b248a940a5e6159caa7e89d18d1f4f40c33b464bb9e44209b9231e1e4",
+      "title": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us",
+      "description": "China has plenty of cards up its sleeve beyond rare earths in its rivalry with the US, including drug ingredients and power transformers, according to an academic who has worked as an adviser to Beijing. The expert on bilateral relations – who requested anonymity because of the sensitivity of the matter – made the remarks just days before US President Donald Trump suggested that Beijing’s retaliation against the Export Controls Modernisation Act could hit the American pharmaceutical industry. In...",
+      "published_at": "2026-12-29T13:00:08+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "d4e53a9f14c3a2aecff9c8bcf946882d6b166ab93b4dfda8dcabf86abcdd2801",
+      "title": "Commentary: Zahid’s failed gambit is becoming UMNO’s crisis",
+      "url": "https://www.channelnewsasia.com/commentary/malaysia-umno-crisis-zahid-failed-gambit-anwar-6739936",
+      "description": "Ahmad Zahid Hamidi's recent missteps have exposed UMNO as a party unsure of its direction, with its president’s survival increasingly difficult to separate from its own, writes CNA’s Leslie Lopez.",
+      "published_at": "2026-12-29T12:54:32+00:00",
+      "source": "CNA",
+      "categories": [
+        "Asia",
+        "Latest News"
+      ]
+    },
+    {
+      "id": "27a9bfc551f1fb73d013c8095574b130c9840f9ec1a6750fd52c71f850beabf0",
+      "title": "Travel warning as snow and ice expected across most of Scotland",
+      "url": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
+      "description": "The Met Office has issued a yellow warning for snow and ice from 03:00 on Wednesday until midnight.",
+      "published_at": "2026-12-29T12:52:10+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "59b54e0f452ea35ef07180687c2c943b5a6ccb81d239ac1d1eba28d2fe51a5a6",
+      "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+      "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
+      "description": "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk conducted a spacewalk on Tuesday in a third attempt to fix a broken pump on the International Space Station, NASA said.",
+      "published_at": "2026-12-29T12:49:24+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "35e7e0829a0f04ff1077b311ef408f54c1c70e469167df1603fbc887eef9ab71",
+      "title": "Appeal for women sexually assaulted in Canary Wharf",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss",
+      "description": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+      "published_at": "2026-12-29T12:49:24+00:00",
+      "source": "BBC",
+      "categories": [
+        "England",
+        "UK"
+      ]
+    },
+    {
+      "id": "3cc22f586f05ed2a6170b611cff9d69b734a7dcf52d93651d44a2698c4fadeb7",
+      "title": "'Very unusual': Maybank cyberattack reveals risks beyond typical banking scams, say experts",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351",
+      "description": "A lawyer said that banks are generally legally obliged to reimburse customers if a transaction is genuinely unauthorised.",
+      "published_at": "2026-12-29T12:49:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "Singapore"
+      ]
+    },
+    {
+      "id": "e306ba06876b9d82a3c02b5da99d3235fe8ddfb835b37ef9131e083faa025e6e",
+      "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
+      "url": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
+      "description": "After a decade at the helm of the United Nations, Secretary-General António Guterres steps down on Thursday, leaving behind a tainted legacy of unresolved conflicts, institutional decline and a rules-based international order under mounting pressure. Since taking office in January 2017, the former Portuguese prime minister has faced a succession of crises, from wars and pandemics to climate disasters. To discuss his legacy and the challenges facing his successor, FRANCE 24’s Jean-Emile Jammine is joined by Arthur Boutellis, political scientist and associate researcher at the Thucydides Centre at Panthéon-Assas University.",
+      "published_at": "2026-12-29T12:43:53+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "8d1690995748bc7b1ef65f71889519733b4b64191d26d4c5ba97673f616725f1",
+      "title": "Pope Leo welcomes new puppy with lion-like mane Max into his household",
+      "url": "https://www.scmp.com/news/world/europe/article/3379704/pope-leo-welcomes-new-puppy-lion-mane-max-his-household",
+      "description": "Pope Leo has welcomed a six-month-old Chow Chow puppy into his household, the Vatican reported on Tuesday, stressing that the dog is not the pontiff’s personal pet. The puppy, named Max, was given anonymously as a gift intended for the pope, who agreed to ‌let members of his staff keep the animal and share responsibility for its care. “Max is not the pope’s personal pet, nor does the Holy Father consider him as such,” Vatican Media said in a social media post, alongside photos of the fluffy...",
+      "published_at": "2026-12-29T12:33:07+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "facf8f44b73439c529df5bc96eef45d12fd72ab30364cb5700b62b79d8ac384f",
+      "title": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise",
+      "description": "A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. US President Donald Trump said on Sunday he would allow the Export Controls Modernisation Act of 2026, which cleared Congress last week, to become law without his signature, reversing course just three days after pledging to sign...",
+      "published_at": "2026-12-29T12:30:11+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "d75a726ef3a27650b39f90312be00204aaf44f44e22e7bd47b91db1a930e03a2",
+      "title": "Washington bombs Cuba as allies run for diplomatic cover",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379617/washington-bombs-cuba-allies-run-diplomatic-cover",
+      "description": "I won’t write another column condemning US treatment of Cuba. Washington’s strikes on Cuba are so obviously criminal that condemning them would be like shooting fish in a barrel. The more interesting question is what America’s friends have said about it. Most answers have been a masterclass in saying nothing. And they wonder why so many in the Global South treat them with contempt. Start with the European Union. Speaking on behalf of the EU, European Commission president Ursula von der Leyen...",
+      "published_at": "2026-12-29T12:30:07+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "5127af543894019e5d3bb71bca6bc393e665955cecde26015211bbca54211661",
+      "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
+      "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
+      "description": "US strikes hit a military facility in Havana, Cuba, early on December 28. The FRANCE 24 Observers team spoke to a resident of the Cuban capital and looked at the images released in the wake of the strikes.",
+      "published_at": "2026-12-29T12:28:51+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas",
+        "World"
+      ]
+    },
+    {
+      "id": "7b3aac195c51b176d8671dbe71fa0d80531c645379adca159739b7aed89e1792",
+      "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+      "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
+      "description": "Monday’s US airstrikes on a naval shipyard in Havana marked the most dramatic rupture in US-Cuba relations in decades. The strikes, the most significant known US military action against Cuba since the 1961 Bay of Pigs invasion, followed months of threats from Washington. For more on this historic escalation, FRANCE 24’s Sharon Gaffney spoke to Lilian Guerra, professor of Cuban and Caribbean history at the University of Florida.",
+      "published_at": "2026-12-29T12:18:02+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "2969a7cab3869f40baf544beff37a1b53c13b2048987197faccd3030a811e322",
+      "title": "Long-serving councillor dies on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6671dk8lyo?at_medium=RSS&at_campaign=rss",
+      "description": "John Young, who represented Castle Douglas and Crocketford, was diagnosed with cancer days earlier.",
+      "published_at": "2026-12-29T12:17:49+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "27fd966589b5ed5293f065561484c865bcb8e47e6e70a2dc822c14fa7f271916",
+      "title": "Man, 45, in court over alleged assault which left man in coma 'gravely ill'",
+      "url": "https://www.bbc.co.uk/news/articles/cmz661g2y3x0o?at_medium=RSS&at_campaign=rss",
+      "description": "Gwynfor Bowden, 45, appears in court following an alleged incident on Malpas Road, Newport.",
+      "published_at": "2026-12-29T12:13:53+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "bbe086d9a6f19e2f625597981d9bc6ec4993186321c54400aad92b5238b4e867",
+      "title": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+      "description": "Names, identification numbers, residential addresses, dates of birth and nationalities were among the information accessed without authorisation.",
+      "published_at": "2026-12-29T12:08:56+00:00",
+      "source": "CNA",
+      "categories": [
+        "Singapore"
+      ]
+    },
+    {
+      "id": "529ec662bdd4310be8cfe2ee48ce8a2228b0736c47cb534ee62c883de9b95518",
+      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+      "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes",
+      "description": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
+      "published_at": "2026-12-29T12:08:45+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "9988ebbe7010653a655aa0e8b35184707674b9157fc4626a1743a78fcb8a354a",
+      "title": "Malaysia PM Anwar outmanoeuvres ex-DPM Zahid in latest move, but winning next election remains a challenge",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-zahid-umno-cabinet-reshuffle-6741171",
+      "description": "UMNO chief Ahmad Zahid Hamidi loses out whether or not he accepts PM Anwar Ibrahim’s offer, but this could merely be a dent in the party’s momentum heading towards Malaysia’s next general election, analysts say.",
+      "published_at": "2026-12-29T12:07:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "cc5b0050f743111d280a486f5aa2575d702f3d4d920f6a884d2edfd00367cecd",
+      "title": "Matilda hospital hit by data breach, investigation under way",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379701/matilda-hospital-hit-data-breach-investigation-under-way",
+      "description": "Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients’ personal details and information about their spouses may have been compromised. The Department of Health said on Tuesday that it received a report from the private hospital the previous day and immediately launched an investigation. It ordered the hospital to submit a detailed report within four weeks. According to the...",
+      "published_at": "2026-12-29T12:01:32+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "ca2e0f60d5c3d67bb35e84a6f45879fbd317a506d6916172bf4e7ed762b33b82",
+      "title": "Man in Singapore to be charged over attack after stranger patted daughter’s head",
+      "url": "https://www.scmp.com/week-asia/people/article/3379700/man-singapore-be-charged-over-attack-after-stranger-patted-daughters-head",
+      "description": "A man in Singapore who is the husband of ex-opposition politician Nicole Seah will be charged on Wednesday after a video of him shoving a 73-year-old hawker stall owner who had patted the suspect’s daughter on the head ignited a fierce debate. The Singapore police said on Tuesday that investigations found that the man, 40, had allegedly pulled the elderly man, identified as Yeo Song Khoon, by the arm, causing him to fall. The incident at a coffee shop in Roxy Square, which occurred on August 15,...",
+      "published_at": "2026-12-29T12:00:35+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "18ddd269606a6352e06e8bdea5c7dbf466c6d519a1fd219c696fc5920cc6c127",
+      "title": "Three Dutch banks limit service due to cybersecurity threats",
+      "url": "https://www.channelnewsasia.com/business/three-dutch-banks-limit-service-due-cybersecurity-threats-6741391",
+      "description": "",
+      "published_at": "2026-12-29T12:00:22+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business"
+      ]
+    },
+    {
+      "id": "d004d1f09bd351b88420c0eb24f47553716931596c87962cff0c168490202722",
+      "title": "How US strikes on Cuban port highlight defence supply chain risks for China",
+      "url": "https://www.scmp.com/news/china/military/article/3379697/how-us-strikes-cuban-port-highlight-defence-supply-chain-risks-china",
+      "description": "China should learn from the US attacks on Cuba by strengthening its national defence supply chains and finding ways to mobilise civilian industries to boost production capacity in an emergency, a military analyst has said. In a strike on Monday that drew global condemnation, US F-35s dropped 32 precision-guided bombs on a military facility and shipyard in the port of Havana. US President Donald Trump said the Cubans had been “building, assembling and testing various attack drones” on the...",
+      "published_at": "2026-12-29T12:00:13+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "ce16582f3d55b3aefb44f1493b1204db7582b6a3ba8ddf957bbdd1f6f9acb20c",
+      "title": "Turkey : Building collapses onto highway",
+      "url": "https://www.france24.com/en/turkey-building-collapses-onto-highway",
+      "description": "🇹🇷 A controlled demolition went wrong in #Istanbul on December 28, 2026, when an 11-storey #building collapsed onto a #highway instead of falling to the side as planned. 🚧 No injuries were reported, but several nearby vehicles were damaged. Authorities have launched an #investigation, while clean-up operations are underway.",
+      "published_at": "2026-12-29T11:55:02+00:00",
+      "source": "France 24",
+      "categories": [
+        "Asia/Pacific",
+        "Europe",
+        "World"
+      ]
+    },
+    {
+      "id": "f644fa3be825a6c8a93b6bea546d800ea94eb8fd307554453c77e8f72f61c1c8",
+      "title": "Woman dies after two-car crash on A82 near Tyndrum",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmmjvldenzo?at_medium=RSS&at_campaign=rss",
+      "description": "The 53-year-old was pronounced dead at the scene after a collision at about 15:15 on Monday.",
+      "published_at": "2026-12-29T11:49:16+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "5f791504f692a6bd7c70dfb95aedb6687411334cb5fd6cf957313010be0217d7",
+      "title": "Woman dies after two-car crash on A82 near Tyndrum",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmmjvldenzo?at_medium=RSS&at_campaign=rss",
+      "description": "The 53-year-old was pronounced dead at the scene after a collision at about 15:15 on Monday.",
+      "published_at": "2026-12-29T11:49:16+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "0fc8d35c4b2d11a7eb1384ad904d126875c7d6c4be116d6f1591770c701474c1",
+      "title": "China tells firms to boost cybersecurity after AI hacking",
+      "url": "https://www.channelnewsasia.com/east-asia/china-firms-boost-cybersecurity-ai-hacking-6741141",
+      "description": "The plea by China's Ministry of Public Security adds to growing global concern about the security of financial institutions in the face of new AI threats.",
+      "published_at": "2026-12-29T11:47:59+00:00",
+      "source": "CNA",
+      "categories": [
+        "Asia"
+      ]
+    },
+    {
+      "id": "09b196e29fe1a3d3006caa2011620e7bf098e3af1bdcc8d7ca9bb4dc97dbd62c",
+      "title": "Fatal landslide site owned by Hong Kong businessman who bought it for HK$128m",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3379698/fatal-landslide-site-owned-hong-kong-businessman-who-bought-it-hk128m",
+      "description": "The company that owns the site of a fatal landslide linked to unauthorised slope works at Kowloon Peak, and was warned by the authorities last year over illegal structures nearby, is controlled by a Hong Kong businessman who bought the land for more than HK$128 million (US$16.3 million), the South China Morning Post has found. The SCMP also found that, alongside his local business interests, businessman Benson Wang, a Vanuatu passport holder with capital markets experience in mainland China, was...",
+      "published_at": "2026-12-29T11:43:08+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "01a6105d9408b61d84db547f5458d2f5d20c95e9997fb375ed5faa8cfa4f42f5",
+      "title": "Woman, 41, arrested on suspicion of attempted murder after man in hospital with stab wounds",
+      "url": "https://www.bbc.co.uk/news/articles/cj5yy4p26143o?at_medium=RSS&at_campaign=rss",
+      "description": "Officers attend a property in Fishguard after hospital staff report a man with suspected stab wounds.",
+      "published_at": "2026-12-29T11:40:58+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "3c97c994fa94a367624704af43c920c6b976acd1c47ec5e421075a1a7997b408",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "description": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "published_at": "2026-12-29T11:39:58+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "39224d472958930a76d4e897c0437e3c63342bad50d4cba1b888043b5dd40c83",
+      "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+      "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+      "description": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping. Trump justified the attack by pointing to Cuba's ​history as a base of espionage activities by US adversaries and alleging Havana had been developing a \"sophisticated\" weapons program. But is the attack on Cuba legal?",
+      "published_at": "2026-12-29T11:39:02+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "b8d269947d7ef09d83d84b8546dbaa958abfdd89ed5bbe8e88dbada83a56f049",
+      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
+      "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+      "description": "The White House faces renewed pressure on Tuesday to provide evidence that Cuba posed a threat to the United ​States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint. The scrutiny comes as the Trump administration raises the possibility of further military action, even as it explores talks with Havana. FRANCE 24's International Affairs Editor Jamie Smith-Maillet tells us more.",
+      "published_at": "2026-12-29T11:37:49+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "504aaf4c43894b43771992067ea3a4a280f94b69e45abb1f1054bf8caae77c29",
+      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+      "url": "https://www.france24.com/en/video/20261229-cuban-diaspora-in-miami-celebrates-us-strikes-on-havana",
+      "description": "Hundreds of people flooded Miami's Little Havana neighborhood, the center of the Cuban expatriate community, before dawn Monday to celebrate the news of US military airstrikes on Cuba, cramming into the streets in a raucous gathering not seen since the death of former Cuban President Fidel Castro a decade ago. FRANCE 24's Wassim Cornet was there.",
+      "published_at": "2026-12-29T11:37:02+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "2fd7b6d295caa26afc94f0dbdfcb2dec1ae767635d3d8ea7df8d350d4cd6c1ad",
+      "title": "Song Fish recalls prawn and cucumber dumplings over undeclared allergens",
+      "url": "https://www.channelnewsasia.com/singapore/sfa-song-fish-recall-prawn-cucumber-dumplings-milk-fish-6741341",
+      "description": "Fish and milk were found in the dumplings but they were not declared on the food packaging label.",
+      "published_at": "2026-12-29T11:32:02+00:00",
+      "source": "CNA",
+      "categories": [
+        "Singapore"
+      ]
+    },
+    {
+      "id": "3ddd47893271378a94c35f4472e014348cdc8b43232770175cae04476835fc73",
+      "title": "Moore Threads targets US-China computing gap with new 256-chip AI system",
+      "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+      "description": "Chinese graphics processing unit (GPU) maker Moore Threads Technology has unveiled a next-generation AI chip and a “supernode” system designed to train massive 10-trillion-parameter models, in a move that could intensify Beijing’s push to develop domestic alternatives to Nvidia hardware. Speaking at the company’s annual developer conference in Beijing on Tuesday, founder and CEO Zhang Jianzhong said the domestically manufactured MTT S6000 tripled the AI computing power of its predecessor, the...",
+      "published_at": "2026-12-29T11:30:25+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "253bc4b372fc91a99805257fb05310f8b253985e5196cf8899c253262a3046a5",
+      "title": "Chinese shipyards capture 94% of global car carrier orders as EV exports fuel dominance",
+      "url": "https://www.scmp.com/economy/china-economy/article/3379681/chinese-shipyards-capture-94-global-car-carrier-orders-ev-exports-fuel-dominance",
+      "description": "When Chinese electric vehicle companies first began expanding into overseas markets, exporters struggled to find enough vessels to ship their cars. But today, those same vehicles are increasingly transported on Chinese-built ships operated by domestic companies. As 2026 draws to a close, Chinese shipyards have become the undisputed leaders of the global market for new car carriers – specialised vessels made to carry automobiles and other vehicles – capturing 93.75 per cent of fresh orders placed...",
+      "published_at": "2026-12-29T11:30:08+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "761af670de3ab7e3dd3a993e935558abffc062b65146bd75bffaac1ad3d8ef80",
+      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "description": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "published_at": "2026-12-29T11:27:13+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "e44db8fcbd277a0d222e3d99be3cc42a0ebf6bceff60b19d867365a3b1816675",
+      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "description": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "published_at": "2026-12-29T11:27:13+00:00",
+      "source": "BBC",
+      "categories": [
+        "Entertainment & Arts"
+      ]
+    },
+    {
+      "id": "b9582244bfe0c388668201d2201240fd41517a04bc4bf6c2ddaf0443ff884c06",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "published_at": "2026-12-29T11:22:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "3088413d6c433b1331bb3b02a86e4a96dc8a621f8a507d8ef58b596da440e056",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+      "description": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "published_at": "2026-12-29T11:19:52+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "946458178885b1dbae49478b9f04e1df852dffdf0d27c2676a0b3a5ff43f33d6",
+      "title": "Pogba urges Man Utd greats to stop criticising struggling players",
+      "url": "https://www.channelnewsasia.com/sport/pogba-urges-man-utd-greats-stop-criticising-struggling-players-6741346",
+      "description": "",
+      "published_at": "2026-12-29T11:19:44+00:00",
+      "source": "CNA",
+      "categories": [
+        "Sports"
+      ]
+    },
+    {
+      "id": "c7be797ffea4f2f80707a2f37e2c54d2b6c926e516afeb6611f3b0e8938d41db",
+      "title": "Man charged over death of 73-year-old at house in North Lanarkshire",
+      "url": "https://www.bbc.co.uk/news/articles/c62kkgqweje0o?at_medium=RSS&at_campaign=rss",
+      "description": "A 26-year-old man was taken to hospital for treatment before being charged over the death in Glenboig.",
+      "published_at": "2026-12-29T11:16:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "c369b6a2479b785d913d9c22f094f2fd4fb95d1d834af5492972d1acb134bba0",
+      "title": "Action for AIDS Singapore receives ransom demand over alleged data breach",
+      "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
+      "description": "The organisation said it took the threat very seriously and was investigating the validity of the claim.",
+      "published_at": "2026-12-29T11:07:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Singapore"
+      ]
+    },
+    {
+      "id": "6eeebcefebdcbddf1497894cecee8d70fa67abafde5b36144cd9543d77cf2079",
+      "title": "South Africa's Markram fined by ICC for throwing bat",
+      "url": "https://www.channelnewsasia.com/sport/south-africas-markram-fined-icc-throwing-bat-6741311",
+      "description": "",
+      "published_at": "2026-12-29T11:05:33+00:00",
+      "source": "CNA",
+      "categories": [
+        "Sports"
+      ]
+    },
+    {
+      "id": "dbd0de9391ad1cc33d4a1056b538026b56e1c1eff1379708fbeea9f158f40b2b",
+      "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+      "description": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "published_at": "2026-12-29T11:00:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "ab4c02daaad15b2e4a23297c3d978f1764438fce05a68bdea0f39e1b5769fb1a",
+      "title": "BBC faces probe over claims £9m cuts could breach Welsh language standards",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+      "description": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "published_at": "2026-12-29T11:00:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "Entertainment & Arts",
+        "Wales"
+      ]
+    },
+    {
+      "id": "ce28ab7a381b1d514891bb4ba1104e7470eb55e49672a58aea75434c6ebf637d",
+      "title": "China’s Optics Valley physicist Xu Hongxing under investigation as US chip curbs bite",
+      "url": "https://www.scmp.com/news/china/science/article/3379686/chinas-optics-valley-physicist-xu-hongxing-under-investigation-us-chip-curbs-bite",
+      "description": "One of China’s brightest physicists, whose work and influence helped turn Wuhan’s Optics Valley into a pillar of Beijing’s push for chip self-reliance, is under investigation. Xu Hongxing, president of the Henan Academy of Sciences, is suspected of “serious violations of discipline and law”, authorities announced on Monday. The notice did not specify the suspected violations. His name had been removed from the Chinese Academy of Sciences’ list of academicians earlier this month. Optics Valley –...",
+      "published_at": "2026-12-29T11:00:12+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "84745932bdedb12113856d481c4032a70b3b6755a9a6a33cb7262313390a0f90",
+      "title": "Rescuers leave Christmas dinner to save two hillwalkers near Ben Nevis summit",
+      "url": "https://www.bbc.co.uk/news/articles/cv8ee766dg00o?at_medium=RSS&at_campaign=rss",
+      "description": "Lochaber Mountain Rescue Team received the call at about 17:00 just as some of its team members were sitting down to Christmas dinner.",
+      "published_at": "2026-12-29T10:52:24+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "cb0c786a52788bb2f48d8be5181521f14b260a2d9ba5b0377034288e8d4e26cb",
+      "title": "Rescuers leave Christmas dinner to save two hillwalkers near Ben Nevis summit",
+      "url": "https://www.bbc.co.uk/news/articles/cv8ee766dg00o?at_medium=RSS&at_campaign=rss",
+      "description": "Lochaber Mountain Rescue Team received the call at about 17:00 just as some of its team members were sitting down to Christmas dinner.",
+      "published_at": "2026-12-29T10:52:24+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "68feb918325c8d213bbd64ff49f5064ee484d510a2314de08ad0dec3361c6525",
+      "title": "'Nobody here surrenders': Cuban president reacts to US strikes",
+      "url": "https://www.france24.com/en/nobody-here-surrenders-cuban-president-reacts-to-us-strikes",
+      "description": "🇨🇺 Just hours after a #US strike on Cuba, the island’s communist president Miguel Diaz-Canel addressed an anti-American rally, vowing that no one would surrender in the face of US aggression. 🇺🇸",
+      "published_at": "2026-12-29T10:31:46+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas"
+      ]
+    },
+    {
+      "id": "cb6c83f577cfcf7fe1ca83a7a0017269bd7a7b245d80630866d3abdd1e5cd179",
+      "title": "Police step up patrols after scramblers incident",
+      "url": "https://www.bbc.co.uk/news/articles/c65yy089gg70o?at_medium=RSS&at_campaign=rss",
+      "description": "Police say up to 15 young people, some with their faces covered, drove scramblers and e-bikes in the Galliagh estate on Sunday.",
+      "published_at": "2026-12-29T10:24:49+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "9b5cc5cd4e911c6e127d297e1192a3b11797735043a6f2cf3558c2b8515e14ef",
+      "title": "Donkey stuck up to his shoulders in mud rescued",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvqv52007o?at_medium=RSS&at_campaign=rss",
+      "description": "Norris the donkey was rescued from the muck heap by Wiltshire Fire and Rescue Service.",
+      "published_at": "2026-12-29T10:21:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "6992ce8cda2d518beb743ac1e24ba50596a2be989af89a6b36775df3a620d11d",
+      "title": "Singapore 'deeply concerned' by US military strikes on Cuba, urges restraint",
+      "url": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176",
+      "description": "\"We oppose the threat or use of force against any State in contravention of international law and the principles of the UN Charter,\" the Ministry of Foreign Affairs said.",
+      "published_at": "2026-12-29T10:18:27+00:00",
+      "source": "CNA",
+      "categories": [
+        "Singapore",
+        "World"
+      ]
+    },
     {
       "id": "16916e3fe6f2460d74d7a9359069c6763fba7541a4d0422b6f38ef8fa0639e9f",
       "title": "Megaspeed charges spotlight Singapore’s powers to police AI chip trade",
@@ -233,6 +1773,17 @@
       ]
     },
     {
+      "id": "58f2d0b602880c9aa97c1720a42072b7b0eeb4c0fa4b6f2740e9b40229658d46",
+      "title": "Roxy Square shoving incident: Man to be charged over alleged assault of elderly man who patted girl’s head",
+      "url": "https://www.channelnewsasia.com/singapore/roxy-square-shoving-elderly-man-pat-girls-head-6740996",
+      "description": "The 40-year-old man will be charged with voluntarily causing hurt to a vulnerable person.",
+      "published_at": "2026-12-29T09:01:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Singapore"
+      ]
+    },
+    {
       "id": "c4c461ef033777411fbad96352015877be2feb888397ba50af6211578ef9a8e1",
       "title": "Standard Chartered restores online, mobile banking after month's second outage",
       "url": "https://www.channelnewsasia.com/business/standard-chartered-restores-online-mobile-banking-outage-6739811",
@@ -265,6 +1816,17 @@
       "source": "CNA",
       "categories": [
         "Latest News",
+        "Sports"
+      ]
+    },
+    {
+      "id": "630033c1eaefc85e74f545aaa9bab93a6a0e6b7253ce0034ecfde5713899af17",
+      "title": "South Africa level series with 191-run win over England",
+      "url": "https://www.channelnewsasia.com/sport/south-africa-level-series-191-run-win-over-england-6741031",
+      "description": "",
+      "published_at": "2026-12-29T08:31:33+00:00",
+      "source": "CNA",
+      "categories": [
         "Sports"
       ]
     },
@@ -488,6 +2050,17 @@
       ]
     },
     {
+      "id": "46e373afae34716e275fd03e40e931ee3e96d82f4bd1494d757084025d8b11df",
+      "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
+      "url": "https://www.france24.com/en/latin-america-divided-over-us-strikes-on-cuba",
+      "description": "Mexican leftist President Claudia Sheinbaum on Monday slammed US strikes against Cuba, demanding an end to further attacks. Mexico is an ally of Cuba, sending it humanitarian aid and until 2025 supplying oil to help ease the island's energy crisis. There has been a mixed reaction among Latin American leaders to US strikes on Cuba, says FRANCE 24's Andalusia Soloff reporting from Mexico, where President Claudia Sheinbaum condemned the attacks as a violation of international law.",
+      "published_at": "2026-12-29T07:16:16+00:00",
+      "source": "France 24",
+      "categories": [
+        "Americas"
+      ]
+    },
+    {
       "id": "01e9c18e7a67a27ffa2e1ff5d5b75b0f6d202843ec32f130a43b6718b1e9ef95",
       "title": "The builder who set up a sewing group to help men's mental health",
       "url": "https://www.bbc.co.uk/news/articles/cqkgmk83g7x6o?at_medium=RSS&at_campaign=rss",
@@ -519,6 +2092,17 @@
       "source": "BBC",
       "categories": [
         "Wales"
+      ]
+    },
+    {
+      "id": "ab7f5d585d4404c5bb985296940611604e4a004452012ea5a5b0fa3a2da5d6dd",
+      "title": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
+      "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
+      "description": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
+      "published_at": "2026-12-29T07:13:33+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
       ]
     },
     {
@@ -594,6 +2178,17 @@
       "url": "https://www.bbc.co.uk/news/articles/c3v1d5vedx3o?at_medium=RSS&at_campaign=rss",
       "description": "An academic finds \"sensation on every side\" during research into a notorious killing 200 years ago.",
       "published_at": "2026-12-29T07:05:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "eee82efa2d875d8fdc837cf36fb8617e3e2d9a507a2b8c1e3a53ac79a3be2323",
+      "title": "It's never too late, says artist seeing success in his 70s",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9gk218ezjo?at_medium=RSS&at_campaign=rss",
+      "description": "Ed Isaacs says it is \"a bit of an itch that I wanted to scratch\", as he reflects on his efforts.",
+      "published_at": "2026-12-29T07:03:57+00:00",
       "source": "BBC",
       "categories": [
         "England"
@@ -803,6 +2398,17 @@
       ]
     },
     {
+      "id": "7ae8efc765b14b91ff7cb9669383da0652c0bdacc3a6bef487d033e593e0f6d2",
+      "title": "The 86-year-old explorer rescuing cavers since the 1960s",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrwjx2wk8o?at_medium=RSS&at_campaign=rss",
+      "description": "The Scottish Cave Rescue Organisation has to prepare for the worst-case scenarios.",
+      "published_at": "2026-12-29T06:29:22+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
       "id": "7e9202b535a4f73814ffaf3dfc643756ab19f92a814e0c20e750d55693ef00ea",
       "title": "Cost of living increases debt concerns",
       "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
@@ -815,6 +2421,17 @@
     },
     {
       "id": "aa8097a476746d42b03e6278fa03608794023487f5363f2ce6851b41a3cbc104",
+      "title": "Beyond the headlines: Catfishing, cold cases and cameras in court",
+      "url": "https://www.bbc.co.uk/news/articles/cm868xvx2gn0o?at_medium=RSS&at_campaign=rss",
+      "description": "We look back at some of BBC Scotland's most engaging investigations of 2026.",
+      "published_at": "2026-12-29T06:26:19+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "1e78b298f6cf02655c181c3c3ac8b5981120c84b846335e563adc11e1b711522",
       "title": "Beyond the headlines: Catfishing, cold cases and cameras in court",
       "url": "https://www.bbc.co.uk/news/articles/cm868xvx2gn0o?at_medium=RSS&at_campaign=rss",
       "description": "We look back at some of BBC Scotland's most engaging investigations of 2026.",
@@ -859,6 +2476,17 @@
       ]
     },
     {
+      "id": "b639f7e8bb7103b50e1cc95dd53e0a099588474c584d1286336cebbdc409c48d",
+      "title": "How my childhood inspired me to become a magistrate",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27q23v55eo?at_medium=RSS&at_campaign=rss",
+      "description": "Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.",
+      "published_at": "2026-12-29T06:18:36+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
       "id": "5301b5c811b7cf2bffbf2fd7295d31b4d7105733a95e88ce6b39dd26c740c1ef",
       "title": "The AI socks inspired by a great grandmother",
       "url": "https://www.bbc.co.uk/news/articles/c9zr5epdpynzo?at_medium=RSS&at_campaign=rss",
@@ -882,6 +2510,17 @@
     },
     {
       "id": "8139ea886238ffabe38e617c093be375a6d08b678fd4e1db6b76e714c8cdff47",
+      "title": "One man's love of two ancient ball games - hundreds of miles apart",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dz2z81zdo?at_medium=RSS&at_campaign=rss",
+      "description": "Sunil Angris moved from Derbyshire to Orkney, but both places share one particular annual tradition.",
+      "published_at": "2026-12-29T06:15:10+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "1bd805d72e7d51592675777621be6f495b2e5b0bfd7dd76caad3f4320e06d17b",
       "title": "One man's love of two ancient ball games - hundreds of miles apart",
       "url": "https://www.bbc.co.uk/news/articles/cmz9dz2z81zdo?at_medium=RSS&at_campaign=rss",
       "description": "Sunil Angris moved from Derbyshire to Orkney, but both places share one particular annual tradition.",
@@ -978,7 +2617,7 @@
       "id": "5ea409972482c12aa1add973fd072c3337d99c8f6959eea0c8c978aea9d0eddd",
       "title": "Hongkonger arrested after worker buried alive in unauthorised slope work",
       "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379646/hong-kong-police-hunt-man-after-worker-buried-alive-unauthorised-slope-work",
-      "description": "Hong Kong police have arrested a local man after a 50-year-old mainland Chinese worker was buried alive within two hours of starting his first day at an unauthorised slope project in Fei Ngo Shan, the South China Morning Post has learned. A source said the suspect, surnamed Wong, was arrested on Tuesday after becoming uncontactable following the fatal collapse at Fu Yung Pei Village along Fei Ngo Shan Road on Monday afternoon. The suspect allegedly hired the victim and five other mainland...",
+      "description": "Hong Kong police have arrested 17 people, including a director suspected of manslaughter, after a 50-year-old mainland Chinese worker was buried alive during unauthorised slope works on Kowloon Peak. The 49-year-old director is also a shareholder of the local company that owns the site in the secluded Fu Yung Pei Village. Police said he was also arrested on suspicion of employing a person not lawfully employable and of aiding and abetting a breach of condition of stay. Police are also seeking...",
       "published_at": "2026-12-29T05:44:35+00:00",
       "source": "SCMP",
       "categories": [
@@ -1153,7 +2792,7 @@
       "id": "fc07e9d10bc40b64b691b8d3aaa35b447febd616991c90feff62f53192757e62",
       "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
       "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-      "description": "Russia and Ukraine will swap 700 prisoners of war each this week, a Moscow lawmaker said on Monday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home.",
+      "description": "Russia and Ukraine will each exchange 700 prisoners of war on Wednesday and Thursday, US ​President ​Donald Trump confirmed on Tuesday, following on from previous US-brokered exchanges earlier in December that saw hundreds of prisoners returned home. The exchange coincides with a series of truces between Kyiv and Moscow for the holiday period.",
       "published_at": "2026-12-29T04:30:06+00:00",
       "source": "France 24",
       "categories": [
@@ -1293,6 +2932,17 @@
       ]
     },
     {
+      "id": "2c380e7e839f25b7483cf3c3bcd5da5befd2d34b3fbc4323566baa44968a3fcb",
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss",
+      "description": "Councils say a \"chronic short supply\" of speech and language therapists could undermine the plans.",
+      "published_at": "2026-12-29T03:11:34+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
       "id": "f506a7a4378490ad3fd12d02d79063ebca68cae01380fe21b2bfb151cdb710af",
       "title": "Endowus customer data downloaded without authorisation in third-party security breach",
       "url": "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
@@ -1341,7 +2991,7 @@
       "id": "a54229617a1183e668a4d698e5e43888e13f69252099bce04a18ca6dfc70c1d5",
       "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
       "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-      "description": "China warned on Tuesday that US strikes on Cuba could \"undermine\" peace in Latin America as protests against the attacks took place in cities across the globe. An emergency UN Security Council meeting over the strikes will take place in New York on Tuesday morning, the Russian Mission to the United Nations said. Follow our liveblog for the latest updates.",
+      "description": "Cuba's Ambassador to the UN Ernesto Soberon Guzman told a Security ‌Council meeting on ‌Tuesday that the Caribbean island has \"neither acquired nor developed offensive weapons to ‌attack the United States”. Earlier, other UN envoys reiterated their condemnation of the US strikes on Cuba ordered by President Donald Trump the previous day. Follow our liveblog for the latest updates.",
       "published_at": "2026-12-29T02:48:54+00:00",
       "source": "France 24",
       "categories": [
@@ -1445,7 +3095,7 @@
       "id": "d8a0a9241860753d71c2a6b2281e248e804dc04ae3d299d6453b76db725da356",
       "title": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
       "url": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
-      "description": "Budget 2027 will be broadcast live on television and radio. It will also be streamed live on the Singapore Budget website.",
+      "description": "Budget 2027 will be broadcast live on television and radio. A live webcast link of the Budget Statement will also be available on the Singapore Budget website.",
       "published_at": "2026-12-29T02:00:00+00:00",
       "source": "CNA",
       "categories": [
@@ -1515,6 +3165,17 @@
       "id": "851a92830d2b7491c2a1cd167046e934f98a0f4736588efca8d2c44dbedc4a3e",
       "title": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
       "url": "https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-6740511",
+      "description": "",
+      "published_at": "2026-12-29T01:44:44+00:00",
+      "source": "CNA",
+      "categories": [
+        "Business"
+      ]
+    },
+    {
+      "id": "12a763e1c6c7295d0f4d6c3f319c9fbbd734b0d73ecbc123bf720963af4b6ecf",
+      "title": "Oil prices lower despite Gulf tanker attacks",
+      "url": "https://www.channelnewsasia.com/business/oil-prices-lower-despite-gulf-tanker-attacks-6740511",
       "description": "",
       "published_at": "2026-12-29T01:44:44+00:00",
       "source": "CNA",
@@ -1721,6 +3382,17 @@
     },
     {
       "id": "9c61f4f646f418008b7470fb99349b9d436342e6030a737b4b3350bcd354753d",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "published_at": "2026-12-29T00:02:30+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "19fc7b456a0e0ea3a4026559b341b15eaa6ccd9def0d0a5d5ce198b374cd5d3c",
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
       "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
@@ -2089,6 +3761,17 @@
       ]
     },
     {
+      "id": "2cde36937b5c43c644fb32af5038e47698258eeb9b3eb38938f2e021c3cd437d",
+      "title": "Sir Tony Robinson to join EastEnders for special appearance",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss",
+      "description": "The actor and broadcaster said he \"felt completely at home\" on the set of the BBC soap.",
+      "published_at": "2026-12-28T20:00:02+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
       "id": "852381a8d964cc761352e594374acb0cc1da3955d2fcf84ac5ee2ee684476a55",
       "title": "Former fetish club site could reopen as church",
       "url": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss",
@@ -2120,6 +3803,17 @@
       "source": "SCMP",
       "categories": [
         "News",
+        "World"
+      ]
+    },
+    {
+      "id": "f7b4a9b4d1a18e839068dba9264875b1a84f8d7b4bceea123465b8a9561a488d",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "description": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "published_at": "2026-12-28T19:52:02+00:00",
+      "source": "BBC",
+      "categories": [
         "World"
       ]
     },
@@ -2251,6 +3945,17 @@
     },
     {
       "id": "bc8149f9c576b60b8ca2d37643e0f1bc3248991f01949f6495b86ef4fb9711c1",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "published_at": "2026-12-28T19:00:14+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "016de0f1deaf348cccd618beebad8707f66374d5c1a888d809cd6fee56c98f1e",
       "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
       "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
       "description": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
@@ -2450,6 +4155,17 @@
       ]
     },
     {
+      "id": "36a31db8927d707ba6ed3b328c8c59031b4596f74cccaaa088448d4a13ede73e",
+      "title": "Scotcast: The biggest stories of 2026 (Part 2)",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pv9bdn?at_medium=RSS&at_campaign=rss",
+      "description": "Martin Geissler, Laura Miller and Natalie Higgins discuss the five biggest stories of 2026",
+      "published_at": "2026-12-28T17:00:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
       "id": "fd99b0b9a6087fbeaf93dffe04e65c8afde5fba36648091616ae6cf69947b8e3",
       "title": "Historical church bells restored in time for Christmas",
       "url": "https://www.bbc.co.uk/news/articles/cvzeep431kweo?at_medium=RSS&at_campaign=rss",
@@ -2577,6 +4293,17 @@
       ]
     },
     {
+      "id": "88e030e937ab2ebfee2a8397ef448df7ea72cc0c2c6c9e91ec9cc49da53c894b",
+      "title": "Man arrested after police officer injured in Glasgow",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxn795gewo?at_medium=RSS&at_campaign=rss",
+      "description": "Pictures posted online showed a large police presence, with several vehicles and an ambulance in attendance.",
+      "published_at": "2026-12-28T16:26:43+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
       "id": "8d6ab4a73027865f817f290114990589bbdb7e918995a1218e378e27af2ac9b5",
       "title": "Hiker rescued after 26 hours on fell over Christmas",
       "url": "https://www.bbc.co.uk/news/articles/ck6227y43nzyo?at_medium=RSS&at_campaign=rss",
@@ -2655,6 +4382,17 @@
     },
     {
       "id": "ff00b0fcb9787e12e284cdd755348da216d0697398d920fec2dba803f560a01e",
+      "title": "Two arrested after motorcyclist dies in crash",
+      "url": "https://www.bbc.co.uk/news/articles/cmy448x7419go?at_medium=RSS&at_campaign=rss",
+      "description": "An Audi driver and a Suzuki rider have been arrested after a fatal crash between a BMW and Honda motorbike.",
+      "published_at": "2026-12-28T15:57:32+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "a0010a20e9f8d4c04ed13fa969c90803257806021f494e3a210b7dd45e86a551",
       "title": "Two arrested after motorcyclist dies in crash",
       "url": "https://www.bbc.co.uk/news/articles/cmy448x7419go?at_medium=RSS&at_campaign=rss",
       "description": "An Audi driver and a Suzuki rider have been arrested after a fatal crash between a BMW and Honda motorbike.",
@@ -2777,6 +4515,17 @@
       ]
     },
     {
+      "id": "6c2bc797614db4bdb8aa4919761e5a65989bbc0d1decd77d9e57f4b8d3bd6ab7",
+      "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
+      "description": "Outsider Fishery Lane wins the Welsh Grand National over the fences at Chepstow.",
+      "published_at": "2026-12-28T15:31:23+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
       "id": "129d29a30a56d762a3e570e0e13fa4f92f13ab403cad61bacdd30b980f6ee774",
       "title": "Hibs hit with double stand closure over pyro displays",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
@@ -2817,6 +4566,7 @@
       "published_at": "2026-12-28T15:30:19+00:00",
       "source": "BBC",
       "categories": [
+        "Scotland",
         "UK"
       ]
     },
@@ -3037,7 +4787,7 @@
       "id": "7d011dea7647194fd14d344b2bb995c916eedb0776e0e41436b12c3da7efa721",
       "title": "Standard Chartered apologises for online banking service disruptions in Hong Kong",
       "url": "https://www.scmp.com/news/hong-kong/society/article/3379591/standard-chartered-apologises-online-banking-service-disruptions-hong-kong",
-      "description": "Standard Chartered has apologised for disruption to some of its online and mobile services across several markets, including Hong Kong, with users reporting problems during transactions. In a reply to the South China Morning Post on Monday, the bank’s Hong Kong branch said “technical difficulties” had temporarily affected access to the services in a few markets earlier in the day. Based on its investigation so far, the issue was not related to cybersecurity, it added. “Our teams are continuing...",
+      "description": "Hong Kong’s de facto central bank has urged Standard Chartered to thoroughly investigate a disruption to some of its online and mobile banking services in the city and several other markets. The Hong Kong Monetary Authority said on Tuesday that it was “highly concerned” about the incident, noting that this was not the first time the bank’s systems had been disrupted across multiple markets within a short period. It said it was closely following up with the lender and required the bank to submit...",
       "published_at": "2026-12-28T14:07:25+00:00",
       "source": "SCMP",
       "categories": [
@@ -3790,6 +5540,17 @@
       ]
     },
     {
+      "id": "f3d002c1d2e7b8a09c9074b51e4b8e22add34e8de2ed60e2efa5181b61cbf121",
+      "title": "How playing bridge led me to burgers with Bill Gates",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee7701wnqo?at_medium=RSS&at_campaign=rss",
+      "description": "Barnet Shenkin, who won three US national titles, met his wife through the card game and travelled to 50 countries.",
+      "published_at": "2026-12-28T09:42:19+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
       "id": "83b66d3044bb9cbe61de962776d6c81000d92d473d0b1a76e68aaa19ee375cae",
       "title": "Fears new 107-mile power line will have 'devastating effect' on community",
       "url": "https://www.bbc.co.uk/news/articles/cvwy00ey4p4do?at_medium=RSS&at_campaign=rss",
@@ -3857,6 +5618,17 @@
     },
     {
       "id": "778165f5717d4e3852b99b273b7cea94acc0a0ef3e09b331aee7b66a3cf1f79a",
+      "title": "Your most-read Scottish stories of 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72zln6r2o?at_medium=RSS&at_campaign=rss",
+      "description": "BBC Scotland News is looking back at our most-read stories and this is the top 20 for 2026.",
+      "published_at": "2026-12-28T09:20:52+00:00",
+      "source": "BBC",
+      "categories": [
+        "Scotland"
+      ]
+    },
+    {
+      "id": "45cc707d6d2ddcd08c4273fca28c8076d771b38ac8dbf2dfcebdcb5e4f8f64a4",
       "title": "Your most-read Scottish stories of 2026",
       "url": "https://www.bbc.co.uk/news/articles/cw8r72zln6r2o?at_medium=RSS&at_campaign=rss",
       "description": "BBC Scotland News is looking back at our most-read stories and this is the top 20 for 2026.",
@@ -4135,6 +5907,17 @@
     },
     {
       "id": "802df045ba78367fc59e2ecf7fa6f0848626c1bc3378593ee2038e3a7f4f6c9f",
+      "title": "Stowaway cat gives birth after 160-mile trip",
+      "url": "https://www.bbc.co.uk/news/articles/c5pvvm4v9kl7o?at_medium=RSS&at_campaign=rss",
+      "description": "A tortoiseshell cat gives birth to six kittens after unknowingly climbing into a delivery van.",
+      "published_at": "2026-12-28T07:26:12+00:00",
+      "source": "BBC",
+      "categories": [
+        "England"
+      ]
+    },
+    {
+      "id": "2cee9a8338fea0029063f243f7930841bcf1cf67d9a26fd6b33e10fd60a1f2ce",
       "title": "Stowaway cat gives birth after 160-mile trip",
       "url": "https://www.bbc.co.uk/news/articles/c5pvvm4v9kl7o?at_medium=RSS&at_campaign=rss",
       "description": "A tortoiseshell cat gives birth to six kittens after unknowingly climbing into a delivery van.",
@@ -5728,7 +7511,8 @@
       "published_at": "2026-12-27T21:37:11+00:00",
       "source": "BBC",
       "categories": [
-        "Health"
+        "Health",
+        "Wales"
       ]
     },
     {
@@ -6490,7 +8274,8 @@
       "source": "BBC",
       "categories": [
         "Entertainment & Arts",
-        "UK"
+        "UK",
+        "Wales"
       ]
     },
     {
@@ -137717,1442 +139502,6 @@
       "source": "CNA",
       "categories": [
         "Sports"
-      ]
-    },
-    {
-      "id": "703181ff7723339443fd64014ddb3f206c9b21617eb979e3a9236c423ad6913b",
-      "title": "SpaceX rejects Washington Post report Iran used Elon Musk’s Starlink to attack US",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376209/spacex-rejects-washington-post-report-iran-used-elon-musks-starlink-attack-us",
-      "description": "SpaceX on Sunday rejected ⁠reporting that Iran used Starlink ⁠satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran, claiming the story from the Washington Post was “patently false.” “To be clear, we have no evidence either internally or from the Pentagon that Starlink ‌was used by Iranian forces. Because it never happened,” the rocket-maker said in a post on X. The Washington Post reported on Saturday that SpaceX CEO Elon Musk...",
-      "published_at": "2026-11-29T18:18:19+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "99f67afb227ddf10517b447de83bc524583c7a8344ecd61916d4f57a503ac987",
-      "title": "Dunloy through to All-Ireland camogie final",
-      "url": "https://www.bbc.co.uk/sport/articles/cq99e30k9zzvo?at_medium=RSS&at_campaign=rss",
-      "description": "Dunloy are through to the All-Ireland Club Camogie final with a 1-9 to 0-11 victory over Dicksboro in Carlow.",
-      "published_at": "2026-11-29T18:11:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "74371945c1a02246920a411473e0f74415b831e6914da345898d37c29adb32c4",
-      "title": "Seized weapons intended to be used in 'potential pre-arranged fight'",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkglmjz34ro?at_medium=RSS&at_campaign=rss",
-      "description": "The items, which were then found during a search of the area, include face coverings, a baseball bat, a golf club and a small bar.",
-      "published_at": "2026-11-29T18:04:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "0c79549b5ab42f0d3f9af120735dd6ff8b38b56cda5c48b29b2b95292182b095",
-      "title": "Seized weapons intended to be used in 'potential pre-arranged fight'",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkglmjz34ro?at_medium=RSS&at_campaign=rss",
-      "description": "The items, which were then found during a search of the area, include face coverings, a baseball bat, a golf club and a small bar.",
-      "published_at": "2026-11-29T18:04:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "699ec79f24451b4b9851e93317f416985555e32d34c7e8500be67b75b851b9ea",
-      "title": "Man taken to hospital after being hit by car in Clydebank",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnzez2lpyo?at_medium=RSS&at_campaign=rss",
-      "description": "The incident happened on Glasgow Road at around 17:40 on Saturday.",
-      "published_at": "2026-11-29T17:54:17+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "20a95797a48bc5220acbcf400afca4efabccef2ff665e89930fa20caa6f4d010",
-      "title": "Man taken to hospital after being hit by car in Clydebank",
-      "url": "https://www.bbc.co.uk/news/articles/c84gnzez2lpyo?at_medium=RSS&at_campaign=rss",
-      "description": "The incident happened on Glasgow Road at around 17:40 on Saturday.",
-      "published_at": "2026-11-29T17:54:17+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "1d409d6c6b51d1327bdc680a0932ae22de6e737e1a932589993f3abcb1733542",
-      "title": "Townsend criticises Scotland's lack of effort and physicality",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crgj31jyzwgno?at_medium=RSS&at_campaign=rss",
-      "description": "Scotland head coach Gregor Townsend bemoans his side's lack of physicality as they finish their Nations Championship campaign with a drab defeat by Argentina at Twickenham.",
-      "published_at": "2026-11-29T17:53:16+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "cf8c9efd064324a328c56720f3350f8279bd63ef7dd4f5e1920c7c21e32dbffb",
-      "title": "Listen: Reaction as Hearts overwhelm Celtic to claim vital three points",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqjkb4?at_medium=RSS&at_campaign=rss",
-      "description": "Richard Gordon, Michael Stewart and Pat Bonner review Hearts 3-1 Celtic",
-      "published_at": "2026-11-29T17:48:00+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "26d91ff60377ffdbfcd334e318a2e070da3154c9207bb04583cbe221db7f37d1",
-      "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-      "url": "https://www.france24.com/en/video/20261129-israel-eisenkot-downplays-unity-governement-option",
-      "description": "Joshua Leifer, journalist and columnist, and Noga Tarnopolsky, our correspondent in Jerusalem, are with us.",
-      "published_at": "2026-11-29T17:46:32+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "d71b2b1a9ab1ba02bb2a00e554a70afdf3117c41ca13f90780c7b952c120133c",
-      "title": "Neutral Switzerland narrowly backs easing arms export rules",
-      "url": "https://www.scmp.com/news/world/europe/article/3376208/neutral-switzerland-narrowly-backs-easing-arms-export-rules",
-      "description": "Swiss voters on Sunday narrowly agreed to ease curbs on weapons exports in a referendum pitting the country’s neutral and humanitarian traditions against security concerns and the interests of a billion-dollar arms industry. “Today, the people approved the amendment to the War Materiel Act with 54.3 per cent of votes in favour. Voter turnout reached 48 per cent. The Federal Council [government] is pleased with this result,” Swiss President Guy Parmelin told a press conference in Bern. Christophe...",
-      "published_at": "2026-11-29T17:44:31+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "0fecfe1873dbe8d5452cfa441d650c97b58e04a8cb0be4d3793171bf5830a060",
-      "title": "In Damascus, Syria, transforming war rubble into art and symbols of hope",
-      "url": "https://www.france24.com/en/in-damascus-syria-transforming-war-rubble-into-art-and-symbols-of-hope",
-      "description": "In Damascus, Syria, art rises from the ruins of war — turning rubble into a symbol of hope.",
-      "published_at": "2026-11-29T17:43:45+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "343f92ea620ea9539fac4cfe08b117518961e98af7d182b5bca3b7f8a93e91d3",
-      "title": "Magical Musetti leads Italy to fourth successive Davis Cup crown",
-      "url": "https://www.channelnewsasia.com/sport/magical-musetti-leads-italy-fourth-successive-davis-cup-crown-6590991",
-      "description": "",
-      "published_at": "2026-11-29T17:42:35+00:00",
-      "source": "CNA",
-      "categories": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "a0ee38b35bd6c7ae95f2f52ddaba5c2595d7408e6ae82244311bf28b40e0411f",
-      "title": "Antonelli wins in Qatar as debris dashes Russell's hopes",
-      "url": "https://www.channelnewsasia.com/sport/antonelli-wins-in-qatar-debris-dashes-russells-hopes-6590996",
-      "description": "",
-      "published_at": "2026-11-29T17:41:41+00:00",
-      "source": "CNA",
-      "categories": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "310adea8798e37ce1c767d00785dde73d0f5fae2d6467c201fb96b9a711bad52",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "published_at": "2026-11-29T17:36:28+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "d04aba7b77af5b68bda7a92e881a9176a3bff2952729e296f1836ee2a570b0bc",
-      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-      "description": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-      "published_at": "2026-11-29T17:36:28+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "5c71bd3bcb201816072e1e8515f5abb6302b04c715592033aa566ab0ba7730fe",
-      "title": "Spanish vote turnout at 6pm highest in 40 years says officials",
-      "url": "https://www.france24.com/en/spanish-vote-turnout-at-6pm-highest-in-40-years-says-officials",
-      "description": "Sarah Morris is live from Salamanca, Spain.",
-      "published_at": "2026-11-29T17:36:19+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "5eab7d2bd7bc2ec45b38579b6b6dc8c31c5885ca63e729bc387e02523f4c4a3f",
-      "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses",
-      "url": "https://www.france24.com/en/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses",
-      "description": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia’s defenses against relentless attacks by Yemen’s Iran-backed Houthi rebels.",
-      "published_at": "2026-11-29T17:34:13+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "d3332314505d9037b3feb1c75d4c002ebbc84f262b3cd10af0301aa4efb28ed5",
-      "title": "Spain votes en masse as right eyes end of the Sanchez era",
-      "url": "https://www.france24.com/en/spain-votes-en-masse-as-right-eyes-end-of-the-sanchez-era",
-      "description": "Oscar Martinez Tapla, political scientist currently serving as Academic Director of the Bachelor in Political Science IE University, is our guest.",
-      "published_at": "2026-11-29T17:32:10+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "a081a5cef4c431f3f65d45b42596830361ff11c9091e24973b5666c9f776c42d",
-      "title": "Wales' largest health board won't be broken up, minister says",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
-      "description": "Mabon ap Gwynfor says Betsi Cadwaladr health board needs \"stability\" following another damning report.",
-      "published_at": "2026-11-29T17:25:43+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "dc33142801a799b98a23667fc1497d28d08c8fc518129bf2aa5030fe9401904a",
-      "title": "Wales' largest health board won't be broken up, minister says",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q26pdw2o?at_medium=RSS&at_campaign=rss",
-      "description": "Mabon ap Gwynfor says Betsi Cadwaladr health board needs \"stability\" following another damning report.",
-      "published_at": "2026-11-29T17:25:43+00:00",
-      "source": "BBC",
-      "categories": [
-        "Health"
-      ]
-    },
-    {
-      "id": "68336e54fb327c146f0b5ff6f35723dcfa10ea468278d720d9271d950768ed3c",
-      "title": "Raphinha hat-trick sends Barcelona five points clear with Deportivo rout",
-      "url": "https://www.channelnewsasia.com/sport/raphinha-hat-trick-sends-barcelona-five-points-clear-deportivo-rout-6590981",
-      "description": "",
-      "published_at": "2026-11-29T17:18:39+00:00",
-      "source": "CNA",
-      "categories": [
-        "Sports"
-      ]
-    },
-    {
-      "id": "1d8bafbb927b24552a55d147f96e134585297c4ffefb2ddac3c5111d7e14e7f9",
-      "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl9yp23jlo?at_medium=RSS&at_campaign=rss",
-      "description": "Two-time Olympic runner Ciara Mageean died at the age of 34 earlier this month.",
-      "published_at": "2026-11-29T17:15:55+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "bde9923fda0b6237899a881005273223a22349af30a1650f338b993a9a279026",
-      "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl9yp23jlo?at_medium=RSS&at_campaign=rss",
-      "description": "Two-time Olympic runner Ciara Mageean died at the age of 34 earlier this month.",
-      "published_at": "2026-11-29T17:15:55+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "14845dbfc83fc8d1e23758dbf4b3bf860fe21a189af7cd8a82bb69460f53abd8",
-      "title": "Runners pay tribute to Olympian Ciara Mageean with coastal run",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl9yp23jlo?at_medium=RSS&at_campaign=rss",
-      "description": "Two-time Olympic runner Ciara Mageean died at the age of 34 earlier this month.",
-      "published_at": "2026-11-29T17:15:55+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "863919001ec93a45f644fe21bc5439df1cc6fedf9604a04d319aee9e9947b658",
-      "title": "Israel says it will seek first death penalty against a Palestinian since amended law",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376207/israel-says-it-will-seek-first-death-penalty-against-palestinian-amended-law",
-      "description": "The Israeli military prosecution informed the family of an Israeli killed by a Palestinian in September that it was seeking the death penalty for the alleged shooter, the military said on Sunday, which would be the first ever use of the sentence against a Palestinian. “The Military Prosecutor’s Office informed the family of the late Netanel Shukrun that it intends to file an indictment against the terrorist Kadri Samara, who carried out the attack in which Netanel was murdered,” the military...",
-      "published_at": "2026-11-29T17:06:39+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "477599dd124a1cb0d128f2254fe93a15e6f53cf9e1e9d146bc739c5ccd71cf39",
-      "title": "Bournemouth extend winning streak to 11 games with victory at Fulham",
-      "url": "https://www.channelnewsasia.com/sport/bournemouth-extend-winning-streak-11-games-victory-fulham-6590956",
-      "description": "",
-      "published_at": "2026-11-29T16:57:05+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "ade94489bf9e14a8bce659027b77c1a0c4de574419d87b77d0837f879c79029b",
-      "title": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-      "url": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-      "description": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli soldier as “historic”. In May, a new law went into force making the death penalty the default for deadly “terrorism” acts carried out by Palestinians against Israelis in the occupied West Bank.",
-      "published_at": "2026-11-29T16:46:57+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "ccb2c42886fd0fb4dd218f31099bf7310a3b64c5f4243a703fd21e18eb1fe90e",
-      "title": "Marquez bows out of MotoGP with tears and tributes but on his own terms",
-      "url": "https://www.channelnewsasia.com/sport/marquez-bows-out-motogp-tears-and-tributes-his-own-terms-6590946",
-      "description": "",
-      "published_at": "2026-11-29T16:41:44+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "a04032b3348ee5e980e839efe4a9c22b59102446fbff495c097d8d3141a979eb",
-      "title": "Spain election live: Turnout hits record high in pivotal vote as far right eyes power",
-      "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
-      "description": "Spanish voters deliver their verdict on Prime Minister Pedro Sanchez on Sunday in a general election that could topple one of Europe’s last left-wing leaders and usher in Spain’s first government of the right and the far right since Franco’s dictatorship. Turnout reached a record high of 67.7% at 6pm local time, two hours before the last polls close. Follow our blog for live results and full coverage of Spain’s election night.",
-      "published_at": "2026-11-29T16:40:41+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "3a3d572f59093bc265060635c196a518159fd66f2d04773a63fbcf6f2c672883",
-      "title": "Man charged with 16-year-old girl's murder",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
-      "description": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
-      "published_at": "2026-11-29T16:20:02+00:00",
-      "source": "BBC",
-      "categories": [
-        "England",
-        "UK"
-      ]
-    },
-    {
-      "id": "07648779c1f28c807d191c53c5575d398f77733404d323635815272d1a6c3576",
-      "title": "Scotland well beaten by Argentina in Nations Championship",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
-      "description": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
-      "published_at": "2026-11-29T16:08:55+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "c517cc9f5da09fed467d9a05a929fff5529f964ef44e35b543def07eb1c33d44",
-      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
-      "description": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-      "published_at": "2026-11-29T16:05:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "877294763f4640a404018db6ec3812fc4fb4dc269428e60953cf00a17f284c5a",
-      "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-      "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
-      "description": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-      "published_at": "2026-11-29T16:05:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "ed6df2be25eca93e9855219dd3e05e22aed78ba35a153e1153d798afc85a3f3f",
-      "title": "New Swansea boss is a lucky man - Williams",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c3y0xvx40p0ro?at_medium=RSS&at_campaign=rss",
-      "description": "Ashley Williams says Swansea City's new head coach has the chance to achieve something special this season as he prepares to hand the reins to Freyr Alexandersson.",
-      "published_at": "2026-11-29T16:01:13+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "179ac8ef8fbf78b0c39d9f55ebfabb2e779215de6c291f737393f2f356fd85bc",
-      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "description": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
-      "published_at": "2026-11-29T15:53:06+00:00",
-      "source": "BBC",
-      "categories": [
-        "Science & Environment",
-        "Scotland"
-      ]
-    },
-    {
-      "id": "d81cccabb8c2552856ee64a2c4d3d6a2a6175d65e17b6044d2bab5046aa8ab43",
-      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
-      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "description": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
-      "published_at": "2026-11-29T15:53:06+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "c8d36fc7f7a333f211221ed81ae1922bac063bfa9fc2c867c97df38e1a527ba2",
-      "title": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
-      "url": "https://www.france24.com/en/europe/20261129-crete-hit-by-huge-migrant-influx-as-1-000-people-rescued-off-coast-hundreds-more-reach-island",
-      "description": "The Greek island of Crete was hit by an enormous influx of migrants over the weekend as the coast guard rescued some 1,000 people in boats out at sea and around 700 more managed to reach the island on their own. Greece’s migration minister described it as the “most difficult” migrant arrival of the year, since the large number of people have overwhelmed local reception facilities.",
-      "published_at": "2026-11-29T15:51:34+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "20e67adc0379d99e33fd021c0955984b1eda6b94685e53df2fcf95f30a72993a",
-      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
-      "description": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-      "published_at": "2026-11-29T15:50:48+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "5d317a4f5e01504ff5ecf1ee4e3d42f8bbb4c1417373dc350069cf740b34b602",
-      "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
-      "description": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-      "published_at": "2026-11-29T15:50:48+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "32652990b7f6ebc6f6e1af7e179f0a7e746ec0a5d20e32e4a9b8d3c97db79fff",
-      "title": "Dunne wins in Qatar to take Formula 2 points lead",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/cq36gj6y2375o?at_medium=RSS&at_campaign=rss",
-      "description": "Ireland's Alex Dunne takes the lead of the Formula 2 standings with his second victory of the season in Qatar.",
-      "published_at": "2026-11-29T15:48:47+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "6bae8954844e2eb890fe39b7c30a4dc83c4c907085b0d4e89ff8be4ae1d136a8",
-      "title": "Reality bites for 'pathetic' Cardiff in derby loss",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674292k81wxo?at_medium=RSS&at_campaign=rss",
-      "description": "Cardiff City's lack of depth is exposed and their defending labelled \"pathetic\" as they are beaten 3-0 by Swansea City.",
-      "published_at": "2026-11-29T15:46:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "de74de7726cf7bf02c0d076d85a477ea750e8464b50759fc8497c5fd905cfabb",
-      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
-      "description": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
-      "published_at": "2026-11-29T15:43:50+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "a528550b458fa7861ad6e88d98ac2d9a7a8e847bc05d983e448315e5bea7cc27",
-      "title": "Bayern keeper Neuer expects to retire at end of the season",
-      "url": "https://www.channelnewsasia.com/sport/bayern-keeper-neuer-expects-retire-end-season-6590911",
-      "description": "",
-      "published_at": "2026-11-29T15:35:43+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "c534c97410e411cbe45bdb329c4586a5f6983186ae9f475b14fead60c555c393",
-      "title": "Argentina take down Scotland in Nations Championship to finish on a high",
-      "url": "https://www.channelnewsasia.com/sport/argentina-take-down-scotland-in-nations-championship-finish-high-6590901",
-      "description": "",
-      "published_at": "2026-11-29T15:32:07+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "ae0e9429a3fb0f208dc93bb8b2f49e631e285cb7f95f70c5c7d3862a6b0c9968",
-      "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
-      "description": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
-      "published_at": "2026-11-29T15:27:23+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "df669e6fef9924ee826a093680cd98724743828e7f07a1305ea7a16dbfe77a80",
-      "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
-      "url": "https://www.france24.com/en/europe/20261129-russia-continues-to-hammer-ukraine-with-deadly-strikes-kyiv-presses-on-with-drone-attacks",
-      "description": "At least four people have been killed on both sides of the Russia-Ukraine border over the weekend, authorities said on Sunday, as Moscow continues to hammer Ukraine with missiles and Kyiv presses on with its drone attack strategy.",
-      "published_at": "2026-11-29T15:10:56+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "005c8be8d8804038cbabf601062c7c2aae1d9a13a26bd3fa43a4486211b23f28",
-      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
-      "description": "It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.",
-      "published_at": "2026-11-29T15:08:54+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland",
-        "UK"
-      ]
-    },
-    {
-      "id": "ce4a283f60b8bbed2f67ef7ecbd2697e418832bcdab28dcb8ec3be983e2ade87",
-      "title": "Health watchdog reviewing death certificates at scandal-hit hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
-      "description": "It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.",
-      "published_at": "2026-11-29T15:08:54+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "d2b47715d4b9a7fd4d75ce39df4a52e17366e459ab0bc46983c3f56a2db2039a",
-      "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
-      "description": "It said the incorrect cause of death was recorded for a patient who died during surgery.",
-      "published_at": "2026-11-29T15:08:54+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland",
-        "UK"
-      ]
-    },
-    {
-      "id": "5d9b8565f8b7ed113dee84010abe07086ce17529ca8b9920603805715e80fee3",
-      "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
-      "url": "https://www.scmp.com/news/asia/south-asia/article/3376204/2-dead-bangladesh-unrest-after-hasina-announces-she-will-end-exile",
-      "description": "Bangladeshi ruling party supporters have clashed with the supporters of a deposed former prime minister, leaving two people dead and scores injured, as the country’s political tensions continue, police and media reports said on Sunday. The violence took place at Zajira point in Shariatpur district in central Bangladesh between supporters of Prime Minister Tarique Rahman and former Prime Minister Sheikh Hasina, who was ousted in a student-led mass uprising before fleeing to India, ending her...",
-      "published_at": "2026-11-29T15:06:03+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "f99960ab0e49f9724f073bf45604b65233601ee2f09b6a50883246d7e4ea6c6d",
-      "title": "Death toll from Myanmar weekend airstrikes rises to 50",
-      "url": "https://www.channelnewsasia.com/asia/myanmar-military-airstrikes-death-toll-6590861",
-      "description": "The estimates come a day after bombs hit a wedding venue and market in the war-ravaged nation.",
-      "published_at": "2026-11-29T15:05:30+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "7be8d280c7266676b7b9c79e17a30ecfe6606255e4a5831bcefde804fbdda577",
-      "title": "Liverpool left frustrated after pulsating derby draw with Everton",
-      "url": "https://www.channelnewsasia.com/sport/liverpool-left-frustrated-after-pulsating-derby-draw-everton-6590886",
-      "description": "",
-      "published_at": "2026-11-29T15:02:20+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "140fa54fe5812a31b2ea04b459cec2e4c6bf3eaadae3c289e5a69e9a07845a76",
-      "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
-      "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-      "description": "China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force and navy line-ups. Running from December 7 to 13, the 16th China International Aviation and Aerospace Exhibition will go beyond commercial aviation to highlight Beijing’s increasingly integrated military capabilities and global arms ambitions. Despite its name, this year’s event –...",
-      "published_at": "2026-11-29T15:00:12+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "71ad92595e5f94cd4b3e9d3d14eabcb9d13da44588fccc68a6efdbc2e10fbf34",
-      "title": "Police at Man Utd training ground over fan protest",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-      "description": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-      "published_at": "2026-11-29T14:59:24+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "8a9025df7ed6b174d8f4a4795cd0658fba4d2514b59915be9bd186e3b4d0c962",
-      "title": "Police at Man Utd training ground over fan protest",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-      "description": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-      "published_at": "2026-11-29T14:59:24+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "01cd6b2a9944b37a33befe2dca51ccc11accb181a98b987945ee647b6b6a1f9a",
-      "title": "'I'm told I don't deserve Pip' - disabled activist worries about welfare reform debate",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
-      "description": "Cerys Davage says public attitudes towards those who receive Pip have become increasingly hostile.",
-      "published_at": "2026-11-29T14:57:13+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "74b56d64e13473b597ebf74bf958d2132a06d940a22156ce33cd51e0fa69c3ad",
-      "title": "'I'm told I don't deserve Pip' - disabled activist worries about welfare reform debate",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
-      "description": "Cerys Davage says public attitudes towards those who receive Pip have become increasingly hostile.",
-      "published_at": "2026-11-29T14:57:13+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "b46f837a5fbbdcb3aa4564905d77bb76ecc0614e1e3f0e53a039c027ab221163",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "published_at": "2026-11-29T14:47:03+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "20e49e47714cc0c7ba817fb0a4d8db4986d3f142c82d80f2b07d3042b0da53da",
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "published_at": "2026-11-29T14:47:03+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "8be38f1b12a442f85ca747818ce2a95fbc715079a0c1be8490a4550d862bcc8d",
-      "title": "Body of woman found in burn near Moray golf course",
-      "url": "https://www.bbc.co.uk/news/articles/cx24ereyme1po?at_medium=RSS&at_campaign=rss",
-      "description": "Police are investigating the circumstances of her death, but it is not thought to be suspicious.",
-      "published_at": "2026-11-29T14:46:15+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "1a665d3d012f567e9b927fa3f3000f8685af1b0bb525efee6f5f6ee94b6b48e4",
-      "title": "Body of woman found in burn near Moray golf course",
-      "url": "https://www.bbc.co.uk/news/articles/cx24ereyme1po?at_medium=RSS&at_campaign=rss",
-      "description": "Police are investigating the circumstances of her death, but it is not thought to be suspicious.",
-      "published_at": "2026-11-29T14:46:15+00:00",
-      "source": "BBC",
-      "categories": [
-        "Scotland"
-      ]
-    },
-    {
-      "id": "9c72c552567226d1954dbb9bf0ac18d86f32dda7fe8f59e22eb91bb2c3fceb72",
-      "title": "To run or not to run ? That is the question facing François Hollande",
-      "url": "https://www.france24.com/en/video/20261129-to-run-or-not-to-run-that-is-the-question-facing-fran%C3%A7ois-hollande",
-      "description": "Former Socialist President François Hollande has also said he is considering putting his name forward.",
-      "published_at": "2026-11-29T14:45:21+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "8d148bade7bd46656c1351c729dc57f593ae4f783ebbbc12c11f59aeeffd3c2b",
-      "title": "Man in his 40s dies following four-vehicle collision",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vgzq93vy5o?at_medium=RSS&at_campaign=rss",
-      "description": "Gerard Martin Silcock, from the Dunmurry area, died at the scene of the collision, police have said.",
-      "published_at": "2026-11-29T14:43:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "36d8af2d9c2facd304deaa60564c176056875286e5833adae95be281f224b18d",
-      "title": "Man in his 40s dies after four-vehicle crash",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vgzq93vy5o?at_medium=RSS&at_campaign=rss",
-      "description": "Gerard Martin Silcock, from the Dunmurry area, died at the scene of the collision, police have said.",
-      "published_at": "2026-11-29T14:43:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "Northern Ireland"
-      ]
-    },
-    {
-      "id": "6d0e38e73baf3e3d2e7b2903913e5bf53f22a0112b710e9164104e22948b8408",
-      "title": "Why solo dining is a rising self-care trend",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "published_at": "2026-11-29T14:37:52+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "1e9657aadf6335f448b2dc624b0ae77865cc78bc6944b8b57a5d8c54fb84099a",
-      "title": "Hong Kong father arrested after 11-year-old boy found alone in Tuen Mun park",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376203/hong-kong-father-arrested-after-11-year-old-boy-found-alone-tuen-mun-park",
-      "description": "A 51-year-old man has been arrested on suspicion of ill-treating or neglecting his 11-year-old son after the boy was found wandering alone in a Tuen Mun park. Police said on Sunday that a passer-by reported seeing the boy by himself in a park on Hing Kwai Street on Friday evening, raising concerns over possible mistreatment. The 11-year-old sustained no superficial injuries and was taken to Tuen Mun Hospital, the force said. Following an initial investigation, police arrested the boy’s...",
-      "published_at": "2026-11-29T14:31:55+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "e47ea476a5662b1b31c30527cb2e69a1d23ca268f9dab538ab8a49bd0142382d",
-      "title": "Spanish election dominated by concerns over housing affordability",
-      "url": "https://www.france24.com/en/spanish-election-dominated-by-concerns-over-housing-affordability",
-      "description": "Millions of Spaniards are voting Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain’s dictatorship ended more than a half-century ago. The election is seen as a referendum on incumbent Prime Minister Pedro Sánchez. The left-wing leader of the Socialist party has governed Spain for eight years through numerous crises, but also a period of economic growth that, for many voters, has been eclipsed by cost-of-living concerns.",
-      "published_at": "2026-11-29T14:20:45+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "3ed984643db9c3be3ed3941730b54453b114a9f42cd2f5920e7c41db991e02c6",
-      "title": "Interpol assembly to examine fugitive framework, ‘silver notice’ and AI crime",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376202/interpol-assembly-examine-fugitive-framework-silver-notice-and-ai-crime",
-      "description": "Interpol’s general assembly in Hong Kong will examine a global fugitive apprehension framework, a new “silver notice” to freeze criminal financial assets and AI-assisted crimes, drawing more than 740 representatives from 160 member states when it opens on Monday. Wu Ying, Interpol’s executive director for capacity building and innovation, said on Sunday that police chiefs and senior officials from across the world would discuss the global policing body’s annual plans and directions for...",
-      "published_at": "2026-11-29T14:18:56+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "b742008292b76d1649b6569f3a98b602df42f9ee4010b2b6fbff5854063bdb25",
-      "title": "'Rhaid i Betsi aros fel y mae yn y tymor byr i ganolig' - gweinidog",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/crpdw9w2l4yxo?at_medium=RSS&at_campaign=rss",
-      "description": "Fydd Bwrdd Iechyd Betsi Cadwaladr ddim yn cael ei rannu yn y tymor byr i ganolig, medd y Gweinidog Iechyd.",
-      "published_at": "2026-11-29T14:16:25+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "f6e3dd49773a939a6ab0d0d04d9906a85ac0c8d93106b87f896ed3293184ea46",
-      "title": "Spanish election dominated by housing issues and potential far-right gains",
-      "url": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
-      "description": "Javier Martínez Cantó, political scientist working on comparative political institutions at the Institute of Public Goods and Policies in Madrid, is our guest.",
-      "published_at": "2026-11-29T14:10:19+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "95c06ef91ce05b4f5c62e9336d077d27f3c4a8841d2a02fc4d9ef0a1fff7c378",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "published_at": "2026-11-29T14:09:46+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "8c26361a6d282aef3af4ddfcc6d73063cd6b3b429fc993159e5a868431e36a59",
-      "title": "Switzerland votes to ease strict arms export rules",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "description": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "published_at": "2026-11-29T14:09:46+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "4e3d1022feb88f793831216dbb3b3a7f570408f149fa684fc23b4cc8d082bf05",
-      "title": "Mike Love, a founding member of the Beach Boys, has died at 85",
-      "url": "https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85",
-      "description": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85.",
-      "published_at": "2026-11-29T14:07:08+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "e67e92f442eb0e029290c82c99aaf58690db0a8338f4add3aabef7da8b348478",
-      "title": "Liverpool held by Everton, Brighton lose at home, Bournemouth win again",
-      "url": "https://www.channelnewsasia.com/sport/liverpool-held-everton-brighton-lose-home-bournemouth-win-again-6590796",
-      "description": "",
-      "published_at": "2026-11-29T14:06:15+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "16239b0a4c33e66ea25edb3501b1694e83c43d6858587ec8c5c08aef2b5c6497",
-      "title": "Spain's PM Pedro Sanchez urges voter surge as right eyes power",
-      "url": "https://www.france24.com/en/spain-s-sanchez-urges-voter-surge-as-right-eyes-power",
-      "description": "Sarah Morris, our correspondent in Madrid, has more.",
-      "published_at": "2026-11-29T14:02:34+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "36e7a50578f56daac2e5cfaa389cf58f0b606758dcadcfe2ce6a4c5d3dc9880e",
-      "title": "Taiwan elections: KMT faces reckoning after setbacks cloud 2028 bid",
-      "url": "https://www.scmp.com/news/china/politics/article/3376196/taiwan-elections-kmt-faces-reckoning-after-setbacks-cloud-2028-bid",
-      "description": "Taiwan’s main opposition party, the Kuomintang, faces a period of soul-searching after Saturday’s local election setbacks exposed weaknesses that could undermine its chances of returning to power in 2028. Although it retained the politically vital mayoral seats in Taipei and New Taipei, the KMT suffered a painful defeat in the central city of Taichung, a major industrial hub it had held for two terms. It also lost several other key strongholds, raising questions about its leadership, electoral...",
-      "published_at": "2026-11-29T13:56:09+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "ec1ee3cef5af19311dcc8f1d7d086ac3f18f0df3f35f713c607f32f6887a09ac",
-      "title": "Fernandez wins Valencia finale as Marquez bows out of MotoGP with second place",
-      "url": "https://www.channelnewsasia.com/sport/fernandez-wins-valencia-finale-marquez-bows-out-motogp-second-place-6590776",
-      "description": "",
-      "published_at": "2026-11-29T13:53:45+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "8a5bfdce6ba6e638d9a29f92e2844e43a0b5269aafcdd087e2193621d3e3fa44",
-      "title": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says",
-      "url": "https://www.channelnewsasia.com/asia/philippines-vp-duterte-impeachment-testify-6590636",
-      "description": "Sara Duterte's lawyers opened their defence in the high-profile trial earlier this month, countering allegations that she had amassed unexplained wealth.",
-      "published_at": "2026-11-29T13:50:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "ff8725b075af497797c090e4f3b0fe853cf61671d10b54ad32f66d02bea429f5",
-      "title": "Cross-country skiing-Norway and Sweden sweep season opener amid concerns over sport's appeal",
-      "url": "https://www.channelnewsasia.com/sport/cross-country-skiing-norway-and-sweden-sweep-season-opener-amid-concerns-over-sports-appeal-6590771",
-      "description": "",
-      "published_at": "2026-11-29T13:49:14+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "29033a20bcc11dd25e4f76842082655df4dd5ead542374223d54a3ac795a4db9",
-      "title": "Ghosts memorabilia up for grabs in raffles",
-      "url": "https://www.bbc.co.uk/news/articles/cmly7j5j98j7o?at_medium=RSS&at_campaign=rss",
-      "description": "All the items are original and were used in the making of the Ghosts film or the TV series.",
-      "published_at": "2026-11-29T13:45:07+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "96dde960bd27852499df0c9146f44797a31e80336d7b4c6a31429e7b44b49c5f",
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "description": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
-      "published_at": "2026-11-29T13:38:36+00:00",
-      "source": "BBC",
-      "categories": [
-        "Education & Family",
-        "Politics",
-        "UK"
-      ]
-    },
-    {
-      "id": "6bd6a733c9bfb09ceca39299087a5363f5a04134e8f09993324d28a7919cb18c",
-      "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss",
-      "description": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
-      "published_at": "2026-11-29T13:38:36+00:00",
-      "source": "BBC",
-      "categories": [
-        "Education & Family"
-      ]
-    },
-    {
-      "id": "95faa3d17290a826d2b58151074061737bd04d6ee855ad15568ecdbc9ddc1f8d",
-      "title": "Wolves footballing legend dies following illness",
-      "url": "https://www.bbc.co.uk/news/articles/cj752qprx6k3o?at_medium=RSS&at_campaign=rss",
-      "description": "Tributes are being paid to former Wolves and Coventry City player Willie Carr, who has died aged 76.",
-      "published_at": "2026-11-29T13:18:29+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "d116e9110e79105738171d685390ebd41efd98cefb17e31d936934cb2f203af4",
-      "title": "Greece’s Crete faces ‘most difficult’ boat migration, 1,700 rescued",
-      "url": "https://www.scmp.com/news/world/europe/article/3376198/greeces-crete-faces-most-difficult-boat-migration-1700-rescued",
-      "description": "Greece said on Sunday that the past 48 hours have been “the ⁠most difficult” of the ⁠year for migrant arrivals after about 1,000 ⁠people were rescued from boats off Crete and hundreds more reached the island over the weekend. Authorities rescued 190 people aboard three boats on Sunday after they were spotted by drones operated by the European Union’s border agency Frontex off Crete, the Greek coast ‌guard said. They were taken to the nearby ports of Kaloi Limenes and Ierapetra. More than 1,000...",
-      "published_at": "2026-11-29T13:16:09+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "025d5d907c228ddfa59cdd128d0c0c989f3787e349acf6cf07ebad433d9ccbbf",
-      "title": "Probe launched after police remove card reader, mini-camera from HSBC ATM",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376195/police-remove-suspected-card-skimming-device-mini-camera-hsbc-atm",
-      "description": "Police have launched an investigation after removing a card-reading device and a miniature camera found on an HSBC automated teller machine in Hong Kong. HSBC staff discovered the devices on Sunday afternoon at the HSBC Express Banking Centre on Shau Kei Wan Road. Officers were called to the scene at about 1.30pm. They cordoned off the self-service banking area and removed the devices for examination. A police source said an initial investigation found that the ATM had generated an alert over...",
-      "published_at": "2026-11-29T13:00:24+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "88f618519a6df6d3014987622caf40bc5bed9bab5da27977cc224edcb032a812",
-      "title": "China slams US tech ‘bullying’ as envoy ramps up Dominican Republic telecoms row",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376186/china-slams-us-tech-bullying-envoy-ramps-dominican-republic-telecoms-row",
-      "description": "China has accused the US envoy to the Dominican Republic of meddling in the Caribbean nation’s internal affairs and technological “bullying” after she called for Chinese equipment to be barred from a major telecommunications project. The Chinese embassy in Santo Domingo issued a sharp rebuke to US ambassador Leah Campos late on Saturday, challenging Washington’s authority to dictate the Dominican Republic’s commercial partnerships. The dispute marks the latest flashpoint in an intensifying...",
-      "published_at": "2026-11-29T13:00:14+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "3c5f13f46c832d7729d448a35e41ff7f38708d83c5ff3b60d8148cc43a245324",
-      "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
-      "url": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
-      "description": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged more than 28 per cent on their first day of trading earlier this month, making it the first pure-play advanced packaging firm listed in the city. The market response “met earlier expectations”,...",
-      "published_at": "2026-11-29T13:00:11+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News"
-      ]
-    },
-    {
-      "id": "6834fbff6848b255baee5697d8749b3b3843a8ba6001c27b86f480df3d631d23",
-      "title": "England hold nerve to seal T20 series victory",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
-      "description": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
-      "published_at": "2026-11-29T12:48:26+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "8ebc5e1e51dd9281f76527419e76d54ced20d45bf5c38c570869039eea2086b1",
-      "title": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
-      "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-      "description": "",
-      "published_at": "2026-11-29T12:47:31+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "1f7fdc186df9a6556f9db38b8196aa3a52ecb9640eb01697f6beeef52010393c",
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "description": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "published_at": "2026-11-29T12:45:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "2a461c2465f495e4e6553390ebe537d8c0dfb97ffbd1d8cefd44a4d0c2016eb9",
-      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
-      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-      "description": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
-      "published_at": "2026-11-29T12:45:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK",
-        "World"
-      ]
-    },
-    {
-      "id": "5a29ef4095c218cd0c62ab2205299dc9b94e9d0a521833adfc23eb908573ad7c",
-      "title": "Huw Edwards 'weithiau'n difaru' pledio'n euog i greu delweddau anweddus o blant",
-      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/c8r4gqvdgpnpo?at_medium=RSS&at_campaign=rss",
-      "description": "Huw Edwards yn dweud wrth yr Observer ei fod weithiau'n difaru pledio'n euog i greu delweddau anweddus o blant.",
-      "published_at": "2026-11-29T12:37:34+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "d28d492adde441a4dc619e4b4b6877104cb06995c7a294b10872ac1a3bd82df2",
-      "title": "Animal lovers condemn columnist's 'cruel' remarks about ill station cat",
-      "url": "https://www.bbc.co.uk/news/articles/c6z74rddgywno?at_medium=RSS&at_campaign=rss",
-      "description": "An MP has denounced a journalist's suggestion George the Stourbridge Station cat should be drowned.",
-      "published_at": "2026-11-29T12:32:50+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "224320d7bbed9ba4e92738df61782b6b6602dcb31592251ec91b8df6ab040f13",
-      "title": "Anger at columnist’s 'cruel' remarks over station cat",
-      "url": "https://www.bbc.co.uk/news/articles/c6z74rddgywno?at_medium=RSS&at_campaign=rss",
-      "description": "An MP has denounced a journalist's suggestion George the Stourbridge Station cat should be drowned.",
-      "published_at": "2026-11-29T12:32:50+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "aa2e209741e4ce6d9a8620daa918e4f246278575d3daa19f8de3a040686f8ff9",
-      "title": "Blue Planet III shows thriving bluefin tuna",
-      "url": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&at_campaign=rss",
-      "description": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team.",
-      "published_at": "2026-11-29T12:31:23+00:00",
-      "source": "BBC",
-      "categories": [
-        "Science & Environment"
-      ]
-    },
-    {
-      "id": "4245f488eb3812bc8c37a1ddb26fd61b2a68b0f254d81bba1fe29c2ab1b04ce4",
-      "title": "Israel: Netanyahu-Einsenkot coalition talks have ended",
-      "url": "https://www.france24.com/en/israel-netanyahu-einsenkot-coalition-talks-have-ended",
-      "description": "Noga Tarnopolsky is live from Jerusalem.",
-      "published_at": "2026-11-29T12:30:40+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "a90b7340c8f5675b34a90a76e7378295cc0b62399a8c6edb0c8d7ff9b0d031e0",
-      "title": "Dynamic US vs ossified Europe? Not so fast",
-      "url": "https://www.scmp.com/opinion/world-opinion/article/3376052/dynamic-us-vs-ossified-europe-not-so-fast",
-      "description": "Some American politicians and business leaders have grown fond of pronouncing Europe’s decline. “Is Europe … just a museum that is a relic of the past?” Matthew Whitaker, the US ambassador to Nato, asked in December 2025. Jamie Dimon, the head of JPMorgan Chase, was even more blunt, saying that “they’ve driven business out, they’ve driven investment out, they’ve driven innovation out.” The standard narrative contrasts a dynamic United States with an ossified Europe. The evidence usually offered...",
-      "published_at": "2026-11-29T12:30:09+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "bfb26c29ce28bbb926e8839e3c889cf3d00dfd036879bb57df0139f41d9a6ab3",
-      "title": "Israel's Netanyahu and Eisenkot meet to discuss forming unity government",
-      "url": "https://www.france24.com/en/israel-s-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-      "description": "Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning — three weeks to the day after Israel's president tasked Eisenkot with trying to form a government for the deeply divided country after inconclusive national elections.",
-      "published_at": "2026-11-29T12:27:26+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "de17f04bea108fd7aa131c8a97262327c7102de965d1269b62338191e7858534",
-      "title": "Wales start to bring back feelgood factor in 2026",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c60md9v49ldxo?at_medium=RSS&at_campaign=rss",
-      "description": "Another year completed for the Welsh men's rugby team who won five Tests out of 12 in 2026.",
-      "published_at": "2026-11-29T12:24:08+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "0222b353c717bad1a951e1cd0cb57c24ad29f5c7895e04412a408b3992554a08",
-      "title": "Paramedic talks to Prince William about mental health",
-      "url": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss",
-      "description": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
-      "published_at": "2026-11-29T12:22:07+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "e2fbf761c950baa3e717c221b7c050fd4fc0a70d9774e5a0e63468aa955e7276",
-      "title": "Paramedic talks mental health with Prince William",
-      "url": "https://www.bbc.co.uk/news/articles/cq0l36pdknp1o?at_medium=RSS&at_campaign=rss",
-      "description": "Joe Cartwright says more support is needed for front-line workers who are dealing with trauma.",
-      "published_at": "2026-11-29T12:22:07+00:00",
-      "source": "BBC",
-      "categories": [
-        "Health"
-      ]
-    },
-    {
-      "id": "b7054c97602d03f3684615fe62f8d09d612f412dd45f050173e83192f6a984b0",
-      "title": "Spain votes in snap election: PM Sanchez fights to stay in power",
-      "url": "https://www.france24.com/en/spain-votes-in-snap-election-pm-sanchez-fights-to-stay-in-power",
-      "description": "Antonia Kerringan is live from Madrid.",
-      "published_at": "2026-11-29T12:21:58+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "a83554de46d529661fefad151b4a90f18e1ad0f8c250030f6d524e59add5e6bd",
-      "title": "Pollock's discipline issue sums up England failings",
-      "url": "https://www.channelnewsasia.com/sport/pollocks-discipline-issue-sums-up-england-failings-6590671",
-      "description": "",
-      "published_at": "2026-11-29T12:16:54+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "602fd4d5e7e95a19dded62c7f88d76612f8bc87830442d573f1961e07648dbb4",
-      "title": "Magnitude 5.0 earthquake, multiple aftershocks rattle Los Angeles",
-      "url": "https://www.france24.com/en/magnitude-5-0-earthquake-multiple-aftershocks-rattle-los-angeles",
-      "description": "A magnitude 5.0 earthquake struck off the southern California coast on Saturday, rattling windows in the Los Angeles area and forcing an airliner to abort landing at the city's airport.The quake was centered off the coast of Manhattan Beach, a city near Los Angeles, the US Geological Survey reported, and was followed by a series of aftershocks.",
-      "published_at": "2026-11-29T12:15:56+00:00",
-      "source": "France 24",
-      "categories": [
-        "Americas",
-        "World"
-      ]
-    },
-    {
-      "id": "47c9f41752c67d26134d4c1dfb5c861c6ec93bcb88d175e19bbd4ccc8ddcc433",
-      "title": "Fishing town creates lobster pot Christmas tree",
-      "url": "https://www.bbc.co.uk/news/articles/cke893v635n1o?at_medium=RSS&at_campaign=rss",
-      "description": "A festive lobster pot Christmas tree is unveiled in Looe, Cornwall.",
-      "published_at": "2026-11-29T12:05:28+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "448128513774ab2739b925f73dff8a18be11b4a5a450c1d2d70f740c7c57a03d",
-      "title": "Sailing-Sweden's Artemis claim SailGP title in debut season triumph",
-      "url": "https://www.channelnewsasia.com/sport/sailing-swedens-artemis-claim-sailgp-title-in-debut-season-triumph-6590646",
-      "description": "",
-      "published_at": "2026-11-29T12:01:55+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "3a44c1ba198c0f4c8e007daa1c7b3fa1abd6b54f1795ab2ce09b61507eca8e96",
-      "title": "Chinese ‘dolphin skin’ propeller coating cuts supertanker fuel use by 2.6%",
-      "url": "https://www.scmp.com/news/china/science/article/3376189/chinese-dolphin-skin-propeller-coating-cuts-supertanker-fuel-use-26",
-      "description": "Chinese researchers have developed a world-first “dolphin skin” propeller coating that cut fuel consumption on a giant oil tanker by 2.6 per cent in a trial lasting more than two years. The ultra-thin coating can significantly boost thrust efficiency and reduce friction, state-owned newspaper China Science Daily reported on Wednesday. Applying the advanced material to a 300,000-tonne very large crude carrier (VLCC) translates into annual savings of more than 1 million yuan (US$150,200) in fuel...",
-      "published_at": "2026-11-29T12:00:11+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "ce9510f0bfc47fd9467ab72f499b452ad7af16b552b88735c89f03464600bb47",
-      "title": "Heal with the Princess of Wales",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ltp?at_medium=RSS&at_campaign=rss",
-      "description": "Acquired for the BBC, the princess’s deeply personal film explores life beyond diagnosis.",
-      "published_at": "2026-11-29T12:00:00+00:00",
-      "source": "BBC",
-      "categories": [
-        "Health"
-      ]
-    },
-    {
-      "id": "34fc56f003ca2f4aff5c17396c9bd9a0896eb930a0c2e3ec6d12a76252541aac",
-      "title": "Two staff killed in Israeli attacks in Gaza: MSF demands accountability",
-      "url": "https://www.france24.com/en/two-staff-killed-in-israeli-attacks-in-gaza-msf-demands-accountability",
-      "description": "Isabelle Defourny, President of MSF France, is live from Paris.",
-      "published_at": "2026-11-29T11:54:58+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "6ff41734e62e16df1770ea10fdb89edc94985159c1d9df6a5fd281144c2b748a",
-      "title": "Hong Kong makes Central Asia tourism push with direct flights and travel deals",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376192/hong-kong-makes-central-asia-tourism-push-direct-flights-and-travel-deals",
-      "description": "The Hong Kong Tourism Board and local travel trade representatives have concluded a mission to Uzbekistan and Kazakhstan to explore partnerships and attract Central Asian visitors to the city, aided by new direct flight links and planned visa-free arrangements. The delegation visited Uzbekistan’s capital, Tashkent, and Kazakhstan’s largest city, Almaty, from Wednesday to Friday, meeting more than 200 local trade representatives, the board said on Sunday. The board made its debut at the Tashkent...",
-      "published_at": "2026-11-29T11:54:33+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "143da92be206275f1c80aefe8fe5a5813cf037d914cdb03c581303cab387ae5c",
-      "title": "Clashes erupt in Albania as protesters call for PM Edi Rama to resign",
-      "url": "https://www.france24.com/en/clashes-erupt-in-albania-as-protesters-call-for-pm-edi-rama-to-resign",
-      "description": "Clashes broke out Saturday between police and protesters in Albania's capital, Tirana, as thousands of people called for the resignation of Prime Minister Edi Rama in the latest of a long series of anti-government protests.",
-      "published_at": "2026-11-29T11:50:40+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "06fe42c629fbe5b0d362daba83536bcea0ee0c7a9000b5f086168aab2eeaf5bd",
-      "title": "Surprise top 3 in Ligue 1: Brest join PSG and Paris FC at the summit",
-      "url": "https://www.france24.com/en/tv-shows/sports/20261129-surprise-top-3-in-ligue-1-brest-join-psg-and-paris-fc-at-the-summit",
-      "description": "Thanks to a goal from Ivorian defender Luck Zogbé, Stade Brestois secured a fine victory over Paris FC, climbing onto the podium in the process. Paris FC remain second behind PSG in an unprecedented league table. Today, league leaders PSG face Lorient. Paris Saint-Germain, decimated by injuries, must get their season back on track.",
-      "published_at": "2026-11-29T11:43:06+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "05a943009910b66677fd86d9dc8be3d8a37d4c7def40c8cb49e7a9ac6aa8bb04",
-      "title": "50 dead following Myanmar weekend air strikes on wedding venue, market",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376190/50-dead-following-myanmar-weekend-air-strikes-wedding-venue-market",
-      "description": "The death toll from military air strikes in Myanmar over the weekend rose to about 50, witnesses said on Sunday, a day after bombs hit a wedding venue and market in the war-ravaged nation. The civil war has claimed more than 100,000 lives since a 2021 military coup that deposed Aung San Suu Kyi’s democratically elected government, US-based war monitor ACLED estimates. A military strike on Saturday on a wedding venue in Moe Bye township in the northeast killed 21 people, the head of a local...",
-      "published_at": "2026-11-29T11:38:09+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "5e0f3524f110cb52fb9b2e33b6be39980b03aa25fe872c1e5717c200dd4c1f26",
-      "title": "The stone that helped Darwin study earthworms",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
-      "description": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
-      "published_at": "2026-11-29T11:31:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "f75d92179fb1b9ccaa15c8d6936f4aaabf81c25f06b341354a93e3f282405391",
-      "title": "The stone that helped Darwin study earthworms",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
-      "description": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
-      "published_at": "2026-11-29T11:31:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "Science & Environment"
-      ]
-    },
-    {
-      "id": "85a81a84e236bdb55c296f1117ba084385186166579be3e428ae894b9b22cdeb",
-      "title": "Man surrenders licence after driving wrong way on M6",
-      "url": "https://www.bbc.co.uk/news/articles/ckpqr50e48leo?at_medium=RSS&at_campaign=rss",
-      "description": "A man in his 80s was stopped on the M6 near Penrith after driving the wrong way.",
-      "published_at": "2026-11-29T11:27:32+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "d31875afee3ef0d52686bc15035b72a642d14f20f73e26968196b9aae006258f",
-      "title": "Neutral Swiss vote on whether to ease restrictions on arms exports",
-      "url": "https://www.france24.com/en/europe/20261129-neutral-swiss-vote-to-decide-whether-to-ease-restrictions-on-arms-exports",
-      "description": "Swiss voters cast their ballots Sunday on a referendum deciding whether the neutral country would ease restrictions on arms exports that currently prevent Switzerland from selling weapons to countries actively engaged in armed conflicts. An exit poll released shortly after voting finished suggested the amendment had been approved.",
-      "published_at": "2026-11-29T11:21:19+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe",
-        "World"
-      ]
-    },
-    {
-      "id": "cd72e75dfb38e861c9d79260fb69a3153d70925d89c46b9406d239b17ef4791e",
-      "title": "November to end with heavy rain but drought continues into winter for many",
-      "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
-      "description": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
-      "published_at": "2026-11-29T11:14:57+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "b9d12de0737d26dbb960ebb32a533088f11f654649c7220f28947d2de6ce3e06",
-      "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
-      "url": "https://www.channelnewsasia.com/east-asia/south-korea-lee-jae-myung-north-korea-china-summit-6590556",
-      "description": "President Lee Jae Myung added that South Korea had intelligence suggesting Kim could visit China, but such a trip had not been confirmed.",
-      "published_at": "2026-11-29T11:03:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "25d6f6335982a68b3ac1859b5be1305076a8982aa1110cb5916dfe6db6937d2e",
-      "title": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city",
-      "url": "https://www.scmp.com/news/china/politics/article/3376174/foreigners-shenzhen-outsiders-inside-chinas-hyper-modern-city",
-      "description": "After 15 years in China, entrepreneur Yoann Boudou is still very French. He drinks a double espresso in the mornings, without any fancy toppings. At his regular Tim Hortons in Shenzhen, the barista has created this option in the computer just for him. But he is also very Chinese. He speaks the language fluently, quotes from the government’s five-year plan, and his social media tagline is “Time is money, efficiency is life” – a slogan from the reform and opening up era that has come to define the...",
-      "published_at": "2026-11-29T11:00:16+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "4df16039507088957bf644ad241db40ee8903374edc5a53eedfcc120da0ab2f9",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "description": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "published_at": "2026-11-29T10:50:34+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "6f559de81ed97d797d2b7ef21df2ad16f1b893d2daac1a84debfdaa4ceafe2c5",
-      "title": "Welding sparks blamed for Hong Kong warehouse fire near Tsing Yi oil depots",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi",
-      "description": "A large blaze that broke out at a tin-sheet warehouse near oil depots in Hong Kong’s Tsing Yi district was allegedly caused by welding sparks that ignited cardboard boxes and other nearby items, the South China Morning Post has learned. Firefighters largely put out the blaze after more than three hours on Sunday at the warehouse belonging to a logistics firm on Tsing Yi Road near Tsing Nam Street, as thick black smoke billowed into the sky. According to a source, the building belonged to Chun...",
-      "published_at": "2026-11-29T10:49:56+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "1a1c96a04508f272d0f1a1146f2c70bf9dc5151fa0bda37d815a25a33a6b7883",
-      "title": "Bayern's Laimer to have surgery after ankle injury",
-      "url": "https://www.channelnewsasia.com/sport/bayerns-laimer-have-surgery-after-ankle-injury-6590611",
-      "description": "",
-      "published_at": "2026-11-29T10:49:36+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Sports"
-      ]
-    },
-    {
-      "id": "433ca93d6def70096bfcc948d5c86a928f4c8dbe6fd6a0bde34c6f6fc39fcd74",
-      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
-      "url": "https://www.france24.com/en/middle-east/20261129-live-pakistan-sends-troops-to-saudi-arabia-as-yemen-s-houthis-threaten-red-sea-ports",
-      "description": "Pakistan deployed troops to allied Saudi Arabia on Saturday, the country's military said in a statement Sunday, as Yemen's Houthis threatened to strike Red Sea ports in response to what they said was Riyadh's attack on a port under their control.",
-      "published_at": "2026-11-29T10:27:14+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East",
-        "World"
-      ]
-    },
-    {
-      "id": "12c0d04b7f19905db5915d4e26546801a6f5c495f348e3f3d10a61538061bdf7",
-      "title": "More than 50 dead after military air strikes in Myanmar, including on market and wedding",
-      "url": "https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding",
-      "description": "More than 50 people have been confirmed dead after military air strikes hit several different locations, including a market and a wedding. The head of a funeral organisation said the army had targeted civilians intentionally.",
-      "published_at": "2026-11-29T10:21:17+00:00",
-      "source": "France 24",
-      "categories": [
-        "Asia/Pacific",
-        "World"
       ]
     }
   ]
