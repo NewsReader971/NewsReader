@@ -1,11 +1,601 @@
 {
-  "last_updated": "2027-01-02T00:58:13.791859+00:00",
+  "last_updated": "2027-01-02T07:28:20.447062+00:00",
   "articles": [
+    {
+      "id": "8a0bb95b3515175b77030d877f3f00318e0c0a783dfc2c517e298f2fe9e5a4dc",
+      "title": "Charity gives advice on loneliness over new year",
+      "url": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o?at_medium=RSS&at_campaign=rss",
+      "description": "Islanders are urged to look out for lonely people and respect their boundaries.",
+      "published_at": "2027-01-02T07:27:09+00:00",
+      "source": "BBC",
+      "categories": [
+        "Health"
+      ]
+    },
+    {
+      "id": "d6d13eaeb48b69b560dd9b3c4cc99014d02210609da281445b8b8d26732c6681",
+      "title": "Four new year wildlife walks in Lincolnshire",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+      "description": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.",
+      "published_at": "2027-01-02T07:25:34+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment"
+      ]
+    },
+    {
+      "id": "e8d7d1a05c47210d5f9e797698f8698e8596d8db9d9c2598a936d5914b825782",
+      "title": "Y bachgen pump oed a fu farw ym mreichiau ei rieni ddyddiau ar ôl 'chydig o wres'",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cxnvv5gpzvrno?at_medium=RSS&at_campaign=rss",
+      "description": "Bu farw Archer Silver yn annisgwyl ym mis Tachwedd ar ôl cael sepsis a achosodd diabetes Math 1.",
+      "published_at": "2027-01-02T07:22:19+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "b61ae4ddb2cb149aa5b5cebd8e0c998e4146d99b9c29bc6658d43513cdac83ea",
+      "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+      "url": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+      "description": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+      "published_at": "2027-01-02T07:21:21+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "0af9b23d4ffec14f21cae0f2ec04fc9ba9eec47172c596bd6d10156df3cdaa2d",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "published_at": "2027-01-02T07:20:17+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "cf9c2eda6cb3525fc63bd2355be80ca75e6d02ad3d6adcc3889534925ebf8036",
+      "title": "Cwis: Radio Cymru 50",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/ck3wgv0yn8n1o?at_medium=RSS&at_campaign=rss",
+      "description": "Faint ydych chi'n ei wybod am yr orsaf genedlaethol wnaeth ddarlledu am y tro cyntaf ar 3 Ionawr, 1977?",
+      "published_at": "2027-01-02T07:14:44+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "aa41f2dd27a9943d113d54f26a19bde22f52bc17ea5dca109de1c416ef1fca1d",
+      "title": "'Dwi'n styfnig, mi fydda i'n cerdded at yr ieir ac yn sefyll gyda'r côr yn 2027!'",
+      "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cvy00kxpjxgno?at_medium=RSS&at_campaign=rss",
+      "description": "Mae menyw 26 oed o Bowys yn benderfynol o gerdded eto ar ôl i'w hiechyd waethygu'n sylweddol, gan fynnu \"sa'm byd yn mynd i stopio fi\".",
+      "published_at": "2027-01-02T07:05:55+00:00",
+      "source": "BBC",
+      "categories": [
+        "Wales"
+      ]
+    },
+    {
+      "id": "6f1b162d9f9884f3f75cbd03b2d23b55fc51bba356b0c2b597245619961487c2",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "description": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "published_at": "2027-01-02T06:53:12+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "336213dfe93fe97de3110145e1b1409b18daecb8b89f0a094bbc8985462ef88d",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "description": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "published_at": "2027-01-02T06:50:25+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland",
+        "Science & Environment"
+      ]
+    },
+    {
+      "id": "12d22b7ddddadd4cef676109f5ff2a603103ba983db9890249640541b1cb22ed",
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+      "description": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027.",
+      "published_at": "2027-01-02T06:50:25+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment"
+      ]
+    },
+    {
+      "id": "e8d733cdb6f60c17b8c9dc2a3f7fb813008e6eae14e7a80ab08a8ed4c5d5f227",
+      "title": "Boreen: A cog in the rise of daily quizzing",
+      "url": "https://www.bbc.co.uk/news/articles/c674483yey3go?at_medium=RSS&at_campaign=rss",
+      "description": "Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.",
+      "published_at": "2027-01-02T06:47:21+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "3a88161db53e107e01c3d302056b9defd9ea9d0140d3e1704572cdc9df44c600",
+      "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+      "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+      "description": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two civilians dead. The operation against the trafficking group, the Conquering Self-Defence Forces of the Sierra Nevada, took place at dawn in the Caribbean department of La Guajira, said the right-wing president on social media. He raised a previous death toll by two to 31 and said two other people...",
+      "published_at": "2027-01-02T06:45:36+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "beb408f8d87dd384474416141ddea9672fc2d9559d141e78878399b1f4120c16",
+      "title": "Regional governments express concern over renewed US-Israeli strikes on Iran",
+      "url": "https://www.channelnewsasia.com/world/regional-governments-reaction-us-israeli-strikes-iran-6746566",
+      "description": "\"Washington and Tehran must return to the negotiating table. Every escalation puts more civilians in harm’s way,\" said Malaysian Prime Minister Anwar Ibrahim.",
+      "published_at": "2027-01-02T06:35:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "54fba63d9f01b6b56b69dfda2c01dc0d9d5c6ca8d1699eeaec34467132e8953d",
+      "title": "Gaza deaths under Israel’s new government pass 100 after deadly strikes",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3380114/gaza-deaths-under-israels-new-government-pass-100-after-deadly-strikes",
+      "description": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven members of the same family, health officials said. It was a stark beginning to the new year for Palestinians in the enclave and one of the deadliest days since Israel’s new government was sworn in last month. Among those killed were a four-year-old boy in Gaza City and the adult son of the mayor of Deir al-Balah in central Gaza, according to hospital staff in both cities. Other fatal strikes were reported in...",
+      "published_at": "2027-01-02T06:33:19+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "6e4207df97c6b1aaf8d806642d99c8ad25c6acc09d564f42f053a74a7fb3daa3",
+      "title": "Dubai Airport says some flights are delayed or cancelled",
+      "url": "https://www.channelnewsasia.com/world/dubai-airport-says-some-flights-are-delayed-or-cancelled-6746561",
+      "description": "Dubai Airport also says the partial closure of airspace had affected some flights at the emirate's Al Maktoum International Airport and has urged travellers to check their flight status with their airlines.",
+      "published_at": "2027-01-02T06:30:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "4a6aab33c98eb95809bdcdc030e3f67f10d02858ab71f8b8bdbed6009b6512b7",
+      "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+      "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+      "description": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely remain limited. West Texas Intermediate crude futures surged nearly 8 per cent in weekend trading on brokerage IG’s platform, Reuters reported on Saturday, citing data on its website. Meanwhile, bitcoin fell more than 4 per cent on Friday on the heels of the strikes, wiping out recent...",
+      "published_at": "2027-01-02T06:17:02+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "944c20dc15ac1616285114c1081767aaa9d76319894a6b00de192b774bf6b93b",
+      "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+      "url": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
+      "description": "The 21,000-pound GBU-43 Massive Ordnance Air Blast munition is considered to be the most powerful non-nuclear bomb in the US military arsenal.",
+      "published_at": "2027-01-02T06:13:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "36495ee128c463012790a2e3b1fd9fce55b388b72281c5ae94c1ee1cf3df0d33",
+      "title": "3 workers hospitalised after gas pipe accident in Hong Kong’s Kwai Chung",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3380112/3-workers-hospitalised-after-gas-pipe-accident-hong-kongs-kwai-chung",
+      "description": "Three workers have been taken to hospital after an industrial accident involving suspected gas pipe maintenance work on a road in Hong Kong’s Kwai Chung. Police said they received a report at 10.53am on Saturday of an accident at 55 Wing Kei Road. The workers were carrying out excavation work believed to be related to gas pipe repairs when a flash of flame occurred, injuring two men. Both were taken to Princess Margaret Hospital in Kwai Chung for treatment. A third worker felt unwell after being...",
+      "published_at": "2027-01-02T06:02:01+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "0a48d0322dbc3c480aab33046613bae33416741ba1e14c9d28d6338b0c83a1ea",
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "description": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "published_at": "2027-01-02T06:01:22+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "b90e38d0436cf25c418b109c039d448df98e59d88435ee4ac61b0910a229b214",
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "description": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "published_at": "2027-01-02T06:01:22+00:00",
+      "source": "BBC",
+      "categories": [
+        "Politics",
+        "UK"
+      ]
+    },
+    {
+      "id": "027d44741e510fdba3cbee8c08925b41bdc04922dfb6b0b009e843e67a9cb2ef",
+      "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+      "description": "For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI’s flagship AI chatbot did in late 2022. If leading Chinese tech figures are to be believed, that moment could finally arrive this year. One of the most high profile has been Wang Xingxing, the founder of one of China’s leading humanoid robot...",
+      "published_at": "2027-01-02T06:00:16+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "7ef9f61959e5cd2c8bc5455de7fb28fc894e1b4c7e4f21b266de1caf95e744a3",
+      "title": "Donald Trump doubles down on the war that cost him Congress",
+      "url": "https://www.channelnewsasia.com/world/donald-trump-iran-war-israel-congress-midterms-6746506",
+      "description": "Trump launched fresh strikes on Iran just two days before the Democrats take power in Congress.",
+      "published_at": "2027-01-02T05:55:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "86740e13ecdfd93c2f021ae616e137f9ed88932d05760adda3da5952879c5f20",
+      "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+      "url": "https://www.scmp.com/news/world/europe/article/3380111/ukraine-russia-new-year-truce-ends-amid-fears-renewed-missile-strikes",
+      "description": "Russia and Ukraine traded accusations of ceasefire violations after a New Year truce came to an end, with Kyiv saying on Saturday that Russian strikes killed 16 people, including a child. Moscow also said its enemy committed thousands of violations during the ceasefire. For many Ukrainian civilians, the 48-hour pause that ended at 9.01pm GMT on Friday was a rare respite in the almost five-year-old war after near-constant aerial strikes. Just seconds before the official deadline, an alert sounded...",
+      "published_at": "2027-01-02T05:53:52+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "191de191d5c383d8eb8eb58c8f4192b4bbe27cb7511051992844971ed9894d96",
+      "title": "What we know so far about US and Israel’s fresh strikes on Iran",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
+      "description": "US President Donald Trump has opened 2027 with major strikes on Iran. As the world ushered in a new year, Trump sent shock waves around the globe by joining Israel in launching a fresh round of massive air strikes on Iran. Less than 24 hours before the escalation, Trump claimed there was “nothing imminent” planned for Iran. The operation also comes just before a Democratic-controlled US Congress takes office on Sunday, provoking a sharp response from Democratic leaders, who vowed to move quickly...",
+      "published_at": "2027-01-02T05:36:03+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "fdc379e79dc9405cc137cc167fa437fee9027faa2a84757a88f83e184f65ffe7",
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "description": "The opener of the latest series has attracted positive reviews from critics.",
+      "published_at": "2027-01-02T05:27:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "b862086ad68370cd64da863d4b7ebee422251c1f0b759abed698a10cff645d99",
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+      "description": "The opener of the latest series has attracted positive reviews from critics.",
+      "published_at": "2027-01-02T05:27:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "Entertainment & Arts"
+      ]
+    },
+    {
+      "id": "bf37f200b8cf14742d15383bd5363b43d391eaa0c988d28d61a5b39f66099009",
+      "title": "China’s Li Shufu becomes second automotive magnate to own a satellite constellation",
+      "url": "https://www.scmp.com/business/china-evs/article/3380063/chinas-li-shufu-becomes-second-automotive-magnate-own-satellite-constellation",
+      "description": "With last month’s launch of 12 satellites, Geely Holding Group chairman Li Shufu has become the second automotive magnate to own a satellite constellation, pressing ahead with his goal to build an international business empire with “a century-long legacy”. While US billionaire Elon Musk, the CEO of EV maker Tesla and reusable rocket maker SpaceX, envisions a future of robots and multi-planetary expansion, analysts said Li was betting that satellite-supported connectivity could boost Geely’s...",
+      "published_at": "2027-01-02T05:00:12+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "bd7e61025cea076c55c0ea6a9aa8678dd2165a7d0e7423adc34cd044d958980c",
+      "title": "Occupancy at Queen Mary Hospital hits capacity as Hong Kong enters peak winter flu season",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3380108/occupancy-queen-mary-hospital-hits-capacity-hong-kong-enters-peak-winter-flu-season",
+      "description": "Bed occupancy at Queen Mary Hospital has hit capacity as Hong Kong enters its peak winter flu season, with elderly patients making up a large proportion of those being admitted for influenza or related complications. Professor Ivan Hung Fan-ngai, chair professor of infectious diseases at the University of Hong Kong, said on Saturday that admissions at Queen Mary Hospital in Pok Fu Lam showed the city had entered the peak period for flu this winter, with influenza A (H1N1) the current dominant...",
+      "published_at": "2027-01-02T04:51:21+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "121b47ce4fcd242b81ddd84c471b49c18f2b7eb003c76758a91fc0f765757047",
+      "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+      "description": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates.",
+      "published_at": "2027-01-02T04:41:36+00:00",
+      "source": "France 24",
+      "categories": [
+        "Middle East",
+        "World"
+      ]
+    },
+    {
+      "id": "aaaa2aff57bf0038b07b63655071ab17f10076f8d6b3c1ed18ceb0fe22bb55f0",
+      "title": "Hong Kong catering sector makes HK$400 million on New Year’s Eve, up 15% year on year",
+      "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3380107/hong-kong-catering-sector-makes-hk400-million-new-years-eve-15-year-year",
+      "description": "Hong Kong’s catering sector took in an estimated HK$400 million (US$51 million) on New Year’s Eve, up about 15 per cent year on year and nearing pre-pandemic levels, with the industry expecting a similar increase over the coming Chinese New Year. Immigration Department figures showed Hong Kong recorded 501,687 visitor arrivals over New Year’s Eve and New Year’s Day, up 11 per cent from 451,906 over the same period a year earlier. Hotel and tourism industry representatives also expressed optimism...",
+      "published_at": "2027-01-02T04:39:00+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "371f90950e2d14438427e85399d1776b207e943e671ef4f6bf2ecec8303a027f",
+      "title": "6 killed in Bangladesh clashes after Hasina’s failed bid to return",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+      "description": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least six people dead and 20 others injured, officials and local media reports said on Saturday. The latest violence took place late on Friday at Tungipara in Gopalganj district, Hasina’s ancestral home, after her supporters attempted to take to the streets protesting against a crackdown on them following Hasina’s failed bid to return to the country from exile in India late...",
+      "published_at": "2027-01-02T04:19:59+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "4e730e8c22ef968c9e212d868fa200597477d67f132bb93c77ef9fb01f54f7d5",
+      "title": "Key laws in Hong Kong that will take effect or be scrutinised by Legco in 2027",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380101/key-laws-hong-kong-will-take-effect-or-be-scrutinised-legco-2027",
+      "description": "As 2027 begins, Hong Kong will see several significant new laws take effect, including enforcement against notorious unregistered subdivided flats that have long plagued the city, and subsidiary legislation to accelerate the Northern Metropolis megaproject. The Legislative Council is also preparing for a heavy workload in the coming year, with the government set to table a string of critical bills, including reforms following the deadly Tai Po fire. The South China Morning Post outlines the key...",
+      "published_at": "2027-01-02T04:00:31+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "82114e1993300dce94dfcc6098929d7e073ac8d84e1cc7b2a70be4553e823c30",
+      "title": "As India’s military modernisation quickens in 2027, is self-reliance in sight?",
+      "url": "https://www.scmp.com/week-asia/politics/article/3380094/indias-military-modernisation-quickens-2027-self-reliance-sight",
+      "description": "India is entering 2027 with plans to accelerate military modernisation, but observers warn that advances in domestic defence production may not be enough to overcome its dependence on foreign technology and narrow the capability gap with China. New Delhi is eyeing several defence milestones this year, including the induction of the long-delayed Tejas Mk1A fighters, progress on its fifth-generation stealth aircraft programme and the procurement of next-generation submarines. But translating these...",
+      "published_at": "2027-01-02T04:00:27+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "47735e5767712472554a089d872262c0478352966d2ab51a75173a4dffbca5b3",
+      "title": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?",
+      "url": "https://www.scmp.com/news/china/politics/article/3380033/chinas-teachers-law-overhaul-vows-cut-workloads-will-schools-see-real-change",
+      "description": "Weighed down by non-teaching duties and the demands of parents, China’s overstretched teachers have been promised relief under a proposed overhaul of the country’s Teachers Law, but scepticism runs deep over whether much will change in schools. Submitted to the 14th National People’s Congress Standing Committee on Monday, the draft revision seeks to scale back non-teaching tasks and shore up pay and rights for China’s teachers. The proposed revision – which would be the first overhaul of a law...",
+      "published_at": "2027-01-02T04:00:19+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "b9e060af7f3b9dde37cc742c14b2b6373f44dacaa8da7870a84260545ceaa6ec",
+      "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
+      "description": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head of the Granma Military Industrial Enterprise complex, who showed journalists around shrapnel-shredded buildings, rejected US President Donald Trump’s claim that they housed weapons posing a threat to the United States. “This is where we were making the small drones,” the official, Captain Lazaro...",
+      "published_at": "2027-01-02T03:55:26+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "d1ab0860b1f2949a9eec3249cd2be2afc410a682cd2966dcb86d22ea840e9e09",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "published_at": "2027-01-02T03:28:53+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "f2592880d3ef19c415d7d4751f3f88c7d86e1fcccef4a91d722afea895cec732",
+      "title": "Hong Kong police flag fake website mimicking force’s anti-deception centre",
+      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3380103/hong-kong-police-flag-fake-website-mimicking-forces-anti-deception-centre",
+      "description": "Hong Kong police have warned the public about a fake website impersonating the force’s Anti-Deception Coordination Centre to steal personal information. The police said on Saturday that the fraudulent website attempted to deceive residents into providing their personal information. “Members of the public are reminded not to click on any related hyperlinks or provide information to the website,” the force said. “Anyone who has provided his or her personal information to the website concerned, or...",
+      "published_at": "2027-01-02T03:28:34+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "9a4d862385f1c28683ffba1e9686efa0420118d82163912ee4b521f0661d373b",
+      "title": "Cyclist fatally struck by crane truck in Tsing Yi industrial area",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3380102/cyclist-fatally-struck-crane-truck-tsing-yi-industrial-area",
+      "description": "A 57-year-old employee riding on a bicycle has died after being run over by a heavy crane truck in a steel storage warehouse in Hong Kong’s New Territories. The 48-year-old driver of the truck, surnamed Ng, has been arrested and detained on suspicion of dangerous driving causing death in relation to the fatal accident. Police said they received a report at around 8.15am on Saturday about a traffic accident at Sai Tso Wan Road, a heavy industrial area in Tsing Yi with logistics warehouses, an...",
+      "published_at": "2027-01-02T03:06:05+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
+    {
+      "id": "9e32b5de949dc6486b15acfd9fe79e47448c50c4ab6b211f153491933693360c",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+      "description": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "published_at": "2027-01-02T02:33:52+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "51f39d29abcfe2b1a71091ff629bb5e029a14f34e08ee9432f50ef39f087123b",
+      "title": "US and Israel launch strikes on Iran",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+      "description": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+      "published_at": "2027-01-02T02:29:23+00:00",
+      "source": "France 24",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "b06e7a7048656783542b0be2c007f1a8f852cd99a21d72dc0ccf02bd3b168025",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "description": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mount of a wider escalation.",
+      "published_at": "2027-01-02T02:04:40+00:00",
+      "source": "France 24",
+      "categories": [
+        "Middle East",
+        "World"
+      ]
+    },
+    {
+      "id": "c8f4aef586ea332b9c33c327f0502fe89ff052106f15a302b5c7a18dd924d512",
+      "title": "South Korea’s annual exports rise fastest in 53 years on AI boom amid uneven growth fears",
+      "url": "https://www.scmp.com/week-asia/economics/article/3380095/south-koreas-annual-exports-rise-fastest-53-years-ai-boom-amid-uneven-growth-fears",
+      "description": "South Korea’s shipments continued to expand at a record level in December as global demand for AI-related semiconductors surged, more than a month after it became the fourth country to join the US$1 trillion export club, even as analysts warn of slow growth in other sectors and US tech curbs. Last year, the country’s exports surged by 68.2 per cent to nearly US$1.2 trillion, surpassing the previous record of US$709.3 billion in 2025, according to data from the Ministry of Trade, Industry and...",
+      "published_at": "2027-01-02T02:00:19+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "df39f00664cb09419d8f384408e9644a28b1d541854393e22c437949c7aacee0",
+      "title": "Outrage erupts over mild reprimand for Chinese student who threw hot coffee at waitress",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380088/outrage-erupts-over-mild-reprimand-chinese-student-who-threw-hot-coffee-waitress",
+      "description": "A university in southwestern China has sparked public outcry after declining to impose a serious punishment on a student who threw hot coffee over a waitress because she was dissatisfied with the service. Southwest Jiaotong University, in Chengdu, Sichuan province, issued a brief statement on December 18 saying it had given the student “serious criticism and education.” It also called on the public to oppose online violence against her. At a coffee shop on the university campus on December 17, a...",
+      "published_at": "2027-01-02T02:00:17+00:00",
+      "source": "SCMP",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "id": "0adfb0a0554c95f45330e0457253b95338fa7ec28496c2b11352cf876d7f09db",
+      "title": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+      "description": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the freshwater supply and 5G network. Enrolment at Yongxing School on Woody Island rose last year, according to a report by the official Sansha TV on Tuesday. “We opened a fourth-grade class this term and the number of enrolled students has reached 66. The scale of the school is continuing to...",
+      "published_at": "2027-01-02T02:00:11+00:00",
+      "source": "SCMP",
+      "categories": [
+        "China",
+        "News"
+      ]
+    },
+    {
+      "id": "edf8035f869d2f9786ea6484dd47432ed492f78337eb2e1869b4f88aac851f8c",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "description": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "published_at": "2027-01-02T01:47:25+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "87b540136e9ae412620ab36598de4cc1332c71adb9660f597b9099000c4fd0a5",
+      "title": "Avalanches kill 72 in Indian-administered Kashmir as troops battle storm",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+      "description": "Indian police said on Friday that the death toll from avalanches that have buried Kashmiri mountain villages has risen to 72, with at least 10 people missing, as rescuers battle extreme weather to reach survivors. The Himalayan region has been hit by one of its worst winter storms in more than half a century, with some of the heaviest snowfall in decades and heavy rains reported since last week. “This is perhaps the heaviest snowfall since 1990, and we couldn’t have imagined such a high number...",
+      "published_at": "2027-01-02T01:41:38+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Asia",
+        "News"
+      ]
+    },
+    {
+      "id": "966085e32f9647a9ec2b0371f74134fe76f7775aa2d3b0e3b21609a6da483e7e",
+      "title": "Why Britain is in no position to lecture Hong Kong",
+      "url": "https://www.scmp.com/opinion/world-opinion/article/3379557/why-britain-no-position-lecture-hong-kong",
+      "description": "Why does Britain still publish its six-monthly assessments of political developments in Hong Kong, and why do its anti-China politicians and pundits continue to champion disgraced newsman Jimmy Lai Chee-ying? The country that claimed to have pioneered the free press today jails people for speaking out and posting online. As a former power in long-term decline, with an economy now about as big as India’s, it is hard to see what moral or material standing it has to judge China or its former...",
+      "published_at": "2027-01-02T01:30:06+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News",
+        "World"
+      ]
+    },
+    {
+      "id": "b7479f19bee6e20897a664312cff073f3e2ed6ec9fdebb9a7a6dd96bad54ea39",
+      "title": "Iran military launch missile, drone attacks against US military infrastructure",
+      "url": "https://www.channelnewsasia.com/world/iran-revolutionary-guards-launching-missile-drone-attacks-us-israel-6746311",
+      "description": "US President Donald Trump had warned Iran against attacking regional energy infrastructure.",
+      "published_at": "2027-01-02T01:21:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "886535a48d693509ab836cf5c51027f14e95930c929a18a589543850148b9319",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "description": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "published_at": "2027-01-02T01:17:07+00:00",
+      "source": "BBC",
+      "categories": [
+        "Science & Environment"
+      ]
+    },
+    {
+      "id": "533938f9c0c0510976591af0ad022a97c8d74a82f39ca3b28523f793fcd87465",
+      "title": "I kept my new year's resolution all year - here's how I did it",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+      "description": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
+      "published_at": "2027-01-02T01:12:28+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
+      "id": "174f861eb39d58424854ac6f2b11a655d79f0e5ed71513b1eaa95e91182ffa95",
+      "title": "Blonde and ‘Barbie-like’? Parents’ demands shape preschool English teacher hiring",
+      "url": "https://www.scmp.com/news/hong-kong/education/article/3380091/blonde-and-barbie-parents-demands-shape-preschool-english-teacher-hiring",
+      "description": "Hong Kong parents have tended to dictate which type of English teacher a preschool hires because of unclear official guidelines, a government-funded study has found, with one educator saying some kindergartens are even seeking a “Barbie-like” teacher to please parents. Professor Seyyed-Abdolhamid Mirhosseini of the University of Hong Kong’s faculty of education led the research, which was published last month in the international journal Language Policy. He said most local English teachers were...",
+      "published_at": "2027-01-02T01:00:14+00:00",
+      "source": "SCMP",
+      "categories": [
+        "Hong Kong",
+        "News"
+      ]
+    },
     {
       "id": "da0044cd86954606d197fe4230eee7240e27ee641780496cf1182686a493bbc4",
       "title": "Littler to face Humphries in huge semi-final clash",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "description": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
       "published_at": "2027-01-02T00:03:42+00:00",
       "source": "BBC",
       "categories": [
@@ -119,6 +709,18 @@
       "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
       "url": "https://www.channelnewsasia.com/world/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-6746186",
       "description": "US President Donald Trump says new military strikes against Iran come after its “increasingly brazen conduct in recent months”.",
+      "published_at": "2027-01-01T22:48:00+00:00",
+      "source": "CNA",
+      "categories": [
+        "Latest News",
+        "World"
+      ]
+    },
+    {
+      "id": "5d8f0d5602c45efd0062c7743bfe91efd0221de4acb2c798ab27106b4ca7cb25",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
+      "description": "US President Donald Trump said that the strikes on Iran were not finished \"by a long shot\".",
       "published_at": "2027-01-01T22:48:00+00:00",
       "source": "CNA",
       "categories": [
@@ -522,6 +1124,17 @@
       ]
     },
     {
+      "id": "f9b4a2b8eeebedda4d45ce0dba4800cdfc10a2fb0196a110f09becddeb50e656",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "published_at": "2027-01-01T17:37:50+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
       "id": "b6d39ad8992290cfbc33877b5810f979fb223e84d3a950405cc4ada6f3884b8d",
       "title": "New Year's Day baby brings new light to celebrations",
       "url": "https://www.bbc.co.uk/news/articles/cw2001gjy6kjo?at_medium=RSS&at_campaign=rss",
@@ -590,6 +1203,17 @@
     },
     {
       "id": "c5ed872075fec22088b907976d32d6d74813cef8d501275ca35a549b2cc7b2bf",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "published_at": "2027-01-01T17:12:38+00:00",
+      "source": "BBC",
+      "categories": [
+        "World"
+      ]
+    },
+    {
+      "id": "af7707a675699d8cb3b5564feebd716ddcf66a12c49c12f063ca59f9cc03a2dd",
       "title": "Inside Havana shipyard targeted by US strikes",
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
       "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
@@ -706,7 +1330,7 @@
       "id": "f720395873830ebbb578b31fc5c89e1675bc9a8ab38b867caaac5bb4d43ef3d2",
       "title": "Anderson & Soutar both falter in world quarter-finals",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "description": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "description": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
       "published_at": "2027-01-01T16:12:40+00:00",
       "source": "BBC",
       "categories": [
@@ -1518,7 +2142,7 @@
       "id": "6ecffe4210e70ee1659f6d364cda0933a0e33b409274aded76441284d26843dc",
       "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "description": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
       "published_at": "2027-01-01T10:15:18+00:00",
       "source": "BBC",
       "categories": [
@@ -2278,6 +2902,17 @@
       ]
     },
     {
+      "id": "5861464a69d4f99d33a795fe0a747f4de501e25ed15f49cb29bed60f150e0e7c",
+      "title": "Three women's breast cancer journeys at different ages",
+      "url": "https://www.bbc.co.uk/news/articles/c615ejvg8251o?at_medium=RSS&at_campaign=rss",
+      "description": "Women who have all been diagnosed at different stages of life share their stories.",
+      "published_at": "2027-01-01T06:28:31+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
       "id": "3bbae123d54e14e8a68066556cd211594664fda9413d12bcd7098c267ac9e64c",
       "title": "What do teens think about UK plan for smoke-free generation",
       "url": "https://www.bbc.co.uk/news/videos/c6vg22dqe8eyo?at_medium=RSS&at_campaign=rss",
@@ -2367,6 +3002,17 @@
       ]
     },
     {
+      "id": "02937f56ec5f6930c8cc2c18c59f4e9754dc2ee6a384c3371d1e8e15f44c9f76",
+      "title": "'Some of us wouldn't leave the house without our rural walking group'",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrrjxz535o?at_medium=RSS&at_campaign=rss",
+      "description": "A walking group in county Tyrone is helping to to tackle rural isolation and loneliness.",
+      "published_at": "2027-01-01T06:11:03+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "2a72289cbbea50c207549f23f8f9fc1f8f35bbdc54df363a800f62a9424f08ba",
       "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
       "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
@@ -2402,6 +3048,17 @@
       ]
     },
     {
+      "id": "e7b0530f9f6457a62a05fd7e5f420d84e1a3d604f77e7e181132547c4f3f557b",
+      "title": "A lost industry and passion knitted together on an island",
+      "url": "https://www.bbc.co.uk/news/articles/cw7vv5q3qg9lo?at_medium=RSS&at_campaign=rss",
+      "description": "Ulster University students are helping to showcase Rathlin wool as \"agricultural waste\" from the island is used in their work.",
+      "published_at": "2027-01-01T06:08:51+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "d1ec0c1a96b3c28e27fb6893908937c3df6b554dc722d5325b0fe45a9b72f32c",
       "title": "From Drumcree to the budget: What will help parties in the 2027 elections?",
       "url": "https://www.bbc.co.uk/news/articles/cv2dd4nwj4nko?at_medium=RSS&at_campaign=rss",
@@ -2414,6 +3071,17 @@
     },
     {
       "id": "7bb23544da41a95ddaf2daef7a0eb39af71f663315c051a6e8a32a3428921fd0",
+      "title": "From Drumcree to the budget: What will help parties in the 2027 elections?",
+      "url": "https://www.bbc.co.uk/news/articles/cv2dd4nwj4nko?at_medium=RSS&at_campaign=rss",
+      "description": "After months of political baiting, we've now entered the final stretch with just 125 days until voters go to the polls.",
+      "published_at": "2027-01-01T06:04:20+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "eff958ede2fed070eb2dc3b4039b2a8ae119eb2f40d26672852f90ac9d9803cc",
       "title": "From Drumcree to the budget: What will help parties in the 2027 elections?",
       "url": "https://www.bbc.co.uk/news/articles/cv2dd4nwj4nko?at_medium=RSS&at_campaign=rss",
       "description": "After months of political baiting, we've now entered the final stretch with just 125 days until voters go to the polls.",
@@ -2968,8 +3636,30 @@
       ]
     },
     {
+      "id": "fb700650712f0b873d9cc3928adc129840f73b7ebe72753f44845dce40264a32",
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "description": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+      "published_at": "2027-01-01T00:03:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
+      ]
+    },
+    {
       "id": "2bdb157529cc178d4982880675bf2868b0da61948ac07c0c567eca9e61ec71a2",
       "title": "Tobacco ban begins for younger generation but vaping concerns remain",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg0ll4wyko?at_medium=RSS&at_campaign=rss",
+      "description": "Health Minister Robbie Butler has described the new legislation as a \"bold and historic public health measure\".",
+      "published_at": "2027-01-01T00:01:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "55a856811ab3ebf72eca783b261e2b232bebb29a9c8ee2a67485adbc5cf3ee59",
+      "title": "Lifelong smoking ban for under-18s begins but vaping concerns remain",
       "url": "https://www.bbc.co.uk/news/articles/crvgg0ll4wyko?at_medium=RSS&at_campaign=rss",
       "description": "Health Minister Robbie Butler has described the new legislation as a \"bold and historic public health measure\".",
       "published_at": "2027-01-01T00:01:54+00:00",
@@ -4066,6 +4756,17 @@
     },
     {
       "id": "f2d13c321dbbfa3bcf0f7f946cf8213d0ffbb269ab89b3a01c5fbfe4ed6d9e49",
+      "title": "Derry City and Waterford legend McGeough dies at 83",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rr5jl45qjo?at_medium=RSS&at_campaign=rss",
+      "description": "Waterford and Derry City legend Jimmy McGeough has passed away aged 83.",
+      "published_at": "2026-12-31T16:12:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "b3ed110c3158518df4f85458551d11553f05e19db871f878cbf9155a72d141ef",
       "title": "Derry City and Waterford legend McGeough dies at 83",
       "url": "https://www.bbc.co.uk/sport/football/articles/c60rr5jl45qjo?at_medium=RSS&at_campaign=rss",
       "description": "Waterford and Derry City legend Jimmy McGeough has passed away aged 83.",
@@ -6179,6 +6880,17 @@
       ]
     },
     {
+      "id": "08f6804995a025e441b52985492910769f262f2f9203bd2e6c386a89a0e0d8a8",
+      "title": "The handbags offering hope to domestic abuse survivors",
+      "url": "https://www.bbc.co.uk/news/articles/cm20vw0dwvq7o?at_medium=RSS&at_campaign=rss",
+      "description": "Women fleeing domestic abuse often leave with nothing but an initiative in County Fermanagh is aiming to arm them with hope.",
+      "published_at": "2026-12-31T06:48:39+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "1f29315975337856bd6fb7dad3c43f17b53126fe5646b2fdc2bb4bdc7619512e",
       "title": "Scotland's papers: Warship sabotage fear and cancer patient 'failure'",
       "url": "https://www.bbc.co.uk/news/articles/c5n44wmy28l9o?at_medium=RSS&at_campaign=rss",
@@ -6602,6 +7314,17 @@
       "source": "BBC",
       "categories": [
         "Scotland"
+      ]
+    },
+    {
+      "id": "1a3656195e513cd53b15b904ffa8c7c4c735b40a215383bec78a10fab078a12f",
+      "title": "Dumfries lorry driver's debut country single delivers chart success",
+      "url": "https://www.bbc.co.uk/news/articles/cm366w6x3pr7o?at_medium=RSS&at_campaign=rss",
+      "description": "Dumfries musician Ben Clements has released a debut single which is charting higher than artists including Sia and Kate Bush on iTunes.",
+      "published_at": "2026-12-31T06:06:20+00:00",
+      "source": "BBC",
+      "categories": [
+        "UK"
       ]
     },
     {
@@ -7626,6 +8349,17 @@
     },
     {
       "id": "ecbac1afe978477506c187d1adde2bb5cfaaba0ddf745156c3f4e60aa7c41283",
+      "title": "From Airpods to zombies: The political A to Z of Northern Ireland in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqpvv20xl97no?at_medium=RSS&at_campaign=rss",
+      "description": "BBC NI political correspondent Gareth Gordon looks at the political year that was in Northern Ireland.",
+      "published_at": "2026-12-30T23:58:21+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "b4c026396ee42f024d61cd913db16b65fcf9a12297431bb56805f28f3aaa9e43",
       "title": "From Airpods to zombies: The political A to Z of Northern Ireland in 2026",
       "url": "https://www.bbc.co.uk/news/articles/cqpvv20xl97no?at_medium=RSS&at_campaign=rss",
       "description": "BBC NI political correspondent Gareth Gordon looks at the political year that was in Northern Ireland.",
@@ -8805,6 +9539,17 @@
       "source": "CNA",
       "categories": [
         "World"
+      ]
+    },
+    {
+      "id": "dd50ee8a665aa4b238a5f41a428458fea1e738d70b21e291ae8326b40611e296",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "published_at": "2026-12-30T17:50:01+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
       ]
     },
     {
@@ -10424,6 +11169,17 @@
       ]
     },
     {
+      "id": "c4a7db70ca8aa82392220fa66930c754e4ae7db27ce3573fe77ad5e7a414402f",
+      "title": "New chapter for women-centred book group after grant success",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqvwpejqvo?at_medium=RSS&at_campaign=rss",
+      "description": "A Belfast reading programme is among 10 UK projects awarded funding to promote literature.",
+      "published_at": "2026-12-30T10:53:08+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "ddf5bb31d696cc207ec591567d3808ffe68e3d02c52221492f9a7cfff503d385",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
@@ -11430,6 +12186,17 @@
     },
     {
       "id": "f612db19d0d9ee81ecd2d81010e24418c9dc0381a185232c34f6cda95e75e4c9",
+      "title": "Blue Lights shift is over, now it's D-Notice for NI screenwriter",
+      "url": "https://www.bbc.co.uk/news/articles/cw24430dvynqo?at_medium=RSS&at_campaign=rss",
+      "description": "Blue Lights co-creator Declan Lawn spoke to BBC Talkback in a wide-ranging interview looking back, and forward, across his career in screenwriting.",
+      "published_at": "2026-12-30T06:42:51+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "349bd794e058964aaa93c6fa32fa352234d699d63235be02a0b34915ff531648",
       "title": "Blue Lights shift is over, now it's D-Notice for NI screenwriter",
       "url": "https://www.bbc.co.uk/news/articles/cw24430dvynqo?at_medium=RSS&at_campaign=rss",
       "description": "Blue Lights co-creator Declan Lawn spoke to BBC Talkback in a wide-ranging interview looking back, and forward, across his career in screenwriting.",
@@ -12633,7 +13400,19 @@
       "categories": [
         "Education & Family",
         "Northern Ireland",
+        "Politics",
         "UK"
+      ]
+    },
+    {
+      "id": "7ce44f1436d0bbef23cba85f49cb84c958d74bdb56f561ce3f02c0cdf8e3ae95",
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "description": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "published_at": "2026-12-30T01:20:21+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
       ]
     },
     {
@@ -13342,6 +14121,17 @@
     },
     {
       "id": "78de9cda4c41f2242fd5c2e2a4a7a53eeca7f5b7420c9018f103070c50fd3cd3",
+      "title": "James McClean announces retirement from professional football",
+      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
+      "description": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+      "published_at": "2026-12-29T20:36:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "94af19fccf08f79591b5102ca846331ac0c981bcffa489c243a51fee4a2d275a",
       "title": "James McClean announces retirement from professional football",
       "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss",
       "description": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
@@ -14447,6 +15237,17 @@
       ]
     },
     {
+      "id": "4816b3f834e05482196fd4fd4d33c3ace3901f1fc428f9f6672c6fd20faaf103",
+      "title": "They told me I'd be dead in three months - a year later, I'll be watching my play in Belfast",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww1rv2evzo?at_medium=RSS&at_campaign=rss",
+      "description": "Gary Mitchell was diagnosed with stage four renal cancer in 2025 and did not expect to see this Christmas.",
+      "published_at": "2026-12-29T14:36:57+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "2d466eb37b34ee8264768aee4eb04bd30347d6232085e0004097ee0bc9cc30b4",
       "title": "Dyn 59 oed wedi marw yn dilyn gwrthdrawiad yng Ngwynedd",
       "url": "https://www.bbc.co.uk/cymrufyw/erthyglau/cj5yy4q4v7glo?at_medium=RSS&at_campaign=rss",
@@ -15391,6 +16192,17 @@
       ]
     },
     {
+      "id": "b7b42c721d4621349c809d5713cda16e7851e8da2314d8d687c79c6615eaa04c",
+      "title": "Police step up patrols after scramblers incident",
+      "url": "https://www.bbc.co.uk/news/articles/c65yy089gg70o?at_medium=RSS&at_campaign=rss",
+      "description": "Police say up to 15 young people, some with their faces covered, drove scramblers and e-bikes in the Galliagh estate on Sunday.",
+      "published_at": "2026-12-29T10:24:49+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "9b5cc5cd4e911c6e127d297e1192a3b11797735043a6f2cf3558c2b8515e14ef",
       "title": "Donkey stuck up to his shoulders in mud rescued",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvqv52007o?at_medium=RSS&at_campaign=rss",
@@ -16293,6 +17105,17 @@
     },
     {
       "id": "ad2ab7f06a28c276f191549944a946b08a90cbbb9f805cd7272148c2c8de8a1b",
+      "title": "Step inside Northern Ireland's 'most haunted' mansion - without leaving your sofa",
+      "url": "https://www.bbc.co.uk/news/articles/cw99ezp1le39o?at_medium=RSS&at_campaign=rss",
+      "description": "A teenager from Larne has created a \"digital twin\" of a reputedly haunted house.",
+      "published_at": "2026-12-29T06:32:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "4b1c8d056e7f23805ad5e4f97a7a667c6650ca12854d0bcb60ee01ef74f46e98",
       "title": "Step inside Northern Ireland's 'most haunted' mansion - without leaving your sofa",
       "url": "https://www.bbc.co.uk/news/articles/cw99ezp1le39o?at_medium=RSS&at_campaign=rss",
       "description": "A teenager from Larne has created a \"digital twin\" of a reputedly haunted house.",
@@ -17515,6 +18338,17 @@
     {
       "id": "890d4efeff20c9fb57e2d380191ea973a3ba5e054d7b44e4c0bb84fdcbf9a405",
       "title": "Second seed Van Veen out after superb Gurney comeback",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+      "description": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+      "published_at": "2026-12-28T23:10:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "af79108bbc7405183f0da2e5f1225d81651af81c74e23ef2f082037c385c0d57",
+      "title": "Gurney's superb comeback knocks out second seed Van Veen",
       "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
       "description": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
       "published_at": "2026-12-28T23:10:35+00:00",
@@ -19014,6 +19848,17 @@
     },
     {
       "id": "0847ff827c409eb0bba073e96a7ee195cc96d10fef5dc3bc1b91a6e66d0ef245",
+      "title": "Man in hospital after being shot in the back in attempted murder",
+      "url": "https://www.bbc.co.uk/news/articles/crkggx3q4zy2o?at_medium=RSS&at_campaign=rss",
+      "description": "The man was found in Loughanhill Park in Ballysally in Coleraine with a gunshot wound to his back.",
+      "published_at": "2026-12-28T13:11:21+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "0438f1538df3f82d4666435d7d58b13e3e87d97e096599d029006451d9ad2cd4",
       "title": "Man in hospital after being shot in the back in attempted murder",
       "url": "https://www.bbc.co.uk/news/articles/crkggx3q4zy2o?at_medium=RSS&at_campaign=rss",
       "description": "The man was found in Loughanhill Park in Ballysally in Coleraine with a gunshot wound to his back.",
@@ -21454,6 +22299,17 @@
       ]
     },
     {
+      "id": "979df340bc4719e88e8ec646f885d19323e07c498199e4a0d56a402ab19f30cb",
+      "title": "Man charged after fatal shooting in the Republic of Ireland",
+      "url": "https://www.bbc.co.uk/news/articles/cmn88y3e767yo?at_medium=RSS&at_campaign=rss",
+      "description": "Gardaí say a man aged in his 50s was charged in relation to the incident which occurred at a property in Athy, County Kildare.",
+      "published_at": "2026-12-27T22:30:35+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "e480cf92772aa8432e98a05d2f87b0ecb2e408f1effde4b33794b35bfbceece4",
       "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
       "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
@@ -22009,6 +22865,17 @@
     },
     {
       "id": "d4d40f2bf4c0169711b06618ce02dcc987c6b482418d19fee9a198e9da85b81e",
+      "title": "'No basis' for border poll, reiterate UK officials, as Irish plans continue",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+      "description": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+      "published_at": "2026-12-27T18:22:24+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "e92c9352f05864f4f6d6be166ba5d1b454877bcfd49fc2b8516199fa7455c626",
       "title": "'No basis' for border poll, reiterate UK officials, as Irish plans continue",
       "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
       "description": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
@@ -24809,6 +25676,17 @@
     },
     {
       "id": "c10f25bfdda15ccb1892f1fe68544dcc1bc602c5672f0704ba41245e3a8de135",
+      "title": "Man dies following shooting in Republic of Ireland",
+      "url": "https://www.bbc.co.uk/news/articles/cqwyyx8m19x0o?at_medium=RSS&at_campaign=rss",
+      "description": "A man his 50s was arrested at the scene.",
+      "published_at": "2026-12-26T21:19:22+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "691a9345f0b1a9ad5a865e5a61183d118e7872779c9ca030cb856f55a2cc113f",
       "title": "Man dies following shooting in Republic of Ireland",
       "url": "https://www.bbc.co.uk/news/articles/cqwyyx8m19x0o?at_medium=RSS&at_campaign=rss",
       "description": "A man his 50s was arrested at the scene.",
@@ -30394,6 +31272,17 @@
       ]
     },
     {
+      "id": "5372c5f2f924e6f913383ccf12ba0b3ff1b7129aa1a59b6da2a4b0bb8e61523d",
+      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "description": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+      "published_at": "2026-12-24T21:31:04+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "547e7baacf3306224d2682446449f96bbb1e9cb188a10264ee2c817239280abf",
       "title": "Trump says weighing whether Cuba military action necessary",
       "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
@@ -31641,7 +32530,29 @@
       ]
     },
     {
+      "id": "3b86569da2c74e2a2fa93ef232354a38da39cf1f6f5c9ec79d63a4c581919603",
+      "title": "Man in court after arson attack that killed five",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v02k7w5o?at_medium=RSS&at_campaign=rss",
+      "description": "Brandon Morrissey was arrested on Sunday after crossing the border from Northern Ireland.",
+      "published_at": "2026-12-24T13:47:09+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "450d2af6bfbde4eb48213d04fb5c0f1cf53e09d58089f1dd0b65645be1489c7a",
+      "title": "Theft of billboard 'sinister and deliberate'",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxyr24wvxo?at_medium=RSS&at_campaign=rss",
+      "description": "The police say five people were involved in the theft in the Fountain estate in Londonderry early on Thursday.",
+      "published_at": "2026-12-24T13:43:54+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "3458d594bcabf1adb974fdca864a318eb8c972a92b854b2deb02ed5878ce3751",
       "title": "Theft of billboard 'sinister and deliberate'",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxyr24wvxo?at_medium=RSS&at_campaign=rss",
       "description": "The police say five people were involved in the theft in the Fountain estate in Londonderry early on Thursday.",
@@ -35390,6 +36301,17 @@
       ]
     },
     {
+      "id": "601582018c706a159bd1d72fa9f87cb171b3d26d1194efabfadf863fd9f43604",
+      "title": "Constitutionality of Triple lock bill to be examined by Irish Supreme Court",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkdkg7we2o?at_medium=RSS&at_campaign=rss",
+      "description": "The Irish supreme court will have 60 days to rule on whether or not the legislation is constitutional.",
+      "published_at": "2026-12-23T21:48:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "4102f2136e6bfd06d780630fca6bcb7ff9d466b8bf4abec493318c71d2dc869a",
       "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
       "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
@@ -36800,6 +37722,17 @@
     },
     {
       "id": "31508d99f985a9cfe250c922b4190a1439bfc016ce6304b0405d757e89169d1f",
+      "title": "Love for those who died in house fire 'cannot be destroyed'",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss",
+      "description": "Patrick Maguire, his partner Torrie Canning and brother-in-law Matt Thomas died in a fire in Derry on Saturday.",
+      "published_at": "2026-12-23T13:55:29+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "125d64463dcc8daa49b6b808365397cd1baa2c2ab966fefd31f9e415ded4f7e7",
       "title": "Love for those who died in house fire 'cannot be destroyed'",
       "url": "https://www.bbc.co.uk/news/articles/c6lyylr17nn2o?at_medium=RSS&at_campaign=rss",
       "description": "Patrick Maguire, his partner Torrie Canning and brother-in-law Matt Thomas died in a fire in Derry on Saturday.",
@@ -41884,6 +42817,17 @@
     },
     {
       "id": "e51c6f7871db969b82d0fa76a77b8676f3f791e06c1e795c4e7d561d794f8957",
+      "title": "In Case You Missed It",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m003724d?at_medium=RSS&at_campaign=rss",
+      "description": "The Drumcree parade dispute has returned to the headlines after 30 years.",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "95f6257ee771f266011e71b34680ad2cbf95627c779ddb0f5d261cb8a2af6f51",
       "title": "In Case You Missed It",
       "url": "https://www.bbc.co.uk/iplayer/episode/m003724d?at_medium=RSS&at_campaign=rss",
       "description": "The Drumcree parade dispute has returned to the headlines after 30 years.",
@@ -67331,6 +68275,17 @@
       ]
     },
     {
+      "id": "94c644040c425f3bed18ffcad7a66d8ada3faaa86a42f17b75894b468e5e9278",
+      "title": "BBC Newsline signed summary",
+      "url": "https://www.bbc.co.uk/news/videos/ckdd22kyq81o?at_medium=RSS&at_campaign=rss",
+      "description": "A signed summary of BBC Newsline.",
+      "published_at": "2026-12-17T13:15:03+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
       "id": "ca1b6c6dff7a42999eb75451806ac92fc205d3db3ad7ffcdcc73948408a10334",
       "title": "Fly-tippers dump 400 tonnes of waste in woodland",
       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro?at_medium=RSS&at_campaign=rss",
@@ -72642,6 +73597,17 @@
     },
     {
       "id": "5278fe66b57492db8d7f627d60fbb636ad08105324a32aca599ccbec150a7ccf",
+      "title": "Red Lines",
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptltlw?at_medium=RSS&at_campaign=rss",
+      "description": "Mark Carruthers and guests look back on a memorable 2026 in the world of politics.",
+      "published_at": "2026-12-16T17:21:00+00:00",
+      "source": "BBC",
+      "categories": [
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "6bcd39861be60f91032bb5feadf9e7d6f293a40d2ab3c20e9b258a5a42115c3b",
       "title": "Red Lines",
       "url": "https://www.bbc.co.uk/sounds/play/p0ptltlw?at_medium=RSS&at_campaign=rss",
       "description": "Mark Carruthers and guests look back on a memorable 2026 in the world of politics.",
@@ -137167,902 +138133,6 @@
       "url": "https://www.channelnewsasia.com/asia/vietnam-singapore-industrial-park-vsip-factory-manufacturing-6601731",
       "description": "From a single industrial park in 1996 to more than 30 projects across Vietnam today, the Vietnam-Singapore Industrial Park network has attracted over US$32 billion in investments.",
       "published_at": "2026-12-03T07:30:14+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia"
-      ]
-    },
-    {
-      "id": "1c0a0919f5b6742671ca30a27016a7b9de522a68e34cbaaf54143e985cb5f45c",
-      "title": "Mumbai steps up fight against plastic pollution with plans for more waste interceptors",
-      "url": "https://www.channelnewsasia.com/asia/mumbai-fight-plastic-pollution-plans-waste-interceptors-6601656",
-      "description": "Around 5,000 tonnes of plastic waste flow from Mumbai into the sea each year, according to environmental group The Ocean Cleanup.",
-      "published_at": "2026-12-03T07:28:20+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia"
-      ]
-    },
-    {
-      "id": "e1859d3f8d116e77f70525ebb7824b7308fdf0b3744d0ad9539d0e3a535c096c",
-      "title": "West Kowloon venue to remove all artificial turf after green powder stains concertgoers",
-      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376703/west-kowloon-arts-hub-chiefs-demand-probe-after-concertgoers-complain-about-green-powder",
-      "description": "The operator of an outdoor concert venue at Hong Kong’s West Kowloon arts hub will remove all artificial turf after fans at a show by Canadian band Simple Plan reported green powder staining their shoes and appearing in their nasal mucus. “As the incident is still under investigation, we have decided to arrange for qualified contractors to immediately begin removing all artificial turf at the venue under expert supervision to address concerns,” the operator of AXA Wonderland, an outdoor event...",
-      "published_at": "2026-12-03T07:23:37+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong"
-      ]
-    },
-    {
-      "id": "85771a35e5c2823202fae26cc133ddc52af3e686fb05a525e42bd443261f6d17",
-      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-      "description": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-      "published_at": "2026-12-03T07:15:29+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "3a0ba6f2b4bdfe5ecd5b2639353737af1d45839f28ae00082f9d94c9748efbb9",
-      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-      "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-      "published_at": "2026-12-03T07:12:58+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "7d21d24239908c9eefad5e94cf873aa0516de73a09b08839a575cffa4d208d45",
-      "title": "Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack",
-      "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
-      "description": "A Russian strike on Ukraine's capital Kyiv killed at least 10 people Thursday, the city's Mayor Vitali Klitschko said. Russia shot down some 918 drones fired by Ukraine overnight, the country's defence ministry said, adding that it had targeted two cargo ships it alleged were carrying military equipment to Odesa.",
-      "published_at": "2026-12-03T07:02:53+00:00",
-      "source": "France 24",
-      "categories": [
-        "Europe"
-      ]
-    },
-    {
-      "id": "0e2da597a4f8d8450f60fcd0d79bb1aca4cb0ae3da0c7653c7c162858f1be32a",
-      "title": "Japan boosts counterstrike with harder-to-intercept missiles at Hokkaido base",
-      "url": "https://www.scmp.com/news/asia/east-asia/article/3376683/japan-boosts-counterstrike-harder-intercept-missiles-hokkaido-base",
-      "description": "The defence ministry said on Thursday that long-range missiles with counterstrike capabilities will be deployed at a Ground Self-Defence Force base in Hokkaido on December 11 as Japan strengthens its defences. The deployment of the Type-25 Hyper Velocity Gliding Projectile at Camp Kamifurano comes as the country ramps up its capability to strike enemy bases in self-defence, a major shift within the bounds of its pacifist constitution. The ministry said in a plan released last year that the...",
-      "published_at": "2026-12-03T06:40:07+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia"
-      ]
-    },
-    {
-      "id": "e7cd8ee366320e451efd15bac18aa582790942460e9c2878adb2368a078b1356",
-      "title": "At least 22 taken to hospital after reports of strange smell near Hong Kong schools",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376692/least-9-taken-hospital-after-reports-mystery-smell-near-hong-kong-schools",
-      "description": "At least 22 people have been taken to hospital after reports of an unusual smell near schools in Fanling, but the Fire Services Department has been unable to find its source. Police received a report at 10.24am on Thursday from Rhenish Church Secondary School on Luen Yick Street about a strange odour. Over the next two hours, police and fire services received multiple reports of an odd smell from schools and homes on Luen Yick Street, San Wan Road, Jockey Club Road, Sha Tau Kok Road, Ma Sik Road...",
-      "published_at": "2026-12-03T06:30:41+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong"
-      ]
-    },
-    {
-      "id": "2e62d82620e6d3cd4d94fcab693eab69810d0c4d7995cd07e2b67bd9ee8523f6",
-      "title": "Former RAF base could house 1,700 asylum seekers",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg280el354o?at_medium=RSS&at_campaign=rss",
-      "description": "The government wants to increase capacity at MDP Wethersfield in Essex.",
-      "published_at": "2026-12-03T06:25:13+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics"
-      ]
-    },
-    {
-      "id": "9f9bd9f30a3fa5f49078aa9d07e33d8319743108a3f2294287d791b1ac92e743",
-      "title": "The risks of selling your gold in 'Wild West' market",
-      "url": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
-      "description": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
-      "published_at": "2026-12-03T06:24:57+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "27fa07415f80eb9a56a137aaabe46fcbeac528cbe119f111eb715d806e9a5fe4",
-      "title": "Train knife attack hero 'decided to stand and fight'",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5v2xxdwzo?at_medium=RSS&at_campaign=rss",
-      "description": "Samir Zitouni defends several families as a knifeman storms through a train stabbing passengers.",
-      "published_at": "2026-12-03T06:18:15+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "054e3da94a0e8e694e64d667c2c899ecd6ea8a4e5c62bb703ea6c1074d236a1b",
-      "title": "Hong Kong rises to No 2 destination globally for mainland Chinese investment: report",
-      "url": "https://www.scmp.com/business/china-business/article/3376686/hong-kong-rises-no-2-destination-globally-mainland-chinese-investment-report",
-      "description": "Hong Kong has become the second-most attractive market globally for mainland Chinese investment, climbing from fourth place last year, while Singapore claimed top spot for the second consecutive year, according to a ranking released on Thursday. The Economist Intelligence Unit (EIU), which published the China Going Global Index, attributed Hong Kong’s rise largely to its status as an offshore yuan hub, its sophisticated financial ecosystem and its established links with mainland China. “China’s...",
-      "published_at": "2026-12-03T06:14:02+00:00",
-      "source": "SCMP",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "68dfcc3bd22239af2862574a6034348222514d43cb0b03aac40a8c820e17a7a3",
-      "title": "Magpie gets millions of views after chasing pets, stealing and befriending villagers",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydkky0yn9o?at_medium=RSS&at_campaign=rss",
-      "description": "Bandit likes chasing pets and children, and letting himself into businesses and people's homes.",
-      "published_at": "2026-12-03T06:11:01+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "c180ea56bffc386ff3c629e4e5a5c677fb5705d117581359fd3aacb324108ce2",
-      "title": "Magpie gets millions of views after chasing pets, stealing and befriending villagers",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydkky0yn9o?at_medium=RSS&at_campaign=rss",
-      "description": "Bandit likes chasing pets and children, and letting himself into businesses and people's homes.",
-      "published_at": "2026-12-03T06:11:01+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "ae1275d18a308cfd16a9d8e4f4aee12b4f8d39576ed380e9f6d9b8d1c9a31f3d",
-      "title": "How Agatha Christie's disappearance became her greatest mystery",
-      "url": "https://www.bbc.co.uk/news/articles/cwp83vd0g8j0o?at_medium=RSS&at_campaign=rss",
-      "description": "Novelist Agatha Christie vanished in December 1926 before being found in a Harrogate hotel.",
-      "published_at": "2026-12-03T06:09:04+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "ed1239b0c89f968e6c1eba6672695745a67915b98ad485b5e95c282cb109fc91",
-      "title": "Katie would still be alive if killer had not manipulated courts, family say",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05eerl7nro?at_medium=RSS&at_campaign=rss",
-      "description": "Andrew Burfield murdered Katie Kenyon and buried her in a pre-dug grave in 2022.",
-      "published_at": "2026-12-03T06:08:05+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "59ad1b1129abc196e7956041e7ff97a92087bcf38fae2cca155e2a28fee0929c",
-      "title": "Couple's wedding venue plea over Big Weekend clash",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d9z18wr61o?at_medium=RSS&at_campaign=rss",
-      "description": "Couple Kate and Amir booked their reception in Preston Park at the same time as the Radio 1 event.",
-      "published_at": "2026-12-03T06:06:34+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "e83412a39a9635974d5eceb46af070ad8b4ead8a4b3111bb70c8fa00258b3b0a",
-      "title": "Major tree and hedgerow planting drive to begin",
-      "url": "https://www.bbc.co.uk/news/articles/cmr4ge1zl6w3o?at_medium=RSS&at_campaign=rss",
-      "description": "More than 6,000 trees will be planted as well as a kilometre of new hedgerow and an orchard.",
-      "published_at": "2026-12-03T06:05:09+00:00",
-      "source": "BBC",
-      "categories": [
-        "Science & Environment"
-      ]
-    },
-    {
-      "id": "d281d8bbe811ccc785e188ef70a35e0df4e7643299c9211b0a365521944dd7d8",
-      "title": "Dog found week after bolting from boarding kennels",
-      "url": "https://www.bbc.co.uk/news/articles/ckeq41zeyde2o?at_medium=RSS&at_campaign=rss",
-      "description": "Her owner says she wanted to \"come home immediately\" from holiday after hearing her dog was missing.",
-      "published_at": "2026-12-03T06:04:39+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "33ef654365444b6992425c675c611dc1f6f570782b084db32d1c109269a41f19",
-      "title": "'I thought I was going mad after cancer drugs triggered severe menopausal symptoms'",
-      "url": "https://www.bbc.co.uk/news/articles/cr5ye79enjwgo?at_medium=RSS&at_campaign=rss",
-      "description": "Katie Lighten spent months trying to work out what was causing her symptoms.",
-      "published_at": "2026-12-03T06:00:53+00:00",
-      "source": "BBC",
-      "categories": [
-        "England"
-      ]
-    },
-    {
-      "id": "6ea2cf2fc2181288eed89a0dc89491877197b5bedf7c439a28603e3a1af5a4ff",
-      "title": "EU and US revive China talks with roles reversed under Trump",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump",
-      "description": "Officials from the United States and European Union will meet in Brussels on Thursday for their first official talks on China for more than two years, against a geopolitical backdrop that could hardly be more different from when they last convened. On the heels of a trilateral meeting of the US, Chinese and Russian leaders in Shenzhen last month, Europe now worries that Washington is growing closer to Moscow in the war on Ukraine and frets over whether it will renew its designs on the Danish...",
-      "published_at": "2026-12-03T06:00:12+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China"
-      ]
-    },
-    {
-      "id": "e140881c546cabc3fb18292892f23b3634580ec116ddaad5c9b1e9b7f2562e2b",
-      "title": "Mayor says naked image claims are 'utter nonsense'",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss",
-      "description": "Luke Campbell, the Reform UK mayor of Hull and East Yorkshire, has faced calls to step down.",
-      "published_at": "2026-12-03T05:59:33+00:00",
-      "source": "BBC",
-      "categories": [
-        "Politics"
-      ]
-    },
-    {
-      "id": "6b7f95dae44308616776b57bf0a2bd5325fdba3c8b522d70bf002b744ac2bd9a",
-      "title": "16-year-old student among 7 arrested over HK$12m Rolex robbery at knifepoint",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376681/16-year-old-student-among-7-arrested-over-hk12m-rolex-robbery-knifepoint",
-      "description": "Hong Kong police have arrested seven males, including a 16-year-old student, over the daylight knifepoint robbery of more than 200 Rolex watches. The suspects, aged between 16 and 45, were arrested on suspicion of robbery and assisting offenders after an investigation by the Kowloon West regional crime unit, Superintendent Billy Ching Chi-yan said. Police said some of the suspects fled to mainland China after the robbery but were intercepted with the help of mainland law enforcement authorities,...",
-      "published_at": "2026-12-03T05:42:06+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "2a3564d99ad26b90a31fb76b074a6bbfc6428c1659e93eb8ab50c08868cf40cf",
-      "title": "Promise of high pay pulls some rescued Malaysians back into scam hubs",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376679/promise-high-pay-pulls-some-rescued-malaysians-back-scam-hubs",
-      "description": "Lucrative pay continues to draw some Malaysians to overseas scam syndicates despite having been rescued two or three times, according to Foreign Minister Mohamad Hasan. Mohamad said police were now interviewing Malaysians brought home to establish whether they had fallen victim to job scams or had knowingly gone abroad to work for the syndicates. “We cannot simply assume that all of them have been cheated. There have been two or three cases where police found that they had gone there voluntarily...",
-      "published_at": "2026-12-03T05:39:51+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "c0520f803cdf82166cd04d6424d96ed336c24718c80c0508887c8cc0f4b32d36",
-      "title": "‘Betrayal against country’: Malaysia Education Minister condemns exam paper leak affecting over 420,000 students",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-exam-paper-leak-students-retake-6601281",
-      "description": "Affected students will have to retake five national examination papers in January next year.",
-      "published_at": "2026-12-03T05:39:08+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "1f0c4b15b8681f98b1f2309b9b52659288d8f4ef97218021bc3ca1bbda206c35",
-      "title": "Pokemon card reseller admits cheating buyers and seller of over S$450,000",
-      "url": "https://www.channelnewsasia.com/singapore/pokemon-card-reseller-cheat-450000-6601396",
-      "description": "Toh Wei Yang originally ran a legitimate business reselling Pokemon cards on Carousell, but began cheating buyers after running into financial problems.",
-      "published_at": "2026-12-03T05:38:04+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "0131cbda3311734fdd293fcf325c30f9cc224169c9e2ca133130a7fddc81cd59",
-      "title": "The English lock who now chairs Wales' players body",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxj05e0r2rzlo?at_medium=RSS&at_campaign=rss",
-      "description": "New Welsh Rugby Players Association chair Josh McNally says he wants the organisation to adopt a proactive approach in the future of Welsh rugby.",
-      "published_at": "2026-12-03T05:37:30+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "f05adb75f43d64be6f0cd719845ba35edef86a89aa621ec1bb8cd8244eff10a2",
-      "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
-      "url": "https://www.channelnewsasia.com/business/us-tech-companies-tell-organizations-migrate-advanced-encryption-soon-possible-6601501",
-      "description": "",
-      "published_at": "2026-12-03T05:28:29+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "422d68aa6bf8c398506a486b6d2a6df877e8cc489bc9dfc30e0e336955af2630",
-      "title": "Is losing leads a reason for concern at Newport?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckg5rmnp204no?at_medium=RSS&at_campaign=rss",
-      "description": "Newport County have dropped four points from winning positions in their last four matches, should Hayden Mullins be concerned?",
-      "published_at": "2026-12-03T05:23:19+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "1bd6c480fa7899362f95b5702b55fc01a272b4c135f208ddf777fb66a49315c0",
-      "title": "Former district councillor Chu Kong-wai fined for promoting MPF retirement plans",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376675/former-district-councillor-chu-kong-wai-fined-promoting-mpf-retirement-plans",
-      "description": "Former Hong Kong district councillor Chu Kong-wai has been fined HK$6,000 (US$766) for promoting retirement plans under the city’s Mandatory Provident Fund (MPF) pension scheme without a proper licence. Chu, 49, pleaded guilty at Kwun Tong Court on Thursday to breaching a “prohibition against carrying on regulated activities” under the Mandatory Provident Fund Schemes Ordinance – the first prosecution of its kind. He was charged with inviting the public to make a material decision on whether to...",
-      "published_at": "2026-12-03T05:22:07+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "b0d0e97c0a684fc4239507cc25d82a3a52152728253150dcc96c53139185cf9b",
-      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "description": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-      "published_at": "2026-12-03T05:14:35+00:00",
-      "source": "BBC",
-      "categories": [
-        "Business",
-        "Technology"
-      ]
-    },
-    {
-      "id": "37af4493b20682e55d1e305be776615d969b214479ae7f36384e2e57000fe1c0",
-      "title": "Euros heartbreak and saving lives - O'Sullivan-Jones' return to football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x4k1njnjo?at_medium=RSS&at_campaign=rss",
-      "description": "Wales goalkeeper Laura O'Sullivan-Jones is enjoying football again after her Euro heartbreak and a career change away from football.",
-      "published_at": "2026-12-03T05:08:06+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "e859fd6a01a86b1346c2fde86d219a8ef02a18e0fc98be51278670ba6153e11f",
-      "title": "BTS arrive in Bangkok ahead of 3 sold-out Arirang concerts, share glimpses of their time in Thailand",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-bangkok-arirang-jhope-v-thailand-2026-6601306",
-      "description": "J-Hope and V posted about their time in Thailand ahead of BTS' three sold-out concerts on Dec 3, 5 and 6.",
-      "published_at": "2026-12-03T05:06:16+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "d6000a72dcd879ebff57d643c6ab706716d7893b3dfdfa16e3338e7b4f3407cb",
-      "title": "China’s corruption watchdog investigates former party chief of Hunan and Hainan",
-      "url": "https://www.scmp.com/news/china/politics/article/3376663/chinas-corruption-watchdog-investigates-former-party-chief-hunan-and-hainan",
-      "description": "Shen Xiaoming, a paediatrician-turned-two-time-provincial Communist Party boss, was placed under investigation on Wednesday night, just weeks after stepping down from his post in Hunan province and taking a nominal semi-retirement position at the national legislature. The Central Commission for Discipline Inspection (CCDI) said Shen, 63, now a deputy chairman of the National People’s Congress Social Development Affairs Committee, was suspected of “serious violations of discipline and laws” – an...",
-      "published_at": "2026-12-03T05:00:16+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "b5857d6a30507c11c43412229d7196d52353c7a60fbca99e36e7d6673e1f04a7",
-      "title": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
-      "url": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying",
-      "description": "Chinese mainland investors turned into dip-buyers of Hong Kong stocks in November, cushioning a sell-off spurred by a collapse of the artificial-intelligence trade in the US. Onshore traders bought HK$11.7 billion (US$1.5 billion) of the city’s stocks last month through the cross-border Stock Connect programme, after net selling of HK$28 billion the previous month, according to data provider Wind. Mainland buying helped to absorb the pressure from soured sentiment towards risk assets, helping...",
-      "published_at": "2026-12-03T05:00:11+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "b4176a3cd89919bf900590b7a66d2eb0f4996d61628c77f10af9f170e4b775e7",
-      "title": "Nepal death toll jumps to 3,915 from August flood: Disaster authority",
-      "url": "https://www.channelnewsasia.com/asia/nepal-tibet-floods-death-toll-jumps-thousands-missing-6601231",
-      "description": "The absence of death certificates has left many families unable to claim compensation, transfer property or settle other legal matters.",
-      "published_at": "2026-12-03T04:55:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "9a27fbd36532a7739455367377fb7dbe9d5cfd9f1f55dbeecadb9a8bdb1981a5",
-      "title": "Where the Welsh clubs stand ahead of crucial block",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqd0140918z8o?at_medium=RSS&at_campaign=rss",
-      "description": "How Cardiff, Dragons, Ospreys and Scarlets stand going into the second nine-game block of the 2026-27 season.",
-      "published_at": "2026-12-03T04:51:14+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "f61605e58ad56f13a884ddcc116128c43aea4d2cc3d391162aacfe77f59a7816",
-      "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs",
-      "url": "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs",
-      "description": "Chinese memory chip giant ChangXin Memory Technologies (CXMT) is expanding beyond its core business with a planned 900 million yuan (US$135 million) investment in a domestic custom chip designer of edge AI chips, capitalising on surging demand for home-grown artificial intelligence semiconductors amid tightening US export restrictions. A wholly owned investment arm of CXMT would acquire a 20 per cent stake in the custom chip subsidiary of Shanghai-listed ASR Microelectronics, according to an...",
-      "published_at": "2026-12-03T04:48:06+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News"
-      ]
-    },
-    {
-      "id": "68711a08db715f556d275441a7c19948005adbe22b331b075b12b9531ec915ad",
-      "title": "‘Betrayal of trust’: paper leak scandal rocks Malaysia’s SPM exam",
-      "url": "https://www.scmp.com/week-asia/people/article/3376670/betrayal-trust-paper-leak-scandal-rocks-malaysias-spm-exam",
-      "description": "More than 400,000 Malaysian students have been forced to retake six subjects in the national school-leaving examination after three teachers allegedly leaked question papers in a security breach that officials called a “betrayal of trust”. Mathematics, history, biology, business studies, science and physics papers for the Malaysian Certificate of Education (SPM) were compromised in the incident linked to an exam strongroom in the northern state of Perak, affecting 420,828 registered...",
-      "published_at": "2026-12-03T04:42:32+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "c03c9629c87cc8a357d9bc33fc35565a166cf5a85f86f4e09086586cb73465dd",
-      "title": "Ospreys announce Zeta-Jones and Prince Albert as patrons",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c820qgd464v5o?at_medium=RSS&at_campaign=rss",
-      "description": "West Wales region launch Ospreys International, with film star Catherine Zeta-Jones and Prince Albert II of Monaco as patrons.",
-      "published_at": "2026-12-03T04:32:39+00:00",
-      "source": "BBC",
-      "categories": [
-        "Wales"
-      ]
-    },
-    {
-      "id": "6d72c532ae07443ec4f37b5e6aa0605dbc27dad1046b861a87cbae5ba800bacc",
-      "title": "‘These boys are like sons’: The women who really run Japan’s sumo finally speak",
-      "url": "https://www.channelnewsasia.com/asia/japan-sumo-wrestlers-okamisan-women-stables-tradition-6601201",
-      "description": "In a series of rare interviews, several okamisan and the wrestlers they have looked after lift the veil on Japan's scandal-hit traditional sport's painful adaptation to modernity.",
-      "published_at": "2026-12-03T04:26:06+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "ab5a1c9bafb3f3d11cb4cc6af9be4113f25f9a93228a613cf1c39242441eccb0",
-      "title": "Hong Kong hawker officers who abused leave may be suspended, with new rules on the cards",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376667/hong-kong-hawker-officers-who-abused-leave-may-be-suspended-new-rules-cards",
-      "description": "Hong Kong’s hygiene authorities may suspend a group of hawker control officers accused of abusing temporary leave for personal activities, while considering rules that will require activity logs and proof of attendance at union events. Albert Yuen Yuk-kin, the director of the Food and Environmental Hygiene Department (FEHD), called the incident “extremely disappointing” on Thursday after a TV programme revealed that a group of hawker control officers had booked hours of temporary leave for a...",
-      "published_at": "2026-12-03T04:25:35+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "c2d25f9cb44db669d7e1bef0a9ce56e6ba3129c19145ea2586947bfc3bee47fb",
-      "title": "Spotify Wrapped's new Audio Twin feature has users searching the internet for their musical soulmates",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/spotify-wrapped-audio-twin-how-find-6601006",
-      "description": "Spotify's latest Wrapped feature anonymously pairs listeners with someone overseas who shares their musical tastes. With no official way to contact their matches, users have taken to social media and even developed their own websites to find them.",
-      "published_at": "2026-12-03T04:14:57+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News"
-      ]
-    },
-    {
-      "id": "2c3a0f9068f53c6f767df354a52b3524a2dfee9e88a90a39476e58f6ec284812",
-      "title": "Philippines’ Sara Duterte tipped to deliver ‘drag-me-to-hell’ speech at impeachment trial",
-      "url": "https://www.scmp.com/week-asia/people/article/3376664/philippines-sara-duterte-tipped-deliver-drag-me-hell-speech-impeachment-trial",
-      "description": "Philippine Vice-President Sara Duterte-Carpio is set to testify on Friday in an impeachment trial that could determine her political fate and drastically alter power dynamics in the country. Analysts believe the 48-year-old daughter of former leader Rodrigo Duterte will use her testimony before a nationwide audience to attack President Ferdinand Marcos Jnr and political allies deemed to have abandoned her. Duterte-Carpio would deliver a “drag-me-to-hell kind of speech”, lawyer and political...",
-      "published_at": "2026-12-03T04:10:18+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "75acffbd1b86f92c1f23a1d6c8515cb10e72ddd23b69413abbca95e6689134a8",
-      "title": "Anthropic, others support US post-quantum encryption guidance",
-      "url": "https://www.channelnewsasia.com/business/anthropic-others-support-us-post-quantum-encryption-guidance-6601261",
-      "description": "",
-      "published_at": "2026-12-03T04:05:39+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "bc3835d2c0d0c8e949defbc17f5076b1f22ae5b82301b83410dbd81dd0f1d60c",
-      "title": "Singapore falls behind on disability inclusion targets in healthcare, point-to-point transport: MSF report",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-disability-enabling-masterplan-trends-report-healthcare-satisfaction-6601011",
-      "description": "The report is meant to provide a \"comprehensive picture of progress\" towards a more inclusive Singapore and is released at the midpoint of the government’s Enabling Masterplan 2030, says MSF.",
-      "published_at": "2026-12-03T04:01:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "f7b0381e451b1ae22f85c9585126c1824d1a21f4beeae66307ae9b3f98f84e02",
-      "title": "Archaeologists find China’s oldest iron scale body armour in Qin Shi Huang’s mausoleum",
-      "url": "https://www.scmp.com/news/china/science/article/3376530/archaeologists-find-chinas-oldest-iron-scale-body-armour-qin-shi-huangs-mausoleum",
-      "description": "When archaeologists sifted through a tomb in the mausoleum of China’s first emperor – guarded in death by his famous terracotta warriors – they found a pile of iron scales on the ground from when the chamber ceiling collapsed. The 800 to 1,200 iron scales – weighing an estimated 10kg (22lbs) in total – were reconstructed into a protective corslet that is now believed to be the earliest complete piece of iron scale body armour found in China. Using surviving legal texts from the Qin dynasty...",
-      "published_at": "2026-12-03T04:00:10+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "2f7177ef8d67eebc8fdef047d6692d6ed731b32c27c307d1de451a0395287148",
-      "title": "Female leaders’ shared vision for more inclusive future champions opportunity and competitiveness",
-      "url": "https://www.scmp.com/native/news/hong-kong/topics/championing-female-leaders/article/3375861/female-leaders-shared-vision-more-inclusive-future-champions-opportunity-and-competitiveness",
-      "description": "How can leaders turn uncertainty into lasting opportunity? At the second Women Chief Executives (WCE) Summit, the answer pointed to investing in people, bringing diverse perspectives into decisions and applying innovation with purpose. Held in November, the summit drew over 450 guests – more than double the attendance of the inaugural gathering last year. Under the theme “Female Voices of Impact and Innovation”, leaders from diverse sectors – from financial services and technology to healthcare,...",
-      "published_at": "2026-12-03T04:00:08+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "15f60d23898e210e6e59c760d22a7630a454e33ec628d2c80d07b4827400ce80",
-      "title": "Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes",
-      "url": "https://www.france24.com/en/middle-east/20261203-live-saudi-arabia-and-houthi-rebels-accuse-each-other-of-missile-strikes",
-      "description": "The US general heading a multinational peacekeeping mission backed by President Donald Trump's Board of Peace said on Thursday that the force would deploy up to 500 personnel, including troops from Morocco, Kosovo and Albania, to an Israeli military-controlled area in Gaza within 60 days. Israel's Foreign Ministry said the force's sole mission would be to disarm Hamas. Follow our liveblog to see how the day's events unfolded.",
-      "published_at": "2026-12-03T03:53:58+00:00",
-      "source": "France 24",
-      "categories": [
-        "Middle East"
-      ]
-    },
-    {
-      "id": "d4a3c84acc1deb8062466643ad1c15b733bdc9fe43617e9f23142095b6b99590",
-      "title": "South Korea's Supreme Court upholds 5-year prison term for former first lady Kim",
-      "url": "https://www.channelnewsasia.com/east-asia/south-koreas-supreme-court-upholds-5-year-prison-term-former-first-lady-kim-6600946",
-      "description": "",
-      "published_at": "2026-12-03T03:52:15+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News"
-      ]
-    },
-    {
-      "id": "99bca4ea9340713891fa51c02f33981bd5f413c605f0433fefd3e7401109a73f",
-      "title": "Nvidia CEO considered hiring suspected Chinese spy for government relations role",
-      "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
-      "description": "Nvidia CEO Jensen Huang considered hiring a woman suspected of being a Chinese spy for a government relations position in China while having an affair with her, a US lawmaker said Wednesday. The revelation emerged during congressional testimony ahead of Huang's public Senate hearing on Thursday.",
-      "published_at": "2026-12-03T03:47:31+00:00",
-      "source": "France 24",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "060d42f5e42e59ff96403aa5f98eb2e36c8b7122935c6931ac2d2c93189b4989",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "description": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "published_at": "2026-12-03T03:46:06+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "1e2833a696aebff29f73ec79128ada3ba8ee4fdba1a9a8d751610ead10c10e7a",
-      "title": "Trump condemns decision to strip John Wayne's name from California airport",
-      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
-      "description": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
-      "published_at": "2026-12-03T03:46:06+00:00",
-      "source": "BBC",
-      "categories": [
-        "Entertainment & Arts",
-        "World"
-      ]
-    },
-    {
-      "id": "da7ec03983ba7a8dd8dd8ebd214f47d2efa5aac5b8462b7311e5c2d8f1f6ec68",
-      "title": "Afghans face deportation from US despite fears for their safety",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
-      "description": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
-      "published_at": "2026-12-03T03:32:31+00:00",
-      "source": "BBC",
-      "categories": [
-        "World"
-      ]
-    },
-    {
-      "id": "5bad6cb93a60e6852dc4f3785196d22cb4959ebf3329a8cf98738ddee9421e58",
-      "title": "TEPCO plans outside majority stake in non-nuclear holding company, Nikkei says",
-      "url": "https://www.channelnewsasia.com/business/tepco-plans-outside-majority-stake-in-non-nuclear-holding-company-nikkei-says-6601096",
-      "description": "",
-      "published_at": "2026-12-03T03:28:34+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "5ebe828d20d7188b11b75d873b8786107ddd0caaf5a79284fe17e5635a7887a9",
-      "title": "Workers' Party 'strongly disagrees' with proposed US tariffs, says CPF scheme for Singaporeans to decide",
-      "url": "https://www.channelnewsasia.com/singapore/workers-party-us-tariffs-reject-disagrees-cpf-6601046",
-      "description": "The opposition party said the proposed tariffs by the US were \"unjustified\" and that they harm ties between both countries.",
-      "published_at": "2026-12-03T03:26:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "2e288bb2681f1bb7051d07e2191d648025eb7e2eae3fabf8a344d2c26b690530",
-      "title": "Man jailed for conspiring to help Lim Tean leave Singapore to avoid imprisonment",
-      "url": "https://www.channelnewsasia.com/singapore/man-admit-conspire-lim-tean-abscond-leave-singapore-6601026",
-      "description": "Lim Tean told an accomplice that he did not wish to serve his jail sentence or face the additional charges against him.",
-      "published_at": "2026-12-03T03:26:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "0572c55057d778bc89847c7c634172961d086b5db0eaa50c3ca31de46226e378",
-      "title": "North Korean leader Kim tours Tianjin before heading home from China state visit",
-      "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-tour-tianjin-china-visit-6600351",
-      "description": "Analysts said Kim Jong Un’s Tianjin itinerary suggests interest in urban planning, living standards, tourism and models for North Korea’s regional development and housing projects.",
-      "published_at": "2026-12-03T03:01:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "c9ddef751034fecd54c2ebf2388340f3cf11117b8635d0e262529d14f3628d83",
-      "title": "'Nothing to hide': US Commerce Secretary to testify on Nvidia",
-      "url": "https://www.channelnewsasia.com/world/us-commerce-secretary-howard-lutnick-nvidia-jensen-huang-6600991",
-      "description": "Howard Lutnick has been accused of ignoring warnings from other government officials about links between Nvidia and Megaspeed, a Singapore-based company suspected of diverting the US group's high-end chips to China.",
-      "published_at": "2026-12-03T02:43:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "dee49469c2bed90d99dbd9f162dc203850954227d30f20d07b6f5746688861da",
-      "title": "Haiti deploys Salvadoran soldiers in push to retake gang-controlled territory",
-      "url": "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory",
-      "description": "Haitian forces joined Salvadoran soldiers on Wednesday in an operation to reclaim Carrefour, a strategic area near Port-au-Prince held by gangs for three years. The deployment comes as Prime Minister Alix Didier Fils-Aimé vows to restore government control, while the reopening of the capital’s main public hospital signals further efforts to recover territory.",
-      "published_at": "2026-12-03T02:38:05+00:00",
-      "source": "France 24",
-      "categories": [
-        "Americas",
-        "World"
-      ]
-    },
-    {
-      "id": "59ab98c7f9c119b72a595c2cdc7fa35008014ac9a05e4d6ccc9e46835ef16bde",
-      "title": "Harry Potter pop-up opens at Jewel Changi Airport with collectibles and photo opportunities",
-      "url": "https://www.channelnewsasia.com/lifestyle/living/harry-potter-pop-up-jewel-mahou-dokoro-6600066",
-      "description": "Japanese specialty store Mahou Dokoro makes its Singapore debut with Harry Potter and Fantastic Beasts merchandise and a Platform 9¾ photo spot. It'll be up until Feb 28, 2027,",
-      "published_at": "2026-12-03T02:29:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "eb4a58580d480e2d986bae39ed3f74660a9148e30e162758e2cee059ddc319ae",
-      "title": "Chinese recycler who has never flown dismantles retired Airbus to learn aircraft structure",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376650/chinese-recycler-who-has-never-flown-dismantles-retired-airbus-learn-aircraft-structure",
-      "description": "A Chinese waste recycler has attracted heated discussion after posting a video of himself dismantling a passenger aircraft. Pan Feng, 31, from Hubei province in central China, went viral after a video recently showed him recycling an Airbus A300. The owner of a waste-disposal company bought the aircraft’s fuselage from a client, who had purchased it earlier this year through a judicial auction platform. Other qualified companies had already recycled key parts, including the engines and landing...",
-      "published_at": "2026-12-03T02:27:10+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News"
-      ]
-    },
-    {
-      "id": "05cf3fd09640cc2f3cd56ac38a4db1e70f8b11238b4911a0d62bcad4d89bbf48",
-      "title": "US lawmaker says Nvidia chief explored job for Alice Huang",
-      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-explored-job-alice-huang-tim-teter-testimony-6600941",
-      "description": "Jensen Huang considered hiring Alice Huang, the woman he was having an affair with, for an Nvidia government relations job in China, according to testimony described by a US lawmaker.",
-      "published_at": "2026-12-03T02:27:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "World"
-      ]
-    },
-    {
-      "id": "9d648034530ced54b88c9dd5aabdf699576cd6f86450c6b41bd39a564f0e9c96",
-      "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
-      "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack",
-      "description": "Four ⁠people were injured when ⁠shrapnel from an intercepted ⁠missile launched by Yemen’s Houthis fell on an office tower in the Saudi capital Riyadh early on Thursday, Saudi Civil Defence said, amid escalating fighting between the kingdom and the Iran-aligned ‌group. The wounded included two Saudi citizens and two Egyptian residents, whose injuries ranged from minor to moderate, Civil Defence said, adding that emergency teams responded to the incident at 1.59am local time. A Saudi-led military...",
-      "published_at": "2026-12-03T02:26:10+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "4eaf1a90d8382c4df160d241faaffefac01f82d2b71310e48200a5b63b15315b",
-      "title": "Hyundai Motor opens US$2 billion EV factory in South Korea",
-      "url": "https://www.channelnewsasia.com/business/hyundai-motor-opens-us2-billion-ev-factory-in-south-korea-6600951",
-      "description": "",
-      "published_at": "2026-12-03T02:23:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business",
-        "Latest News"
-      ]
-    },
-    {
-      "id": "c27def6165d9496cf444c3b82dbdb5e634a2df34c01bee79b419145ed73eca54",
-      "title": "Appeals court clears way for Fort Hood shooter’s execution by firing squad",
-      "url": "https://www.france24.com/en/americas/20261203-appeals-court-clears-way-for-fort-hood-shooter-execution-by-firing-squad",
-      "description": "A US appeals court on Wednesday overturned a judge’s order blocking the scheduled execution of former Army major Nidal Hasan, convicted of killing 13 people at Fort Hood in 2009. Hasan’s lawyers said they would appeal to the Supreme Court, leaving uncertainty over whether the execution could proceed as planned on Thursday.",
-      "published_at": "2026-12-03T02:15:18+00:00",
-      "source": "France 24",
-      "categories": [
-        "Americas",
-        "World"
-      ]
-    },
-    {
-      "id": "7b6d7eba8ed6bf73a8fc2d16db360cd4abd5e26882b55718f188cd6f912f6aba",
-      "title": "Playing squash in fancy dress to raise funds for Hong Kong’s underprivileged",
-      "url": "https://www.scmp.com/news/hong-kong/society/article/3376647/playing-squash-fancy-dress-raise-funds-hong-kongs-underprivileged",
-      "description": "Squash players donned colourful outfits and swung their rackets for a good cause at an annual fundraising event in support of Hong Kong’s communities in need. The 28th edition of the Wing Ding Charity tournament was held at the Hong Kong Football Club (HKFC) squash centre on November 21, with a goal of raising HK$500,000 for Operation Santa Claus (OSC). OSC is an annual charity campaign in Hong Kong jointly organised since 1988 by the South China Morning Post and public broadcaster RTHK. Founded...",
-      "published_at": "2026-12-03T02:07:04+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "4cff199081839bf02768e84de5ccf318fea0446b18f366e339e68c0cc0d0b589",
-      "title": "‘Magnificent masterpiece’: Trump relishes gifted rug bearing his face",
-      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376646/magnificent-masterpiece-trump-relishes-gifted-rug-bearing-his-face",
-      "description": "US President Donald Trump has a smile on his face in more ways than one these days. The famously flatterable leader gushed over an oversized woven rug with an image of his grinning face emblazoned on it that was given to him by the visiting leader of Azerbaijan. “I want to thank you for the magnificent masterpiece that was just presented,” Trump told Azerbaijani president Ilham Aliyev during a White House meeting. “That took probably years to create because they work hard.” Trump described the...",
-      "published_at": "2026-12-03T02:03:53+00:00",
-      "source": "SCMP",
-      "categories": [
-        "News",
-        "World"
-      ]
-    },
-    {
-      "id": "812dc9cc1739b31f242cabab333fd68000ee02b32e1f50159bb0d2c14611fe9b",
-      "title": "New scanning tech, more fittings: Home Improvement Programme 2 to target HDB flats around 60 to 70 years old",
-      "url": "https://www.channelnewsasia.com/singapore/home-improvement-programme-hip-2-older-hdb-flats-6596141",
-      "description": "Essential improvements for Singaporean households will be fully paid for, while optional improvements will be subsidised.",
-      "published_at": "2026-12-03T02:00:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "eb19ec113f4214a6b8d5fe0beb9c12abb0ffc6c2621e1bf5d84056ba771f2f53",
-      "title": "Why some cancer patients are turning to TCM to manage treatment side effects",
-      "url": "https://www.channelnewsasia.com/singapore/cancer-patients-oncology-tcm-treatment-side-effects-nccs-6598831",
-      "description": "More than 4,000 cancer patients could benefit from a new NCCS initiative that brings TCM physicians and oncologists together to help manage cancer treatment side effects.",
-      "published_at": "2026-12-03T01:59:06+00:00",
-      "source": "CNA",
-      "categories": [
-        "Latest News",
-        "Singapore"
-      ]
-    },
-    {
-      "id": "7ff43fa39b2b909495b89a0cc415f64401800e99506c66a1c902b432e1a14da6",
-      "title": "Chinese cuisine gains landmark UNESCO recognition",
-      "url": "https://www.channelnewsasia.com/asia/chinese-cuisine-unesco-recognition-6600821",
-      "description": "From hand-pulled noodles to Sichuan flavours and Lunar New Year feasts, China’s vast culinary traditions have won UNESCO recognition.",
-      "published_at": "2026-12-03T01:32:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia"
-      ]
-    },
-    {
-      "id": "6ffe14dda474e3f2c410139fc07999790efdbce1ef8f291b24a2740184783dec",
-      "title": "The Papers: 'Harry denied police guard' and 'Bank on a hack'",
-      "url": "https://www.bbc.co.uk/news/articles/cqzr5kd7p138o?at_medium=RSS&at_campaign=rss",
-      "description": "Thursday's front pages carry stories on the Duke of Sussex's security arrangements and an AI minister's warning over bank accounts.",
-      "published_at": "2026-12-03T01:30:42+00:00",
-      "source": "BBC",
-      "categories": [
-        "UK"
-      ]
-    },
-    {
-      "id": "510563de718defcf29d2cffacdf15a1aa51409fd379b487b939c2d334e4d4622",
-      "title": "Hong Kong’s great outdoors is a way of life, not a tourist trap",
-      "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3376413/hong-kongs-great-outdoors-way-life-not-tourist-trap",
-      "description": "Falling temperatures and easing humidity mean only one thing: it’s officially the start of hiking season in Hong Kong. Tourists flood “nature check-in” hotspots such as Sunset Peak and Po Pin Chau. Domestic helpers celebrate their days off with a hike and trailside barbecue cookouts. Experienced hikers and trail runners welcome more forgiving temperatures as they tackle weekend treks on the “Four Trails”. Local writer Dung Kai-cheung once said, “Hong Kong is a convergence”, and what better proof...",
-      "published_at": "2026-12-03T01:30:12+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Hong Kong",
-        "News"
-      ]
-    },
-    {
-      "id": "12e94beac12b3c70d54c48f83880e5a7c6174f4255f305fb67b97ebee228474e",
-      "title": "Prabowo urges civilian protection after clashes in Papua region leave at least 10 dead",
-      "url": "https://www.channelnewsasia.com/asia/prabowo-papua-unrest-violence-10-dead-6599501",
-      "description": "Violence swept across Indonesia’s Papua region, with angry mobs burning homes, shops and vehicles amid heightened tensions surrounding the anniversary of Papua’s independence declaration.",
-      "published_at": "2026-12-03T01:22:00+00:00",
-      "source": "CNA",
-      "categories": [
-        "Asia"
-      ]
-    },
-    {
-      "id": "759d9231a72eb64d0b2abca82ebcd13685942dfe081922d6682ee56e1124e1c4",
-      "title": "Elderly Malaysian man faces up to 10 years in jail for groping US tourist",
-      "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376640/elderly-malaysian-man-faces-10-years-jail-groping-us-tourist",
-      "description": "An elderly Malaysian man faces up to 10 years in jail after pleading guilty to using criminal force with intent to outrage the modesty of a female tourist from the United States. Lim Yeok Shan, 69, entered the plea before Magistrate Sharda Shienha Mohd Suleiman during proceedings held at Ward A1 of Hospital Melaka on Wednesday. The court fixed January 11, 2027, for the facts of the case to be presented and for sentencing. The accused had been admitted to the hospital last Saturday due to a fever...",
-      "published_at": "2026-12-03T01:10:24+00:00",
-      "source": "SCMP",
-      "categories": [
-        "Asia",
-        "News"
-      ]
-    },
-    {
-      "id": "34b522572820b3fdee032051b04349c1680688cc8c75520bde31bc79c850c8e2",
-      "title": "Inflation is latest buzzkill for Japan's year-end party season",
-      "url": "https://www.channelnewsasia.com/business/inflation-latest-buzzkill-japans-year-end-party-season-6600806",
-      "description": "",
-      "published_at": "2026-12-03T01:08:32+00:00",
-      "source": "CNA",
-      "categories": [
-        "Business"
-      ]
-    },
-    {
-      "id": "5dd936b6f3130ab5a315f927a19f6ed0ad76d663cad6bec16e044599c161fb49",
-      "title": "CNA Now: Nvidia CEO faces mounting scrutiny over AI chips reaching China, plus other news as it happens",
-      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-3-live-blog-6599036",
-      "description": "Stay on top of the day's biggest stories with CNA Now, which brings you breaking news and major developments from Singapore and around the world.",
-      "published_at": "2026-12-03T01:00:48+00:00",
-      "source": "CNA",
-      "categories": [
-        "Singapore"
-      ]
-    },
-    {
-      "id": "33f896e8ab669e632ee02ad8a46235e3b420f4025417626464d35c427503b616",
-      "title": "New compact ballistic missile could give China’s export J-10 jets a major boost",
-      "url": "https://www.scmp.com/news/china/military/article/3376594/new-compact-ballistic-missile-could-give-chinas-export-j-10-jets-major-boost",
-      "description": "China is set to unveil what appears to be a fighter-launched ballistic missile for export at next week’s Zhuhai air show, a move analysts say points to Beijing’s push to sell its J-10 jets as part of an integrated weapons package rather than stand-alone aircraft. Photographs emerged on Tuesday ahead of the exhibition showing a missile bearing the designation YJ-21E/S alongside a model of China’s new twin-seat J-10CSE export fighter, which is also expected to be revealed at the event. The weapon...",
-      "published_at": "2026-12-03T01:00:16+00:00",
-      "source": "SCMP",
-      "categories": [
-        "China",
-        "News"
-      ]
-    },
-    {
-      "id": "1cf8571672aab7f78e735e636ce232a46dfba33f4fe64084f7604327700dcb25",
-      "title": "China’s military says it conducted combat readiness air patrols over East China Sea",
-      "url": "https://www.channelnewsasia.com/east-asia/china-military-patrol-east-china-sea-japan-taiwan-6600796",
-      "description": "The Chinese military statement called the patrols “a necessary response to the recent illegitimate and provocative acts by the Japanese side”, but gave no further details.",
-      "published_at": "2026-12-03T00:59:18+00:00",
       "source": "CNA",
       "categories": [
         "Asia"
